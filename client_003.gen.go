@@ -10,6 +10,101 @@ import (
 	"github.com/oapi-codegen/runtime"
 )
 
+func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsBenefitMeterCreditUpdateMetadata0 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata0
+func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata0() (BenefitMeterCreditUpdateMetadata0, error) {
+	var body BenefitMeterCreditUpdateMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitMeterCreditUpdateMetadata0 overwrites any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as the provided BenefitMeterCreditUpdateMetadata0
+func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) FromBenefitMeterCreditUpdateMetadata0(v BenefitMeterCreditUpdateMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBenefitMeterCreditUpdateMetadata0 performs a merge with any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditUpdateMetadata0
+func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) MergeBenefitMeterCreditUpdateMetadata0(v BenefitMeterCreditUpdateMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitMeterCreditUpdateMetadata1 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata1
+func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata1() (BenefitMeterCreditUpdateMetadata1, error) {
+	var body BenefitMeterCreditUpdateMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitMeterCreditUpdateMetadata1 overwrites any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as the provided BenefitMeterCreditUpdateMetadata1
+func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) FromBenefitMeterCreditUpdateMetadata1(v BenefitMeterCreditUpdateMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBenefitMeterCreditUpdateMetadata1 performs a merge with any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditUpdateMetadata1
+func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) MergeBenefitMeterCreditUpdateMetadata1(v BenefitMeterCreditUpdateMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitMeterCreditUpdateMetadata2 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata2
+func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata2() (BenefitMeterCreditUpdateMetadata2, error) {
+	var body BenefitMeterCreditUpdateMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitMeterCreditUpdateMetadata2 overwrites any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as the provided BenefitMeterCreditUpdateMetadata2
+func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) FromBenefitMeterCreditUpdateMetadata2(v BenefitMeterCreditUpdateMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBenefitMeterCreditUpdateMetadata2 performs a merge with any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditUpdateMetadata2
+func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) MergeBenefitMeterCreditUpdateMetadata2(v BenefitMeterCreditUpdateMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitMeterCreditUpdateMetadata3 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata3
+func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata3() (BenefitMeterCreditUpdateMetadata3, error) {
+	var body BenefitMeterCreditUpdateMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
 // FromBenefitMeterCreditUpdateMetadata3 overwrites any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as the provided BenefitMeterCreditUpdateMetadata3
 func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) FromBenefitMeterCreditUpdateMetadata3(v BenefitMeterCreditUpdateMetadata3) error {
 	b, err := json.Marshal(v)
@@ -19915,99 +20010,4 @@ func (t *RefundCreate_Metadata_AdditionalProperties) MergeRefundCreateMetadata1(
 	merged, err := runtime.JSONMerge(t.union, b)
 	t.union = merged
 	return err
-}
-
-// AsRefundCreateMetadata2 returns the union data inside the RefundCreate_Metadata_AdditionalProperties as a RefundCreateMetadata2
-func (t RefundCreate_Metadata_AdditionalProperties) AsRefundCreateMetadata2() (RefundCreateMetadata2, error) {
-	var body RefundCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromRefundCreateMetadata2 overwrites any union data inside the RefundCreate_Metadata_AdditionalProperties as the provided RefundCreateMetadata2
-func (t *RefundCreate_Metadata_AdditionalProperties) FromRefundCreateMetadata2(v RefundCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeRefundCreateMetadata2 performs a merge with any union data inside the RefundCreate_Metadata_AdditionalProperties, using the provided RefundCreateMetadata2
-func (t *RefundCreate_Metadata_AdditionalProperties) MergeRefundCreateMetadata2(v RefundCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsRefundCreateMetadata3 returns the union data inside the RefundCreate_Metadata_AdditionalProperties as a RefundCreateMetadata3
-func (t RefundCreate_Metadata_AdditionalProperties) AsRefundCreateMetadata3() (RefundCreateMetadata3, error) {
-	var body RefundCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromRefundCreateMetadata3 overwrites any union data inside the RefundCreate_Metadata_AdditionalProperties as the provided RefundCreateMetadata3
-func (t *RefundCreate_Metadata_AdditionalProperties) FromRefundCreateMetadata3(v RefundCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeRefundCreateMetadata3 performs a merge with any union data inside the RefundCreate_Metadata_AdditionalProperties, using the provided RefundCreateMetadata3
-func (t *RefundCreate_Metadata_AdditionalProperties) MergeRefundCreateMetadata3(v RefundCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t RefundCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *RefundCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsSubscriptionCustomFieldData0 returns the union data inside the Subscription_CustomFieldData_AdditionalProperties as a SubscriptionCustomFieldData0
-func (t Subscription_CustomFieldData_AdditionalProperties) AsSubscriptionCustomFieldData0() (SubscriptionCustomFieldData0, error) {
-	var body SubscriptionCustomFieldData0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromSubscriptionCustomFieldData0 overwrites any union data inside the Subscription_CustomFieldData_AdditionalProperties as the provided SubscriptionCustomFieldData0
-func (t *Subscription_CustomFieldData_AdditionalProperties) FromSubscriptionCustomFieldData0(v SubscriptionCustomFieldData0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeSubscriptionCustomFieldData0 performs a merge with any union data inside the Subscription_CustomFieldData_AdditionalProperties, using the provided SubscriptionCustomFieldData0
-func (t *Subscription_CustomFieldData_AdditionalProperties) MergeSubscriptionCustomFieldData0(v SubscriptionCustomFieldData0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsSubscriptionCustomFieldData1 returns the union data inside the Subscription_CustomFieldData_AdditionalProperties as a SubscriptionCustomFieldData1
-func (t Subscription_CustomFieldData_AdditionalProperties) AsSubscriptionCustomFieldData1() (SubscriptionCustomFieldData1, error) {
-	var body SubscriptionCustomFieldData1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
 }

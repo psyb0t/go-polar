@@ -12574,6 +12574,36 @@ func (e WebhookDiscountUpdatedPayloadType) Valid() bool {
 	}
 }
 
+// Defines values for WebhookDisputeCreatedPayloadType.
+const (
+	WebhookDisputeCreatedPayloadTypeDisputeCreated WebhookDisputeCreatedPayloadType = "dispute.created"
+)
+
+// Valid indicates whether the value is a known member of the WebhookDisputeCreatedPayloadType enum.
+func (e WebhookDisputeCreatedPayloadType) Valid() bool {
+	switch e {
+	case WebhookDisputeCreatedPayloadTypeDisputeCreated:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebhookDisputeUpdatedPayloadType.
+const (
+	WebhookDisputeUpdatedPayloadTypeDisputeUpdated WebhookDisputeUpdatedPayloadType = "dispute.updated"
+)
+
+// Valid indicates whether the value is a known member of the WebhookDisputeUpdatedPayloadType enum.
+func (e WebhookDisputeUpdatedPayloadType) Valid() bool {
+	switch e {
+	case WebhookDisputeUpdatedPayloadTypeDisputeUpdated:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for WebhookEndpointCreateApiVersion.
 const (
 	WebhookEndpointCreateApiVersionN202604 WebhookEndpointCreateApiVersion = "2026-04"
@@ -12673,6 +12703,8 @@ const (
 	WebhookEventTypeDiscountCreated        WebhookEventType = "discount.created"
 	WebhookEventTypeDiscountDeleted        WebhookEventType = "discount.deleted"
 	WebhookEventTypeDiscountUpdated        WebhookEventType = "discount.updated"
+	WebhookEventTypeDisputeCreated         WebhookEventType = "dispute.created"
+	WebhookEventTypeDisputeUpdated         WebhookEventType = "dispute.updated"
 	WebhookEventTypeMemberCreated          WebhookEventType = "member.created"
 	WebhookEventTypeMemberDeleted          WebhookEventType = "member.deleted"
 	WebhookEventTypeMemberUpdated          WebhookEventType = "member.updated"
@@ -12738,6 +12770,10 @@ func (e WebhookEventType) Valid() bool {
 	case WebhookEventTypeDiscountDeleted:
 		return true
 	case WebhookEventTypeDiscountUpdated:
+		return true
+	case WebhookEventTypeDisputeCreated:
+		return true
+	case WebhookEventTypeDisputeUpdated:
 		return true
 	case WebhookEventTypeMemberCreated:
 		return true
@@ -19980,54 +20016,4 @@ type BenefitSubscriberOrganization struct {
 
 	// Slug Unique organization slug in checkout, customer portal and credit card statements.
 	Slug string `json:"slug"`
-}
-
-// BenefitType defines model for BenefitType.
-type BenefitType string
-
-// BenefitUpdatedEvent An event created by Polar when a benefit is updated.
-type BenefitUpdatedEvent struct {
-	// ChildCount Number of direct child events linked to this event.
-	ChildCount *int `json:"child_count,omitempty"`
-
-	// Customer The customer associated with the event.
-	Customer *Customer `json:"customer"`
-
-	// CustomerId ID of the customer in your Polar organization associated with the event.
-	CustomerId *string `json:"customer_id"`
-
-	// ExternalCustomerId ID of the customer in your system associated with the event.
-	ExternalCustomerId *string `json:"external_customer_id"`
-
-	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
-	ExternalMemberId *string `json:"external_member_id,omitempty"`
-
-	// Id The ID of the object.
-	Id string `json:"id"`
-
-	// Label Human readable label of the event type.
-	Label string `json:"label"`
-
-	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
-	MemberId *string              `json:"member_id,omitempty"`
-	Metadata BenefitGrantMetadata `json:"metadata"`
-
-	// Name The name of the event.
-	Name BenefitUpdatedEventName `json:"name"`
-
-	// OrganizationId The ID of the organization owning the event.
-	//
-	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
-	OrganizationId string `json:"organization_id"`
-
-	// ParentId The ID of the parent event.
-	ParentId *string `json:"parent_id,omitempty"`
-
-	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
-	Source BenefitUpdatedEventSource `json:"source"`
-
-	// Timestamp The timestamp of the event.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	Timestamp time.Time `json:"timestamp"`
 }

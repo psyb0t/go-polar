@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.5.0, 2026-11-30
+
+- Breaking: added four methods to the `WebhookInitiatorInterface` interface: `EndpointdisputeCreatedPost`, `EndpointdisputeCreatedPostWithBody`, `EndpointdisputeUpdatedPost` and `EndpointdisputeUpdatedPostWithBody`. Types that implement the interface must add them. `*WebhookInitiator` already has them.
+- Added the webhook payload types `WebhookDisputeCreatedPayload` and `WebhookDisputeUpdatedPayload`, with the `WebhookDisputeCreatedPayloadType` and `WebhookDisputeUpdatedPayloadType` string types and the constants `WebhookDisputeCreatedPayloadTypeDisputeCreated` and `WebhookDisputeUpdatedPayloadTypeDisputeUpdated`.
+- Added the `WebhookEventTypeDisputeCreated` and `WebhookEventTypeDisputeUpdated` constants.
+- Added the request body types `EndpointdisputeCreatedPostJSONRequestBody` and `EndpointdisputeUpdatedPostJSONRequestBody`, and the request builders `NewEndpointdisputeCreatedPostWebhookRequest`, `NewEndpointdisputeCreatedPostWebhookRequestWithBody`, `NewEndpointdisputeUpdatedPostWebhookRequest` and `NewEndpointdisputeUpdatedPostWebhookRequestWithBody`.
+- The doc comments on the order finalize methods now say that a `PaymentActionRequired` result needs the customer to authenticate in the customer portal.
+- Moved some union helper methods and the `BenefitType` and `BenefitUpdatedEvent` types between generated files. Their signatures did not change.
+
 ## v0.4.1, 2026-11-26
 
 - The doc comments on the `BillingAddress` field of `CustomerOrderUpdate` and `OrderUpdate` now say that address fields used for tax calculation can only be updated on draft orders. They used to say these fields cannot be updated. No types, fields or signatures changed.

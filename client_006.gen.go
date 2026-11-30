@@ -13,6 +13,216 @@ import (
 	"strings"
 )
 
+// ParseCustomerPortalOrdersUpdateResponse parses an HTTP response from a CustomerPortalOrdersUpdateWithResponse call
+func ParseCustomerPortalOrdersUpdateResponse(rsp *http.Response) (*CustomerPortalOrdersUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerOrder
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrdersInvoiceResponse parses an HTTP response from a CustomerPortalOrdersInvoiceWithResponse call
+func ParseCustomerPortalOrdersInvoiceResponse(rsp *http.Response) (*CustomerPortalOrdersInvoiceResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersInvoiceResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerOrderInvoice
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrdersGenerateInvoiceResponse parses an HTTP response from a CustomerPortalOrdersGenerateInvoiceWithResponse call
+func ParseCustomerPortalOrdersGenerateInvoiceResponse(rsp *http.Response) (*CustomerPortalOrdersGenerateInvoiceResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersGenerateInvoiceResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 202:
+		var dest json.RawMessage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON202 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest OrderNotEligibleForInvoice
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest MissingInvoiceBillingDetails
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrdersReceiptResponse parses an HTTP response from a CustomerPortalOrdersReceiptWithResponse call
+func ParseCustomerPortalOrdersReceiptResponse(rsp *http.Response) (*CustomerPortalOrdersReceiptResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersReceiptResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerOrderReceipt
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case rsp.StatusCode == 202:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrganizationsGetResponse parses an HTTP response from a CustomerPortalOrganizationsGetWithResponse call
+func ParseCustomerPortalOrganizationsGetResponse(rsp *http.Response) (*CustomerPortalOrganizationsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrganizationsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerOrganizationData
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseCustomerPortalSeatsListSeatsResponse parses an HTTP response from a CustomerPortalSeatsListSeatsWithResponse call
 func ParseCustomerPortalSeatsListSeatsResponse(rsp *http.Response) (*CustomerPortalSeatsListSeatsResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -4796,6 +5006,16 @@ type WebhookInitiatorInterface interface {
 
 	EndpointdiscountUpdatedPost(ctx context.Context, targetURL string, body EndpointdiscountUpdatedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// EndpointdisputeCreatedPostWithBody fires the dispute.created webhook with any body
+	EndpointdisputeCreatedPostWithBody(ctx context.Context, targetURL string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	EndpointdisputeCreatedPost(ctx context.Context, targetURL string, body EndpointdisputeCreatedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// EndpointdisputeUpdatedPostWithBody fires the dispute.updated webhook with any body
+	EndpointdisputeUpdatedPostWithBody(ctx context.Context, targetURL string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	EndpointdisputeUpdatedPost(ctx context.Context, targetURL string, body EndpointdisputeUpdatedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// EndpointmemberCreatedPostWithBody fires the member.created webhook with any body
 	EndpointmemberCreatedPostWithBody(ctx context.Context, targetURL string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -5358,6 +5578,54 @@ func (p *WebhookInitiator) EndpointdiscountUpdatedPostWithBody(ctx context.Conte
 
 func (p *WebhookInitiator) EndpointdiscountUpdatedPost(ctx context.Context, targetURL string, body EndpointdiscountUpdatedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewEndpointdiscountUpdatedPostWebhookRequest(targetURL, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+func (p *WebhookInitiator) EndpointdisputeCreatedPostWithBody(ctx context.Context, targetURL string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewEndpointdisputeCreatedPostWebhookRequestWithBody(targetURL, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+func (p *WebhookInitiator) EndpointdisputeCreatedPost(ctx context.Context, targetURL string, body EndpointdisputeCreatedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewEndpointdisputeCreatedPostWebhookRequest(targetURL, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+func (p *WebhookInitiator) EndpointdisputeUpdatedPostWithBody(ctx context.Context, targetURL string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewEndpointdisputeUpdatedPostWebhookRequestWithBody(targetURL, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := p.applyWebhookEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return p.Client.Do(req)
+}
+
+func (p *WebhookInitiator) EndpointdisputeUpdatedPost(ctx context.Context, targetURL string, body EndpointdisputeUpdatedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewEndpointdisputeUpdatedPostWebhookRequest(targetURL, body)
 	if err != nil {
 		return nil, err
 	}
@@ -6491,6 +6759,68 @@ func NewEndpointdiscountUpdatedPostWebhookRequest(targetURL string, body Endpoin
 
 // NewEndpointdiscountUpdatedPostWebhookRequestWithBody builds a POST request for the discount.updated webhook with any body
 func NewEndpointdiscountUpdatedPostWebhookRequestWithBody(targetURL string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+	_ = err
+
+	reqURL, err := url.Parse(targetURL)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, reqURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewEndpointdisputeCreatedPostWebhookRequest builds a application/json POST request for the dispute.created webhook
+func NewEndpointdisputeCreatedPostWebhookRequest(targetURL string, body EndpointdisputeCreatedPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewEndpointdisputeCreatedPostWebhookRequestWithBody(targetURL, "application/json", bodyReader)
+}
+
+// NewEndpointdisputeCreatedPostWebhookRequestWithBody builds a POST request for the dispute.created webhook with any body
+func NewEndpointdisputeCreatedPostWebhookRequestWithBody(targetURL string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+	_ = err
+
+	reqURL, err := url.Parse(targetURL)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, reqURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewEndpointdisputeUpdatedPostWebhookRequest builds a application/json POST request for the dispute.updated webhook
+func NewEndpointdisputeUpdatedPostWebhookRequest(targetURL string, body EndpointdisputeUpdatedPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewEndpointdisputeUpdatedPostWebhookRequestWithBody(targetURL, "application/json", bodyReader)
+}
+
+// NewEndpointdisputeUpdatedPostWebhookRequestWithBody builds a POST request for the dispute.updated webhook with any body
+func NewEndpointdisputeUpdatedPostWebhookRequestWithBody(targetURL string, contentType string, body io.Reader) (*http.Request, error) {
 	var err error
 	_ = err
 

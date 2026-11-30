@@ -18,6 +18,101 @@ import (
 	openapi_types "github.com/oapi-codegen/runtime/types"
 )
 
+// AsRefundCreateMetadata2 returns the union data inside the RefundCreate_Metadata_AdditionalProperties as a RefundCreateMetadata2
+func (t RefundCreate_Metadata_AdditionalProperties) AsRefundCreateMetadata2() (RefundCreateMetadata2, error) {
+	var body RefundCreateMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromRefundCreateMetadata2 overwrites any union data inside the RefundCreate_Metadata_AdditionalProperties as the provided RefundCreateMetadata2
+func (t *RefundCreate_Metadata_AdditionalProperties) FromRefundCreateMetadata2(v RefundCreateMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeRefundCreateMetadata2 performs a merge with any union data inside the RefundCreate_Metadata_AdditionalProperties, using the provided RefundCreateMetadata2
+func (t *RefundCreate_Metadata_AdditionalProperties) MergeRefundCreateMetadata2(v RefundCreateMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsRefundCreateMetadata3 returns the union data inside the RefundCreate_Metadata_AdditionalProperties as a RefundCreateMetadata3
+func (t RefundCreate_Metadata_AdditionalProperties) AsRefundCreateMetadata3() (RefundCreateMetadata3, error) {
+	var body RefundCreateMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromRefundCreateMetadata3 overwrites any union data inside the RefundCreate_Metadata_AdditionalProperties as the provided RefundCreateMetadata3
+func (t *RefundCreate_Metadata_AdditionalProperties) FromRefundCreateMetadata3(v RefundCreateMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeRefundCreateMetadata3 performs a merge with any union data inside the RefundCreate_Metadata_AdditionalProperties, using the provided RefundCreateMetadata3
+func (t *RefundCreate_Metadata_AdditionalProperties) MergeRefundCreateMetadata3(v RefundCreateMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t RefundCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *RefundCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSubscriptionCustomFieldData0 returns the union data inside the Subscription_CustomFieldData_AdditionalProperties as a SubscriptionCustomFieldData0
+func (t Subscription_CustomFieldData_AdditionalProperties) AsSubscriptionCustomFieldData0() (SubscriptionCustomFieldData0, error) {
+	var body SubscriptionCustomFieldData0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionCustomFieldData0 overwrites any union data inside the Subscription_CustomFieldData_AdditionalProperties as the provided SubscriptionCustomFieldData0
+func (t *Subscription_CustomFieldData_AdditionalProperties) FromSubscriptionCustomFieldData0(v SubscriptionCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionCustomFieldData0 performs a merge with any union data inside the Subscription_CustomFieldData_AdditionalProperties, using the provided SubscriptionCustomFieldData0
+func (t *Subscription_CustomFieldData_AdditionalProperties) MergeSubscriptionCustomFieldData0(v SubscriptionCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionCustomFieldData1 returns the union data inside the Subscription_CustomFieldData_AdditionalProperties as a SubscriptionCustomFieldData1
+func (t Subscription_CustomFieldData_AdditionalProperties) AsSubscriptionCustomFieldData1() (SubscriptionCustomFieldData1, error) {
+	var body SubscriptionCustomFieldData1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
 // FromSubscriptionCustomFieldData1 overwrites any union data inside the Subscription_CustomFieldData_AdditionalProperties as the provided SubscriptionCustomFieldData1
 func (t *Subscription_CustomFieldData_AdditionalProperties) FromSubscriptionCustomFieldData1(v SubscriptionCustomFieldData1) error {
 	b, err := json.Marshal(v)
@@ -5597,6 +5692,11 @@ type ClientInterface interface {
 	// before the response returns. On failure (decline, missing payment method,
 	// SCA challenge), the order stays in `draft` and a 4xx error is returned.
 	//
+	// If the charge requires customer authentication (`PaymentActionRequired`),
+	// send the customer to `https://polar.sh/<org-slug>/portal/orders/<order-id>/pay`
+	// (`https://sandbox.polar.sh/...` in the sandbox) to authenticate and pay it in
+	// the customer portal.
+	//
 	// The request fails with 412 if the order is not in `draft` status.
 	//
 	// **Scopes**: `orders:write`
@@ -5613,6 +5713,11 @@ type ClientInterface interface {
 	// On success, the order transitions to `paid` and benefit grants fire
 	// before the response returns. On failure (decline, missing payment method,
 	// SCA challenge), the order stays in `draft` and a 4xx error is returned.
+	//
+	// If the charge requires customer authentication (`PaymentActionRequired`),
+	// send the customer to `https://polar.sh/<org-slug>/portal/orders/<order-id>/pay`
+	// (`https://sandbox.polar.sh/...` in the sandbox) to authenticate and pay it in
+	// the customer portal.
 	//
 	// The request fails with 412 if the order is not in `draft` status.
 	//
@@ -10085,6 +10190,11 @@ func (c *Client) OrdersUpdate(ctx context.Context, id string, body OrdersUpdateJ
 // before the response returns. On failure (decline, missing payment method,
 // SCA challenge), the order stays in `draft` and a 4xx error is returned.
 //
+// If the charge requires customer authentication (`PaymentActionRequired`),
+// send the customer to `https://polar.sh/<org-slug>/portal/orders/<order-id>/pay`
+// (`https://sandbox.polar.sh/...` in the sandbox) to authenticate and pay it in
+// the customer portal.
+//
 // The request fails with 412 if the order is not in `draft` status.
 //
 // **Scopes**: `orders:write`
@@ -10111,6 +10221,11 @@ func (c *Client) OrdersFinalizeWithBody(ctx context.Context, id string, contentT
 // On success, the order transitions to `paid` and benefit grants fire
 // before the response returns. On failure (decline, missing payment method,
 // SCA challenge), the order stays in `draft` and a 4xx error is returned.
+//
+// If the charge requires customer authentication (`PaymentActionRequired`),
+// send the customer to `https://polar.sh/<org-slug>/portal/orders/<order-id>/pay`
+// (`https://sandbox.polar.sh/...` in the sandbox) to authenticate and pay it in
+// the customer portal.
 //
 // The request fails with 412 if the order is not in `draft` status.
 //
@@ -19893,214 +20008,6 @@ func NewPaymentsListRequest(server string, params *PaymentsListParams) (*http.Re
 		if params.Sorting != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewPaymentsGetRequest constructs an http.Request for the PaymentsGet method
-func NewPaymentsGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/payments/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewProductsListRequest constructs an http.Request for the ProductsList method
-func NewProductsListRequest(server string, params *ProductsListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/products/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Id != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "id", *params.Id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.IsArchived != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "is_archived", *params.IsArchived, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.IsRecurring != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "is_recurring", *params.IsRecurring, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.BenefitId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "benefit_id", *params.BenefitId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Visibility != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "visibility", *params.Visibility, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Metadata != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("deepObject", true, "metadata", *params.Metadata, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {

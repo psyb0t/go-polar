@@ -13,6 +13,56 @@ import (
 	openapi_types "github.com/oapi-codegen/runtime/types"
 )
 
+// BenefitType defines model for BenefitType.
+type BenefitType string
+
+// BenefitUpdatedEvent An event created by Polar when a benefit is updated.
+type BenefitUpdatedEvent struct {
+	// ChildCount Number of direct child events linked to this event.
+	ChildCount *int `json:"child_count,omitempty"`
+
+	// Customer The customer associated with the event.
+	Customer *Customer `json:"customer"`
+
+	// CustomerId ID of the customer in your Polar organization associated with the event.
+	CustomerId *string `json:"customer_id"`
+
+	// ExternalCustomerId ID of the customer in your system associated with the event.
+	ExternalCustomerId *string `json:"external_customer_id"`
+
+	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
+	ExternalMemberId *string `json:"external_member_id,omitempty"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Label Human readable label of the event type.
+	Label string `json:"label"`
+
+	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
+	MemberId *string              `json:"member_id,omitempty"`
+	Metadata BenefitGrantMetadata `json:"metadata"`
+
+	// Name The name of the event.
+	Name BenefitUpdatedEventName `json:"name"`
+
+	// OrganizationId The ID of the organization owning the event.
+	//
+	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
+	OrganizationId string `json:"organization_id"`
+
+	// ParentId The ID of the parent event.
+	ParentId *string `json:"parent_id,omitempty"`
+
+	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+	Source BenefitUpdatedEventSource `json:"source"`
+
+	// Timestamp The timestamp of the event.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+}
+
 // BenefitUpdatedEventName The name of the event.
 type BenefitUpdatedEventName string
 
@@ -9947,7 +9997,7 @@ type OrderCreateCustomFieldData1 = int
 // OrderCreateCustomFieldData2 defines model for OrderCreate.CustomFieldData.2.
 type OrderCreateCustomFieldData2 = bool
 
-// OrderCreateCustomFieldData3 defines model for OrderCreate.CustomFieldData.3.
+// OrderCreateCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
 type OrderCreateCustomFieldData3 = time.Time
 
 // OrderCreate_CustomFieldData_AdditionalProperties defines model for OrderCreate.custom_field_data.AdditionalProperties.
@@ -15235,6 +15285,48 @@ type WebhookDiscountUpdatedPayload struct {
 // WebhookDiscountUpdatedPayloadType Examples: discount.updated
 type WebhookDiscountUpdatedPayloadType string
 
+// WebhookDisputeCreatedPayload Sent when a dispute is opened on a payment.
+//
+// **Discord & Slack support:** Basic
+type WebhookDisputeCreatedPayload struct {
+	ApiVersion string `json:"api_version"`
+
+	// Data Schema representing a dispute.
+	//
+	// A dispute is a challenge raised by a customer or their bank regarding a payment.
+	Data Dispute `json:"data"`
+
+	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+
+	// Type Examples: dispute.created
+	Type WebhookDisputeCreatedPayloadType `json:"type"`
+}
+
+// WebhookDisputeCreatedPayloadType Examples: dispute.created
+type WebhookDisputeCreatedPayloadType string
+
+// WebhookDisputeUpdatedPayload Sent when the status of a dispute changes.
+//
+// **Discord & Slack support:** Basic
+type WebhookDisputeUpdatedPayload struct {
+	ApiVersion string `json:"api_version"`
+
+	// Data Schema representing a dispute.
+	//
+	// A dispute is a challenge raised by a customer or their bank regarding a payment.
+	Data Dispute `json:"data"`
+
+	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+
+	// Type Examples: dispute.updated
+	Type WebhookDisputeUpdatedPayloadType `json:"type"`
+}
+
+// WebhookDisputeUpdatedPayloadType Examples: dispute.updated
+type WebhookDisputeUpdatedPayloadType string
+
 // WebhookEndpoint A webhook endpoint.
 type WebhookEndpoint struct {
 	// ApiVersion The API version that'll be used in event payloads.
@@ -17166,6 +17258,12 @@ type EndpointdiscountDeletedPostJSONRequestBody = WebhookDiscountDeletedPayload
 
 // EndpointdiscountUpdatedPostJSONRequestBody defines body for EndpointdiscountUpdatedPost for application/json ContentType.
 type EndpointdiscountUpdatedPostJSONRequestBody = WebhookDiscountUpdatedPayload
+
+// EndpointdisputeCreatedPostJSONRequestBody defines body for EndpointdisputeCreatedPost for application/json ContentType.
+type EndpointdisputeCreatedPostJSONRequestBody = WebhookDisputeCreatedPayload
+
+// EndpointdisputeUpdatedPostJSONRequestBody defines body for EndpointdisputeUpdatedPost for application/json ContentType.
+type EndpointdisputeUpdatedPostJSONRequestBody = WebhookDisputeUpdatedPayload
 
 // EndpointmemberCreatedPostJSONRequestBody defines body for EndpointmemberCreatedPost for application/json ContentType.
 type EndpointmemberCreatedPostJSONRequestBody = WebhookMemberCreatedPayload
@@ -19916,99 +20014,4 @@ func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMet
 	merged, err := runtime.JSONMerge(t.union, b)
 	t.union = merged
 	return err
-}
-
-func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitMeterCreditUpdateMetadata0 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata0
-func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata0() (BenefitMeterCreditUpdateMetadata0, error) {
-	var body BenefitMeterCreditUpdateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditUpdateMetadata0 overwrites any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as the provided BenefitMeterCreditUpdateMetadata0
-func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) FromBenefitMeterCreditUpdateMetadata0(v BenefitMeterCreditUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditUpdateMetadata0 performs a merge with any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditUpdateMetadata0
-func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) MergeBenefitMeterCreditUpdateMetadata0(v BenefitMeterCreditUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCreditUpdateMetadata1 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata1
-func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata1() (BenefitMeterCreditUpdateMetadata1, error) {
-	var body BenefitMeterCreditUpdateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditUpdateMetadata1 overwrites any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as the provided BenefitMeterCreditUpdateMetadata1
-func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) FromBenefitMeterCreditUpdateMetadata1(v BenefitMeterCreditUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditUpdateMetadata1 performs a merge with any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditUpdateMetadata1
-func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) MergeBenefitMeterCreditUpdateMetadata1(v BenefitMeterCreditUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCreditUpdateMetadata2 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata2
-func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata2() (BenefitMeterCreditUpdateMetadata2, error) {
-	var body BenefitMeterCreditUpdateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditUpdateMetadata2 overwrites any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as the provided BenefitMeterCreditUpdateMetadata2
-func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) FromBenefitMeterCreditUpdateMetadata2(v BenefitMeterCreditUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditUpdateMetadata2 performs a merge with any union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditUpdateMetadata2
-func (t *BenefitMeterCreditUpdate_Metadata_AdditionalProperties) MergeBenefitMeterCreditUpdateMetadata2(v BenefitMeterCreditUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCreditUpdateMetadata3 returns the union data inside the BenefitMeterCreditUpdate_Metadata_AdditionalProperties as a BenefitMeterCreditUpdateMetadata3
-func (t BenefitMeterCreditUpdate_Metadata_AdditionalProperties) AsBenefitMeterCreditUpdateMetadata3() (BenefitMeterCreditUpdateMetadata3, error) {
-	var body BenefitMeterCreditUpdateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
 }
