@@ -10,6 +10,70 @@ import (
 	"github.com/oapi-codegen/runtime"
 )
 
+// MergeBenefitMeterCreditCreateMetadata1 performs a merge with any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditCreateMetadata1
+func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMeterCreditCreateMetadata1(v BenefitMeterCreditCreateMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitMeterCreditCreateMetadata2 returns the union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as a BenefitMeterCreditCreateMetadata2
+func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) AsBenefitMeterCreditCreateMetadata2() (BenefitMeterCreditCreateMetadata2, error) {
+	var body BenefitMeterCreditCreateMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitMeterCreditCreateMetadata2 overwrites any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as the provided BenefitMeterCreditCreateMetadata2
+func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) FromBenefitMeterCreditCreateMetadata2(v BenefitMeterCreditCreateMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBenefitMeterCreditCreateMetadata2 performs a merge with any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditCreateMetadata2
+func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMeterCreditCreateMetadata2(v BenefitMeterCreditCreateMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitMeterCreditCreateMetadata3 returns the union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as a BenefitMeterCreditCreateMetadata3
+func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) AsBenefitMeterCreditCreateMetadata3() (BenefitMeterCreditCreateMetadata3, error) {
+	var body BenefitMeterCreditCreateMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitMeterCreditCreateMetadata3 overwrites any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as the provided BenefitMeterCreditCreateMetadata3
+func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) FromBenefitMeterCreditCreateMetadata3(v BenefitMeterCreditCreateMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBenefitMeterCreditCreateMetadata3 performs a merge with any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditCreateMetadata3
+func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMeterCreditCreateMetadata3(v BenefitMeterCreditCreateMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -19940,68 +20004,6 @@ func (t *ProductUpdate_Prices_Item) FromProductUpdatePrices1(v ProductUpdatePric
 
 // MergeProductUpdatePrices1 performs a merge with any union data inside the ProductUpdate_Prices_Item, using the provided ProductUpdatePrices1
 func (t *ProductUpdate_Prices_Item) MergeProductUpdatePrices1(v ProductUpdatePrices1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t ProductUpdate_Prices_Item) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *ProductUpdate_Prices_Item) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsRefundCreateMetadata0 returns the union data inside the RefundCreate_Metadata_AdditionalProperties as a RefundCreateMetadata0
-func (t RefundCreate_Metadata_AdditionalProperties) AsRefundCreateMetadata0() (RefundCreateMetadata0, error) {
-	var body RefundCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromRefundCreateMetadata0 overwrites any union data inside the RefundCreate_Metadata_AdditionalProperties as the provided RefundCreateMetadata0
-func (t *RefundCreate_Metadata_AdditionalProperties) FromRefundCreateMetadata0(v RefundCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeRefundCreateMetadata0 performs a merge with any union data inside the RefundCreate_Metadata_AdditionalProperties, using the provided RefundCreateMetadata0
-func (t *RefundCreate_Metadata_AdditionalProperties) MergeRefundCreateMetadata0(v RefundCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsRefundCreateMetadata1 returns the union data inside the RefundCreate_Metadata_AdditionalProperties as a RefundCreateMetadata1
-func (t RefundCreate_Metadata_AdditionalProperties) AsRefundCreateMetadata1() (RefundCreateMetadata1, error) {
-	var body RefundCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromRefundCreateMetadata1 overwrites any union data inside the RefundCreate_Metadata_AdditionalProperties as the provided RefundCreateMetadata1
-func (t *RefundCreate_Metadata_AdditionalProperties) FromRefundCreateMetadata1(v RefundCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeRefundCreateMetadata1 performs a merge with any union data inside the RefundCreate_Metadata_AdditionalProperties, using the provided RefundCreateMetadata1
-func (t *RefundCreate_Metadata_AdditionalProperties) MergeRefundCreateMetadata1(v RefundCreateMetadata1) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err

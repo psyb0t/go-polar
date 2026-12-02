@@ -2,6 +2,13 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.5.1, 2026-12-02
+
+- Added the `IdTokenSignedResponseAlg` field to `OAuth2ClientConfiguration` and `OAuth2ClientConfigurationUpdate`. It is an optional pointer that defaults to RS256 on the server.
+- Added the string types `OAuth2ClientConfigurationIdTokenSignedResponseAlg` and `OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg`, each with a `Valid` method and the constants `...ES256` and `...RS256`.
+- Added the `ScopeCatalogsRead` (`"catalogs:read"`) and `ScopeCatalogsWrite` (`"catalogs:write"`) constants. `Scope.Valid` now returns true for both.
+- Moved the `BenefitSlackSharedChannelUpdateMetadata1` to `BenefitSlackSharedChannelUpdateMetadata3` types, `BenefitSlackSharedChannelUpdate_Metadata_AdditionalProperties`, `BenefitSlackSharedChannelUpdateType`, `BenefitSortProperty` and `BenefitSubscriberOrganization` between generated files. Their definitions did not change.
+
 ## v0.5.0, 2026-11-30
 
 - Breaking: added four methods to the `WebhookInitiatorInterface` interface: `EndpointdisputeCreatedPost`, `EndpointdisputeCreatedPostWithBody`, `EndpointdisputeUpdatedPost` and `EndpointdisputeUpdatedPostWithBody`. Types that implement the interface must add them. `*WebhookInitiator` already has them.

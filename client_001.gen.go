@@ -6517,6 +6517,24 @@ func (e OAuth2ClientConfigurationGrantTypes) Valid() bool {
 	}
 }
 
+// Defines values for OAuth2ClientConfigurationIdTokenSignedResponseAlg.
+const (
+	OAuth2ClientConfigurationIdTokenSignedResponseAlgES256 OAuth2ClientConfigurationIdTokenSignedResponseAlg = "ES256"
+	OAuth2ClientConfigurationIdTokenSignedResponseAlgRS256 OAuth2ClientConfigurationIdTokenSignedResponseAlg = "RS256"
+)
+
+// Valid indicates whether the value is a known member of the OAuth2ClientConfigurationIdTokenSignedResponseAlg enum.
+func (e OAuth2ClientConfigurationIdTokenSignedResponseAlg) Valid() bool {
+	switch e {
+	case OAuth2ClientConfigurationIdTokenSignedResponseAlgES256:
+		return true
+	case OAuth2ClientConfigurationIdTokenSignedResponseAlgRS256:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for OAuth2ClientConfigurationResponseTypes.
 const (
 	OAuth2ClientConfigurationResponseTypesCode OAuth2ClientConfigurationResponseTypes = "code"
@@ -6565,6 +6583,24 @@ func (e OAuth2ClientConfigurationUpdateGrantTypes) Valid() bool {
 	case OAuth2ClientConfigurationUpdateGrantTypesAuthorizationCode:
 		return true
 	case OAuth2ClientConfigurationUpdateGrantTypesRefreshToken:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg.
+const (
+	OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlgES256 OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg = "ES256"
+	OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlgRS256 OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg = "RS256"
+)
+
+// Valid indicates whether the value is a known member of the OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg enum.
+func (e OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg) Valid() bool {
+	switch e {
+	case OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlgES256:
+		return true
+	case OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlgRS256:
 		return true
 	default:
 		return false
@@ -10754,6 +10790,8 @@ func (e SSOEnforcementRequiresConnectionError) Valid() bool {
 const (
 	ScopeBenefitsRead                  Scope = "benefits:read"
 	ScopeBenefitsWrite                 Scope = "benefits:write"
+	ScopeCatalogsRead                  Scope = "catalogs:read"
+	ScopeCatalogsWrite                 Scope = "catalogs:write"
 	ScopeCheckoutLinksRead             Scope = "checkout_links:read"
 	ScopeCheckoutLinksWrite            Scope = "checkout_links:write"
 	ScopeCheckoutsRead                 Scope = "checkouts:read"
@@ -10823,6 +10861,10 @@ func (e Scope) Valid() bool {
 	case ScopeBenefitsRead:
 		return true
 	case ScopeBenefitsWrite:
+		return true
+	case ScopeCatalogsRead:
+		return true
+	case ScopeCatalogsWrite:
 		return true
 	case ScopeCheckoutLinksRead:
 		return true
@@ -19968,52 +20010,3 @@ type BenefitSlackSharedChannelUpdate struct {
 
 // BenefitSlackSharedChannelUpdateMetadata0 defines model for BenefitSlackSharedChannelUpdate.Metadata.0.
 type BenefitSlackSharedChannelUpdateMetadata0 = string
-
-// BenefitSlackSharedChannelUpdateMetadata1 defines model for BenefitSlackSharedChannelUpdate.Metadata.1.
-type BenefitSlackSharedChannelUpdateMetadata1 = int
-
-// BenefitSlackSharedChannelUpdateMetadata2 defines model for BenefitSlackSharedChannelUpdate.Metadata.2.
-type BenefitSlackSharedChannelUpdateMetadata2 = float64
-
-// BenefitSlackSharedChannelUpdateMetadata3 defines model for BenefitSlackSharedChannelUpdate.Metadata.3.
-type BenefitSlackSharedChannelUpdateMetadata3 = bool
-
-// BenefitSlackSharedChannelUpdate_Metadata_AdditionalProperties defines model for BenefitSlackSharedChannelUpdate.metadata.AdditionalProperties.
-type BenefitSlackSharedChannelUpdate_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// BenefitSlackSharedChannelUpdateType defines model for BenefitSlackSharedChannelUpdate.Type.
-type BenefitSlackSharedChannelUpdateType string
-
-// BenefitSortProperty defines model for BenefitSortProperty.
-type BenefitSortProperty string
-
-// BenefitSubscriberOrganization defines model for BenefitSubscriberOrganization.
-type BenefitSubscriberOrganization struct {
-	// AllowCustomerUpdates Whether customers can update their subscriptions from the customer portal.
-	AllowCustomerUpdates bool `json:"allow_customer_updates"`
-
-	// AvatarUrl Avatar URL shown in checkout, customer portal, emails etc.
-	AvatarUrl *string `json:"avatar_url"`
-
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Id The ID of the object.
-	Id string `json:"id"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// Name Organization name shown in checkout, customer portal, emails etc.
-	Name string `json:"name"`
-
-	// ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
-	ProrationBehavior SubscriptionProrationBehavior `json:"proration_behavior"`
-
-	// Slug Unique organization slug in checkout, customer portal and credit card statements.
-	Slug string `json:"slug"`
-}

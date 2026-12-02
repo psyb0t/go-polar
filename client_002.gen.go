@@ -13,6 +13,55 @@ import (
 	openapi_types "github.com/oapi-codegen/runtime/types"
 )
 
+// BenefitSlackSharedChannelUpdateMetadata1 defines model for BenefitSlackSharedChannelUpdate.Metadata.1.
+type BenefitSlackSharedChannelUpdateMetadata1 = int
+
+// BenefitSlackSharedChannelUpdateMetadata2 defines model for BenefitSlackSharedChannelUpdate.Metadata.2.
+type BenefitSlackSharedChannelUpdateMetadata2 = float64
+
+// BenefitSlackSharedChannelUpdateMetadata3 defines model for BenefitSlackSharedChannelUpdate.Metadata.3.
+type BenefitSlackSharedChannelUpdateMetadata3 = bool
+
+// BenefitSlackSharedChannelUpdate_Metadata_AdditionalProperties defines model for BenefitSlackSharedChannelUpdate.metadata.AdditionalProperties.
+type BenefitSlackSharedChannelUpdate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// BenefitSlackSharedChannelUpdateType defines model for BenefitSlackSharedChannelUpdate.Type.
+type BenefitSlackSharedChannelUpdateType string
+
+// BenefitSortProperty defines model for BenefitSortProperty.
+type BenefitSortProperty string
+
+// BenefitSubscriberOrganization defines model for BenefitSubscriberOrganization.
+type BenefitSubscriberOrganization struct {
+	// AllowCustomerUpdates Whether customers can update their subscriptions from the customer portal.
+	AllowCustomerUpdates bool `json:"allow_customer_updates"`
+
+	// AvatarUrl Avatar URL shown in checkout, customer portal, emails etc.
+	AvatarUrl *string `json:"avatar_url"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// Name Organization name shown in checkout, customer portal, emails etc.
+	Name string `json:"name"`
+
+	// ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
+	ProrationBehavior SubscriptionProrationBehavior `json:"proration_behavior"`
+
+	// Slug Unique organization slug in checkout, customer portal and credit card statements.
+	Slug string `json:"slug"`
+}
+
 // BenefitType defines model for BenefitType.
 type BenefitType string
 
@@ -9713,21 +9762,27 @@ type NotPermittedError string
 
 // OAuth2ClientConfiguration defines model for OAuth2ClientConfiguration.
 type OAuth2ClientConfiguration struct {
-	ClientName              string                                            `json:"client_name"`
-	ClientUri               *string                                           `json:"client_uri,omitempty"`
-	DefaultSubType          *SubType                                          `json:"default_sub_type,omitempty"`
-	GrantTypes              *[]OAuth2ClientConfigurationGrantTypes            `json:"grant_types,omitempty"`
-	LogoUri                 *string                                           `json:"logo_uri,omitempty"`
-	PolicyUri               *string                                           `json:"policy_uri,omitempty"`
-	RedirectUris            []string                                          `json:"redirect_uris"`
-	ResponseTypes           *[]OAuth2ClientConfigurationResponseTypes         `json:"response_types,omitempty"`
-	Scope                   *string                                           `json:"scope,omitempty"`
-	TokenEndpointAuthMethod *OAuth2ClientConfigurationTokenEndpointAuthMethod `json:"token_endpoint_auth_method,omitempty"`
-	TosUri                  *string                                           `json:"tos_uri,omitempty"`
+	ClientName     string                                 `json:"client_name"`
+	ClientUri      *string                                `json:"client_uri,omitempty"`
+	DefaultSubType *SubType                               `json:"default_sub_type,omitempty"`
+	GrantTypes     *[]OAuth2ClientConfigurationGrantTypes `json:"grant_types,omitempty"`
+
+	// IdTokenSignedResponseAlg Signing algorithm for ID tokens. Defaults to RS256.
+	IdTokenSignedResponseAlg *OAuth2ClientConfigurationIdTokenSignedResponseAlg `json:"id_token_signed_response_alg,omitempty"`
+	LogoUri                  *string                                            `json:"logo_uri,omitempty"`
+	PolicyUri                *string                                            `json:"policy_uri,omitempty"`
+	RedirectUris             []string                                           `json:"redirect_uris"`
+	ResponseTypes            *[]OAuth2ClientConfigurationResponseTypes          `json:"response_types,omitempty"`
+	Scope                    *string                                            `json:"scope,omitempty"`
+	TokenEndpointAuthMethod  *OAuth2ClientConfigurationTokenEndpointAuthMethod  `json:"token_endpoint_auth_method,omitempty"`
+	TosUri                   *string                                            `json:"tos_uri,omitempty"`
 }
 
 // OAuth2ClientConfigurationGrantTypes defines model for OAuth2ClientConfiguration.GrantTypes.
 type OAuth2ClientConfigurationGrantTypes string
+
+// OAuth2ClientConfigurationIdTokenSignedResponseAlg Signing algorithm for ID tokens. Defaults to RS256.
+type OAuth2ClientConfigurationIdTokenSignedResponseAlg string
 
 // OAuth2ClientConfigurationResponseTypes defines model for OAuth2ClientConfiguration.ResponseTypes.
 type OAuth2ClientConfigurationResponseTypes string
@@ -9737,22 +9792,28 @@ type OAuth2ClientConfigurationTokenEndpointAuthMethod string
 
 // OAuth2ClientConfigurationUpdate defines model for OAuth2ClientConfigurationUpdate.
 type OAuth2ClientConfigurationUpdate struct {
-	ClientId                string                                                  `json:"client_id"`
-	ClientName              string                                                  `json:"client_name"`
-	ClientUri               *string                                                 `json:"client_uri,omitempty"`
-	DefaultSubType          *SubType                                                `json:"default_sub_type,omitempty"`
-	GrantTypes              *[]OAuth2ClientConfigurationUpdateGrantTypes            `json:"grant_types,omitempty"`
-	LogoUri                 *string                                                 `json:"logo_uri,omitempty"`
-	PolicyUri               *string                                                 `json:"policy_uri,omitempty"`
-	RedirectUris            []string                                                `json:"redirect_uris"`
-	ResponseTypes           *[]OAuth2ClientConfigurationUpdateResponseTypes         `json:"response_types,omitempty"`
-	Scope                   *string                                                 `json:"scope,omitempty"`
-	TokenEndpointAuthMethod *OAuth2ClientConfigurationUpdateTokenEndpointAuthMethod `json:"token_endpoint_auth_method,omitempty"`
-	TosUri                  *string                                                 `json:"tos_uri,omitempty"`
+	ClientId       string                                       `json:"client_id"`
+	ClientName     string                                       `json:"client_name"`
+	ClientUri      *string                                      `json:"client_uri,omitempty"`
+	DefaultSubType *SubType                                     `json:"default_sub_type,omitempty"`
+	GrantTypes     *[]OAuth2ClientConfigurationUpdateGrantTypes `json:"grant_types,omitempty"`
+
+	// IdTokenSignedResponseAlg Signing algorithm for ID tokens. Defaults to RS256.
+	IdTokenSignedResponseAlg *OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg `json:"id_token_signed_response_alg,omitempty"`
+	LogoUri                  *string                                                  `json:"logo_uri,omitempty"`
+	PolicyUri                *string                                                  `json:"policy_uri,omitempty"`
+	RedirectUris             []string                                                 `json:"redirect_uris"`
+	ResponseTypes            *[]OAuth2ClientConfigurationUpdateResponseTypes          `json:"response_types,omitempty"`
+	Scope                    *string                                                  `json:"scope,omitempty"`
+	TokenEndpointAuthMethod  *OAuth2ClientConfigurationUpdateTokenEndpointAuthMethod  `json:"token_endpoint_auth_method,omitempty"`
+	TosUri                   *string                                                  `json:"tos_uri,omitempty"`
 }
 
 // OAuth2ClientConfigurationUpdateGrantTypes defines model for OAuth2ClientConfigurationUpdate.GrantTypes.
 type OAuth2ClientConfigurationUpdateGrantTypes string
+
+// OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg Signing algorithm for ID tokens. Defaults to RS256.
+type OAuth2ClientConfigurationUpdateIdTokenSignedResponseAlg string
 
 // OAuth2ClientConfigurationUpdateResponseTypes defines model for OAuth2ClientConfigurationUpdate.ResponseTypes.
 type OAuth2ClientConfigurationUpdateResponseTypes string
@@ -19949,69 +20010,5 @@ func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) AsBenefitMeterCr
 func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) FromBenefitMeterCreditCreateMetadata1(v BenefitMeterCreditCreateMetadata1) error {
 	b, err := json.Marshal(v)
 	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditCreateMetadata1 performs a merge with any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditCreateMetadata1
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMeterCreditCreateMetadata1(v BenefitMeterCreditCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCreditCreateMetadata2 returns the union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as a BenefitMeterCreditCreateMetadata2
-func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) AsBenefitMeterCreditCreateMetadata2() (BenefitMeterCreditCreateMetadata2, error) {
-	var body BenefitMeterCreditCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditCreateMetadata2 overwrites any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as the provided BenefitMeterCreditCreateMetadata2
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) FromBenefitMeterCreditCreateMetadata2(v BenefitMeterCreditCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditCreateMetadata2 performs a merge with any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditCreateMetadata2
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMeterCreditCreateMetadata2(v BenefitMeterCreditCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCreditCreateMetadata3 returns the union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as a BenefitMeterCreditCreateMetadata3
-func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) AsBenefitMeterCreditCreateMetadata3() (BenefitMeterCreditCreateMetadata3, error) {
-	var body BenefitMeterCreditCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditCreateMetadata3 overwrites any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as the provided BenefitMeterCreditCreateMetadata3
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) FromBenefitMeterCreditCreateMetadata3(v BenefitMeterCreditCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditCreateMetadata3 performs a merge with any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditCreateMetadata3
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMeterCreditCreateMetadata3(v BenefitMeterCreditCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
 	return err
 }
