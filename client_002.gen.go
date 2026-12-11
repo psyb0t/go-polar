@@ -10738,6 +10738,7 @@ type Organization struct {
 	Slug string `json:"slug"`
 
 	// Socials Links to social profiles.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	Socials []OrganizationSocialLink `json:"socials"`
 
 	// SsoEnforced Whether members must access this organization through its SSO connection.
@@ -10861,6 +10862,7 @@ type OrganizationCreate struct {
 	Slug string `json:"slug"`
 
 	// Socials Link to social profiles.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	Socials              *[]OrganizationSocialLink         `json:"socials,omitempty"`
 	SubscriptionSettings *OrganizationSubscriptionSettings `json:"subscription_settings,omitempty"`
 
@@ -11094,6 +11096,7 @@ type OrganizationUpdate struct {
 	Name            *string                            `json:"name,omitempty"`
 
 	// Socials Links to social profiles.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	Socials *[]OrganizationSocialLink `json:"socials,omitempty"`
 
 	// SsoEnforced Whether members must access this organization through its SSO connection. Turning this on requires an active SSO session for this organization and at least one enabled SSO connection.

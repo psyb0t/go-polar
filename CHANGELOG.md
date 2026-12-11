@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.5.2, 2026-12-11
+
+- Marked the `Socials` field as deprecated in `Organization`, `OrganizationCreate` and `OrganizationUpdate`. The upstream spec deprecates it without giving a reason. The field itself is unchanged.
+- Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12. This picks up the standard library `net/http` fixes for GO-2026-7049, GO-2026-7051 and GO-2026-7052 reported by govulncheck.
+- Updated `Dockerfile.dev` and the setup reference to Go 1.26.12.
+
 ## v0.5.1, 2026-12-02
 
 - Added the `IdTokenSignedResponseAlg` field to `OAuth2ClientConfiguration` and `OAuth2ClientConfigurationUpdate`. It is an optional pointer that defaults to RS256 on the server.
