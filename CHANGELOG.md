@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.6.0, 2026-12-16
+
+- Breaking: changed the `ClientId` and `ClientSecret` fields of `RevokeTokenRequest` from `string` to `*string`. Both are now optional and use `omitempty` in JSON. Callers that assign plain strings must pass pointers.
+
 ## v0.5.2, 2026-12-11
 
 - Marked the `Socials` field as deprecated in `Organization`, `OrganizationCreate` and `OrganizationUpdate`. The upstream spec deprecates it without giving a reason. The field itself is unchanged.

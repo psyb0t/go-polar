@@ -12797,8 +12797,8 @@ type ResourceNotFoundError string
 
 // RevokeTokenRequest defines model for RevokeTokenRequest.
 type RevokeTokenRequest struct {
-	ClientId      string                           `json:"client_id"`
-	ClientSecret  string                           `json:"client_secret"`
+	ClientId      *string                          `json:"client_id,omitempty"`
+	ClientSecret  *string                          `json:"client_secret,omitempty"`
 	Token         string                           `json:"token"`
 	TokenTypeHint *RevokeTokenRequestTokenTypeHint `json:"token_type_hint,omitempty"`
 }
