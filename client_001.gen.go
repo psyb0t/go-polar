@@ -10815,6 +10815,7 @@ const (
 	ScopeEventsWrite                   Scope = "events:write"
 	ScopeFilesRead                     Scope = "files:read"
 	ScopeFilesWrite                    Scope = "files:write"
+	ScopeIdentityTokensWrite           Scope = "identity_tokens:write"
 	ScopeLicenseKeysRead               Scope = "license_keys:read"
 	ScopeLicenseKeysWrite              Scope = "license_keys:write"
 	ScopeMemberSessionsWrite           Scope = "member_sessions:write"
@@ -10911,6 +10912,8 @@ func (e Scope) Valid() bool {
 	case ScopeFilesRead:
 		return true
 	case ScopeFilesWrite:
+		return true
+	case ScopeIdentityTokensWrite:
 		return true
 	case ScopeLicenseKeysRead:
 		return true
@@ -20007,6 +20010,3 @@ type BenefitSlackSharedChannelUpdate struct {
 	Properties *BenefitSlackSharedChannelCreateProperties                                `json:"properties,omitempty"`
 	Type       BenefitSlackSharedChannelUpdateType                                       `json:"type"`
 }
-
-// BenefitSlackSharedChannelUpdateMetadata0 defines model for BenefitSlackSharedChannelUpdate.Metadata.0.
-type BenefitSlackSharedChannelUpdateMetadata0 = string

@@ -13,6 +13,9 @@ import (
 	openapi_types "github.com/oapi-codegen/runtime/types"
 )
 
+// BenefitSlackSharedChannelUpdateMetadata0 defines model for BenefitSlackSharedChannelUpdate.Metadata.0.
+type BenefitSlackSharedChannelUpdateMetadata0 = string
+
 // BenefitSlackSharedChannelUpdateMetadata1 defines model for BenefitSlackSharedChannelUpdate.Metadata.1.
 type BenefitSlackSharedChannelUpdateMetadata1 = int
 

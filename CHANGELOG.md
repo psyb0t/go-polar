@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.6.1, 2026-12-17
+
+- Regenerated the generated code (2 files changed, 6 insertions(+), 3 deletions(-)).
+- `ScopeIdentityTokensWrite`: added.
+
 ## v0.6.0, 2026-12-16
 
 - Breaking: changed the `ClientId` and `ClientSecret` fields of `RevokeTokenRequest` from `string` to `*string`. Both are now optional and use `omitempty` in JSON. Callers that assign plain strings must pass pointers.
