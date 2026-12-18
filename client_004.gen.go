@@ -4710,8 +4710,8 @@ type ClientInterface interface {
 	//
 	// Create a customer session.
 	//
-	// For organizations with `member_model_enabled`, this will automatically
-	// create a member session for the owner member of the customer.
+	// This automatically creates a member session for the owner member
+	// of the customer.
 	//
 	// **Scopes**: `customer_sessions:write`
 	//
@@ -4724,8 +4724,8 @@ type ClientInterface interface {
 	//
 	// Create a customer session.
 	//
-	// For organizations with `member_model_enabled`, this will automatically
-	// create a member session for the owner member of the customer.
+	// This automatically creates a member session for the owner member
+	// of the customer.
 	//
 	// **Scopes**: `customer_sessions:write`
 	//
@@ -8218,8 +8218,8 @@ func (c *Client) CustomerSeatsResendInvitation(ctx context.Context, seatId strin
 //
 // Create a customer session.
 //
-// For organizations with `member_model_enabled`, this will automatically
-// create a member session for the owner member of the customer.
+// This automatically creates a member session for the owner member
+// of the customer.
 //
 // **Scopes**: `customer_sessions:write`
 //
@@ -8242,8 +8242,8 @@ func (c *Client) CustomerSessionsCreateWithBody(ctx context.Context, contentType
 //
 // Create a customer session.
 //
-// For organizations with `member_model_enabled`, this will automatically
-// create a member session for the owner member of the customer.
+// This automatically creates a member session for the owner member
+// of the customer.
 //
 // **Scopes**: `customer_sessions:write`
 //

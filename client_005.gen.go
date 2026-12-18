@@ -2617,8 +2617,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Create a customer session.
 	//
-	// For organizations with `member_model_enabled`, this will automatically
-	// create a member session for the owner member of the customer.
+	// This automatically creates a member session for the owner member
+	// of the customer.
 	//
 	// **Scopes**: `customer_sessions:write`
 	//
@@ -2631,8 +2631,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Create a customer session.
 	//
-	// For organizations with `member_model_enabled`, this will automatically
-	// create a member session for the owner member of the customer.
+	// This automatically creates a member session for the owner member
+	// of the customer.
 	//
 	// **Scopes**: `customer_sessions:write`
 	//
@@ -15411,8 +15411,8 @@ func (c *ClientWithResponses) CustomerSeatsResendInvitationWithResponse(ctx cont
 //
 // Create a customer session.
 //
-// For organizations with `member_model_enabled`, this will automatically
-// create a member session for the owner member of the customer.
+// This automatically creates a member session for the owner member
+// of the customer.
 //
 // **Scopes**: `customer_sessions:write`
 //
@@ -15431,8 +15431,8 @@ func (c *ClientWithResponses) CustomerSessionsCreateWithBodyWithResponse(ctx con
 //
 // Create a customer session.
 //
-// For organizations with `member_model_enabled`, this will automatically
-// create a member session for the owner member of the customer.
+// This automatically creates a member session for the owner member
+// of the customer.
 //
 // **Scopes**: `customer_sessions:write`
 //

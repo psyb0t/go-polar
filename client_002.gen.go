@@ -4364,10 +4364,10 @@ type CustomerSeat struct {
 	// CustomerEmail The assigned customer email
 	CustomerEmail *string `json:"customer_email"`
 
-	// CustomerId The customer ID. When member_model_enabled is true, this is the billing customer (purchaser). When false, this is the seat member customer.
+	// CustomerId The billing customer ID (purchaser).
 	CustomerId *openapi_types.UUID `json:"customer_id"`
 
-	// Email Email of the seat member (set when member_model_enabled is true)
+	// Email Email of the seat member
 	Email *string `json:"email"`
 
 	// Id The seat ID
@@ -4473,7 +4473,7 @@ type CustomerSessionCustomerExternalIDCreate struct {
 	// ExternalMemberId External ID of the member to create a session for. Alternative to `member_id`.
 	ExternalMemberId *string `json:"external_member_id,omitempty"`
 
-	// MemberId ID of the member to create a session for. When not provided and the organization has `member_model_enabled`, the owner member of the customer will be used for individual customers.
+	// MemberId ID of the member to create a session for. When not provided, the owner member of the customer will be used for individual customers.
 	MemberId *string `json:"member_id,omitempty"`
 
 	// ReturnUrl When set, a back button will be shown in the customer portal to return to this URL.
@@ -4490,7 +4490,7 @@ type CustomerSessionCustomerIDCreate struct {
 	// ExternalMemberId External ID of the member to create a session for. Alternative to `member_id`.
 	ExternalMemberId *string `json:"external_member_id,omitempty"`
 
-	// MemberId ID of the member to create a session for. When not provided and the organization has `member_model_enabled`, the owner member of the customer will be used for individual customers.
+	// MemberId ID of the member to create a session for. When not provided, the owner member of the customer will be used for individual customers.
 	MemberId *string `json:"member_id,omitempty"`
 
 	// ReturnUrl When set, a back button will be shown in the customer portal to return to this URL.

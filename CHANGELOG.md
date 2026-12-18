@@ -2,6 +2,13 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.6.2, 2026-12-18
+
+- The doc comment on `CustomerSeat.CustomerId` now says it is the billing customer (purchaser). It no longer describes the `member_model_enabled` case. The `CustomerSeat.Email` comment drops its `member_model_enabled` note.
+- The doc comments on the `MemberId` field of `CustomerSessionCustomerExternalIDCreate` and `CustomerSessionCustomerIDCreate` now say the owner member is used when none is given. They no longer mention `member_model_enabled`.
+- The doc comments on `CustomerSessionsCreate` and its `WithBody` and `WithResponse` variants, in `ClientInterface`, `ClientWithResponsesInterface`, `Client` and `ClientWithResponses`, now say the call always creates a member session for the owner member.
+- No types, fields or signatures changed.
+
 ## v0.6.1, 2026-12-17
 
 - Regenerated the generated code (2 files changed, 6 insertions(+), 3 deletions(-)).
