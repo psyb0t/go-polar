@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.6.3, 2026-12-29
+
+- The doc comment on `WebhookSubscriptionCreatedPayload` now says the subscription `status` is `active`, or `trialing` if it starts with a trial. It no longer says the status might not be `active` yet.
+- The doc comments on the `Anonymize` field of `CustomersDeleteParams` and `CustomersDeleteExternalParams` now say the customer's member records are anonymized too.
+- No types, fields or signatures changed.
+
 ## v0.6.2, 2026-12-18
 
 - The doc comment on `CustomerSeat.CustomerId` now says it is the billing customer (purchaser). It no longer describes the `member_model_enabled` case. The `CustomerSeat.Email` comment drops its `member_model_enabled` note.

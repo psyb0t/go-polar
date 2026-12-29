@@ -15816,7 +15816,7 @@ type WebhookSubscriptionCanceledPayloadType string
 
 // WebhookSubscriptionCreatedPayload Sent when a new subscription is created.
 //
-// When this event occurs, the subscription `status` might not be `active` yet, as Polar can still have to wait for the first payment to be processed.
+// The subscription `status` is `active`, or `trialing` if it starts with a trial.
 //
 // **Discord & Slack support:** Full
 type WebhookSubscriptionCreatedPayload struct {
@@ -16402,7 +16402,7 @@ type CustomersListParams struct {
 
 // CustomersDeleteExternalParams defines parameters for CustomersDeleteExternal.
 type CustomersDeleteExternalParams struct {
-	// Anonymize If true, also anonymize the customer's personal data for GDPR compliance.
+	// Anonymize If true, also anonymize the customer's personal data for GDPR compliance. The customer's member records are anonymized too.
 	Anonymize *bool `form:"anonymize,omitempty" json:"anonymize,omitempty"`
 }
 
@@ -16432,7 +16432,7 @@ type CustomersListPaymentMethodsExternalParams struct {
 
 // CustomersDeleteParams defines parameters for CustomersDelete.
 type CustomersDeleteParams struct {
-	// Anonymize If true, also anonymize the customer's personal data for GDPR compliance. This replaces email with a hashed version, hashes name and billing name (name preserved for businesses with tax_id), clears billing address, and removes OAuth account data.
+	// Anonymize If true, also anonymize the customer's personal data for GDPR compliance. This replaces email with a hashed version, hashes name and billing name (name preserved for businesses with tax_id), clears billing address, and removes OAuth account data. The customer's member records are anonymized too.
 	Anonymize *bool `form:"anonymize,omitempty" json:"anonymize,omitempty"`
 }
 
