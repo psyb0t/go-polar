@@ -1543,6 +1543,21 @@ func (e AggregationFunction) Valid() bool {
 	}
 }
 
+// Defines values for AlreadyActiveSubscriptionErrorCode.
+const (
+	AlreadyActiveSubscriptionErrorCodeAlreadyActiveSubscription AlreadyActiveSubscriptionErrorCode = "AlreadyActiveSubscription"
+)
+
+// Valid indicates whether the value is a known member of the AlreadyActiveSubscriptionErrorCode enum.
+func (e AlreadyActiveSubscriptionErrorCode) Valid() bool {
+	switch e {
+	case AlreadyActiveSubscriptionErrorCodeAlreadyActiveSubscription:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AlreadyActiveSubscriptionErrorError.
 const (
 	AlreadyActiveSubscriptionErrorErrorAlreadyActiveSubscriptionError AlreadyActiveSubscriptionErrorError = "AlreadyActiveSubscriptionError"
@@ -1573,6 +1588,21 @@ func (e AlreadyCanceledSubscriptionError) Valid() bool {
 	}
 }
 
+// Defines values for AmbiguousExternalBenefitIDError.
+const (
+	AmbiguousExternalBenefitIDErrorAmbiguousExternalBenefitID AmbiguousExternalBenefitIDError = "AmbiguousExternalBenefitID"
+)
+
+// Valid indicates whether the value is a known member of the AmbiguousExternalBenefitIDError enum.
+func (e AmbiguousExternalBenefitIDError) Valid() bool {
+	switch e {
+	case AmbiguousExternalBenefitIDErrorAmbiguousExternalBenefitID:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AmbiguousExternalCustomerIDError.
 const (
 	AmbiguousExternalCustomerIDErrorAmbiguousExternalCustomerID AmbiguousExternalCustomerIDError = "AmbiguousExternalCustomerID"
@@ -1582,6 +1612,51 @@ const (
 func (e AmbiguousExternalCustomerIDError) Valid() bool {
 	switch e {
 	case AmbiguousExternalCustomerIDErrorAmbiguousExternalCustomerID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AmbiguousExternalMeterIDError.
+const (
+	AmbiguousExternalMeterIDErrorAmbiguousExternalMeterID AmbiguousExternalMeterIDError = "AmbiguousExternalMeterID"
+)
+
+// Valid indicates whether the value is a known member of the AmbiguousExternalMeterIDError enum.
+func (e AmbiguousExternalMeterIDError) Valid() bool {
+	switch e {
+	case AmbiguousExternalMeterIDErrorAmbiguousExternalMeterID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AmbiguousExternalOrganizationIDError.
+const (
+	AmbiguousExternalOrganizationIDErrorAmbiguousExternalOrganizationID AmbiguousExternalOrganizationIDError = "AmbiguousExternalOrganizationID"
+)
+
+// Valid indicates whether the value is a known member of the AmbiguousExternalOrganizationIDError enum.
+func (e AmbiguousExternalOrganizationIDError) Valid() bool {
+	switch e {
+	case AmbiguousExternalOrganizationIDErrorAmbiguousExternalOrganizationID:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AmbiguousExternalProductIDError.
+const (
+	AmbiguousExternalProductIDErrorAmbiguousExternalProductID AmbiguousExternalProductIDError = "AmbiguousExternalProductID"
+)
+
+// Valid indicates whether the value is a known member of the AmbiguousExternalProductIDError enum.
+func (e AmbiguousExternalProductIDError) Valid() bool {
+	switch e {
+	case AmbiguousExternalProductIDErrorAmbiguousExternalProductID:
 		return true
 	default:
 		return false
@@ -2302,6 +2377,21 @@ func (e BenefitGitHubRepositoryUpdateType) Valid() bool {
 	}
 }
 
+// Defines values for BenefitGrantAlreadyExistsError.
+const (
+	BenefitGrantAlreadyExistsErrorBenefitGrantAlreadyExists BenefitGrantAlreadyExistsError = "BenefitGrantAlreadyExists"
+)
+
+// Valid indicates whether the value is a known member of the BenefitGrantAlreadyExistsError enum.
+func (e BenefitGrantAlreadyExistsError) Valid() bool {
+	switch e {
+	case BenefitGrantAlreadyExistsErrorBenefitGrantAlreadyExists:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for BenefitGrantGitHubRepositoryPropertiesPermission.
 const (
 	BenefitGrantGitHubRepositoryPropertiesPermissionAdmin    BenefitGrantGitHubRepositoryPropertiesPermission = "admin"
@@ -2479,6 +2569,66 @@ const (
 func (e BenefitLicenseKeysUpdateType) Valid() bool {
 	switch e {
 	case BenefitLicenseKeysUpdateTypeLicenseKeys:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BenefitManuallyGrantedEventName.
+const (
+	BenefitManuallyGrantedEventNameBenefitManuallyGranted BenefitManuallyGrantedEventName = "benefit.manually_granted"
+)
+
+// Valid indicates whether the value is a known member of the BenefitManuallyGrantedEventName enum.
+func (e BenefitManuallyGrantedEventName) Valid() bool {
+	switch e {
+	case BenefitManuallyGrantedEventNameBenefitManuallyGranted:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BenefitManuallyGrantedEventSource.
+const (
+	BenefitManuallyGrantedEventSourceSystem BenefitManuallyGrantedEventSource = "system"
+)
+
+// Valid indicates whether the value is a known member of the BenefitManuallyGrantedEventSource enum.
+func (e BenefitManuallyGrantedEventSource) Valid() bool {
+	switch e {
+	case BenefitManuallyGrantedEventSourceSystem:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BenefitManuallyRevokedEventName.
+const (
+	BenefitManuallyRevokedEventNameBenefitManuallyRevoked BenefitManuallyRevokedEventName = "benefit.manually_revoked"
+)
+
+// Valid indicates whether the value is a known member of the BenefitManuallyRevokedEventName enum.
+func (e BenefitManuallyRevokedEventName) Valid() bool {
+	switch e {
+	case BenefitManuallyRevokedEventNameBenefitManuallyRevoked:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BenefitManuallyRevokedEventSource.
+const (
+	BenefitManuallyRevokedEventSourceSystem BenefitManuallyRevokedEventSource = "system"
+)
+
+// Valid indicates whether the value is a known member of the BenefitManuallyRevokedEventSource enum.
+func (e BenefitManuallyRevokedEventSource) Valid() bool {
+	switch e {
+	case BenefitManuallyRevokedEventSourceSystem:
 		return true
 	default:
 		return false
@@ -2701,6 +2851,21 @@ func (e BenefitSortProperty) Valid() bool {
 	}
 }
 
+// Defines values for BenefitSubscriberOrganizationProrationBehavior1.
+const (
+	BenefitSubscriberOrganizationProrationBehavior1Auto BenefitSubscriberOrganizationProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the BenefitSubscriberOrganizationProrationBehavior1 enum.
+func (e BenefitSubscriberOrganizationProrationBehavior1) Valid() bool {
+	switch e {
+	case BenefitSubscriberOrganizationProrationBehavior1Auto:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for BenefitType.
 const (
 	BenefitTypeCustom             BenefitType = "custom"
@@ -2731,6 +2896,36 @@ func (e BenefitType) Valid() bool {
 	case BenefitTypeMeterCredit:
 		return true
 	case BenefitTypeSlackSharedChannel:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BenefitUnrevokedEventName.
+const (
+	BenefitUnrevokedEventNameBenefitUnrevoked BenefitUnrevokedEventName = "benefit.unrevoked"
+)
+
+// Valid indicates whether the value is a known member of the BenefitUnrevokedEventName enum.
+func (e BenefitUnrevokedEventName) Valid() bool {
+	switch e {
+	case BenefitUnrevokedEventNameBenefitUnrevoked:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for BenefitUnrevokedEventSource.
+const (
+	BenefitUnrevokedEventSourceSystem BenefitUnrevokedEventSource = "system"
+)
+
+// Valid indicates whether the value is a known member of the BenefitUnrevokedEventSource enum.
+func (e BenefitUnrevokedEventSource) Valid() bool {
+	switch e {
+	case BenefitUnrevokedEventSourceSystem:
 		return true
 	default:
 		return false
@@ -2839,6 +3034,42 @@ func (e CardPaymentMethod) Valid() bool {
 	}
 }
 
+// Defines values for CatalogStatus.
+const (
+	CatalogStatusArchived CatalogStatus = "archived"
+	CatalogStatusDraft    CatalogStatus = "draft"
+	CatalogStatusLive     CatalogStatus = "live"
+)
+
+// Valid indicates whether the value is a known member of the CatalogStatus enum.
+func (e CatalogStatus) Valid() bool {
+	switch e {
+	case CatalogStatusArchived:
+		return true
+	case CatalogStatusDraft:
+		return true
+	case CatalogStatusLive:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CheckoutConfirmSharedPaymentTokenAllowTrial.
+const (
+	CheckoutConfirmSharedPaymentTokenAllowTrialFalse CheckoutConfirmSharedPaymentTokenAllowTrial = false
+)
+
+// Valid indicates whether the value is a known member of the CheckoutConfirmSharedPaymentTokenAllowTrial enum.
+func (e CheckoutConfirmSharedPaymentTokenAllowTrial) Valid() bool {
+	switch e {
+	case CheckoutConfirmSharedPaymentTokenAllowTrialFalse:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CheckoutConfirmStripeAllowTrial.
 const (
 	CheckoutConfirmStripeAllowTrialFalse CheckoutConfirmStripeAllowTrial = false
@@ -2878,36 +3109,6 @@ const (
 func (e CheckoutCreatedEventSource) Valid() bool {
 	switch e {
 	case CheckoutCreatedEventSourceSystem:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for CheckoutLinkCreateProductPaymentProcessor.
-const (
-	CheckoutLinkCreateProductPaymentProcessorStripe CheckoutLinkCreateProductPaymentProcessor = "stripe"
-)
-
-// Valid indicates whether the value is a known member of the CheckoutLinkCreateProductPaymentProcessor enum.
-func (e CheckoutLinkCreateProductPaymentProcessor) Valid() bool {
-	switch e {
-	case CheckoutLinkCreateProductPaymentProcessorStripe:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for CheckoutLinkCreateProductPricePaymentProcessor.
-const (
-	CheckoutLinkCreateProductPricePaymentProcessorStripe CheckoutLinkCreateProductPricePaymentProcessor = "stripe"
-)
-
-// Valid indicates whether the value is a known member of the CheckoutLinkCreateProductPricePaymentProcessor enum.
-func (e CheckoutLinkCreateProductPricePaymentProcessor) Valid() bool {
-	switch e {
-	case CheckoutLinkCreateProductPricePaymentProcessorStripe:
 		return true
 	default:
 		return false
@@ -2974,6 +3175,21 @@ const (
 func (e CheckoutLockedError) Valid() bool {
 	switch e {
 	case CheckoutLockedErrorCheckoutLocked:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CheckoutOrganizationProrationBehavior1.
+const (
+	CheckoutOrganizationProrationBehavior1Auto CheckoutOrganizationProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the CheckoutOrganizationProrationBehavior1 enum.
+func (e CheckoutOrganizationProrationBehavior1) Valid() bool {
+	switch e {
+	case CheckoutOrganizationProrationBehavior1Auto:
 		return true
 	default:
 		return false
@@ -5209,6 +5425,36 @@ func (e CustomerIndividualCreateType) Valid() bool {
 	}
 }
 
+// Defines values for CustomerMeterCreditExternalIDConflictError.
+const (
+	CustomerMeterCreditExternalIDConflictErrorCustomerMeterCreditExternalIDConflict CustomerMeterCreditExternalIDConflictError = "CustomerMeterCreditExternalIDConflict"
+)
+
+// Valid indicates whether the value is a known member of the CustomerMeterCreditExternalIDConflictError enum.
+func (e CustomerMeterCreditExternalIDConflictError) Valid() bool {
+	switch e {
+	case CustomerMeterCreditExternalIDConflictErrorCustomerMeterCreditExternalIDConflict:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CustomerMeterCreditNotReversibleError.
+const (
+	CustomerMeterCreditNotReversibleErrorCustomerMeterCreditNotReversible CustomerMeterCreditNotReversibleError = "CustomerMeterCreditNotReversible"
+)
+
+// Valid indicates whether the value is a known member of the CustomerMeterCreditNotReversibleError enum.
+func (e CustomerMeterCreditNotReversibleError) Valid() bool {
+	switch e {
+	case CustomerMeterCreditNotReversibleErrorCustomerMeterCreditNotReversible:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for CustomerMeterSortProperty.
 const (
 	CustomerMeterSortPropertyBalance            CustomerMeterSortProperty = "balance"
@@ -5326,6 +5572,21 @@ func (e CustomerOrderSortProperty) Valid() bool {
 	case CustomerOrderSortPropertyProduct:
 		return true
 	case CustomerOrderSortPropertySubscription:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CustomerOrganizationProrationBehavior1.
+const (
+	CustomerOrganizationProrationBehavior1Auto CustomerOrganizationProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the CustomerOrganizationProrationBehavior1 enum.
+func (e CustomerOrganizationProrationBehavior1) Valid() bool {
+	switch e {
+	case CustomerOrganizationProrationBehavior1Auto:
 		return true
 	default:
 		return false
@@ -5746,6 +6007,102 @@ func (e DisputeAutoAcceptNotEnabledError) Valid() bool {
 	}
 }
 
+// Defines values for DisputeEvidenceField.
+const (
+	DisputeEvidenceFieldAccessActivityLog            DisputeEvidenceField = "access_activity_log"
+	DisputeEvidenceFieldCancellationPolicy           DisputeEvidenceField = "cancellation_policy"
+	DisputeEvidenceFieldCancellationPolicyDisclosure DisputeEvidenceField = "cancellation_policy_disclosure"
+	DisputeEvidenceFieldCancellationRebuttal         DisputeEvidenceField = "cancellation_rebuttal"
+	DisputeEvidenceFieldCustomerCommunication        DisputeEvidenceField = "customer_communication"
+	DisputeEvidenceFieldCustomerEmailAddress         DisputeEvidenceField = "customer_email_address"
+	DisputeEvidenceFieldCustomerName                 DisputeEvidenceField = "customer_name"
+	DisputeEvidenceFieldCustomerPurchaseIp           DisputeEvidenceField = "customer_purchase_ip"
+	DisputeEvidenceFieldDuplicateChargeDocumentation DisputeEvidenceField = "duplicate_charge_documentation"
+	DisputeEvidenceFieldDuplicateChargeExplanation   DisputeEvidenceField = "duplicate_charge_explanation"
+	DisputeEvidenceFieldProductDescription           DisputeEvidenceField = "product_description"
+	DisputeEvidenceFieldRefundPolicy                 DisputeEvidenceField = "refund_policy"
+	DisputeEvidenceFieldRefundPolicyDisclosure       DisputeEvidenceField = "refund_policy_disclosure"
+	DisputeEvidenceFieldRefundRefusalExplanation     DisputeEvidenceField = "refund_refusal_explanation"
+	DisputeEvidenceFieldUncategorizedFile            DisputeEvidenceField = "uncategorized_file"
+	DisputeEvidenceFieldUncategorizedText            DisputeEvidenceField = "uncategorized_text"
+)
+
+// Valid indicates whether the value is a known member of the DisputeEvidenceField enum.
+func (e DisputeEvidenceField) Valid() bool {
+	switch e {
+	case DisputeEvidenceFieldAccessActivityLog:
+		return true
+	case DisputeEvidenceFieldCancellationPolicy:
+		return true
+	case DisputeEvidenceFieldCancellationPolicyDisclosure:
+		return true
+	case DisputeEvidenceFieldCancellationRebuttal:
+		return true
+	case DisputeEvidenceFieldCustomerCommunication:
+		return true
+	case DisputeEvidenceFieldCustomerEmailAddress:
+		return true
+	case DisputeEvidenceFieldCustomerName:
+		return true
+	case DisputeEvidenceFieldCustomerPurchaseIp:
+		return true
+	case DisputeEvidenceFieldDuplicateChargeDocumentation:
+		return true
+	case DisputeEvidenceFieldDuplicateChargeExplanation:
+		return true
+	case DisputeEvidenceFieldProductDescription:
+		return true
+	case DisputeEvidenceFieldRefundPolicy:
+		return true
+	case DisputeEvidenceFieldRefundPolicyDisclosure:
+		return true
+	case DisputeEvidenceFieldRefundRefusalExplanation:
+		return true
+	case DisputeEvidenceFieldUncategorizedFile:
+		return true
+	case DisputeEvidenceFieldUncategorizedText:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DisputeEvidenceKind.
+const (
+	DisputeEvidenceKindFile DisputeEvidenceKind = "file"
+	DisputeEvidenceKindText DisputeEvidenceKind = "text"
+)
+
+// Valid indicates whether the value is a known member of the DisputeEvidenceKind enum.
+func (e DisputeEvidenceKind) Valid() bool {
+	switch e {
+	case DisputeEvidenceKindFile:
+		return true
+	case DisputeEvidenceKindText:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for DisputeEvidenceSource.
+const (
+	DisputeEvidenceSourceMerchant DisputeEvidenceSource = "merchant"
+	DisputeEvidenceSourcePlatform DisputeEvidenceSource = "platform"
+)
+
+// Valid indicates whether the value is a known member of the DisputeEvidenceSource enum.
+func (e DisputeEvidenceSource) Valid() bool {
+	switch e {
+	case DisputeEvidenceSourceMerchant:
+		return true
+	case DisputeEvidenceSourcePlatform:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for DisputeNotOpenErrorError.
 const (
 	DisputeNotOpenErrorErrorDisputeNotOpenError DisputeNotOpenErrorError = "DisputeNotOpenError"
@@ -6067,6 +6424,21 @@ func (e GrantedLicenseKeyStatus) Valid() bool {
 	}
 }
 
+// Defines values for HostedPortalUnavailableError.
+const (
+	HostedPortalUnavailableErrorHostedPortalUnavailable HostedPortalUnavailableError = "HostedPortalUnavailable"
+)
+
+// Valid indicates whether the value is a known member of the HostedPortalUnavailableError enum.
+func (e HostedPortalUnavailableError) Valid() bool {
+	switch e {
+	case HostedPortalUnavailableErrorHostedPortalUnavailable:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for InactiveSubscriptionError.
 const (
 	InactiveSubscriptionErrorInactiveSubscription InactiveSubscriptionError = "InactiveSubscription"
@@ -6133,120 +6505,6 @@ func (e KrCardPaymentMethod) Valid() bool {
 	}
 }
 
-// Defines values for LegacyOrganizationStatus.
-const (
-	LegacyOrganizationStatusActive      LegacyOrganizationStatus = "active"
-	LegacyOrganizationStatusCreated     LegacyOrganizationStatus = "created"
-	LegacyOrganizationStatusDenied      LegacyOrganizationStatus = "denied"
-	LegacyOrganizationStatusUnderReview LegacyOrganizationStatus = "under_review"
-)
-
-// Valid indicates whether the value is a known member of the LegacyOrganizationStatus enum.
-func (e LegacyOrganizationStatus) Valid() bool {
-	switch e {
-	case LegacyOrganizationStatusActive:
-		return true
-	case LegacyOrganizationStatusCreated:
-		return true
-	case LegacyOrganizationStatusDenied:
-		return true
-	case LegacyOrganizationStatusUnderReview:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for LegacyRecurringProductPriceCustomAmountType.
-const (
-	LegacyRecurringProductPriceCustomAmountTypeCustom LegacyRecurringProductPriceCustomAmountType = "custom"
-)
-
-// Valid indicates whether the value is a known member of the LegacyRecurringProductPriceCustomAmountType enum.
-func (e LegacyRecurringProductPriceCustomAmountType) Valid() bool {
-	switch e {
-	case LegacyRecurringProductPriceCustomAmountTypeCustom:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for LegacyRecurringProductPriceCustomLegacy.
-const (
-	LegacyRecurringProductPriceCustomLegacyTrue LegacyRecurringProductPriceCustomLegacy = true
-)
-
-// Valid indicates whether the value is a known member of the LegacyRecurringProductPriceCustomLegacy enum.
-func (e LegacyRecurringProductPriceCustomLegacy) Valid() bool {
-	switch e {
-	case LegacyRecurringProductPriceCustomLegacyTrue:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for LegacyRecurringProductPriceCustomType.
-const (
-	LegacyRecurringProductPriceCustomTypeRecurring LegacyRecurringProductPriceCustomType = "recurring"
-)
-
-// Valid indicates whether the value is a known member of the LegacyRecurringProductPriceCustomType enum.
-func (e LegacyRecurringProductPriceCustomType) Valid() bool {
-	switch e {
-	case LegacyRecurringProductPriceCustomTypeRecurring:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for LegacyRecurringProductPriceFixedAmountType.
-const (
-	LegacyRecurringProductPriceFixedAmountTypeFixed LegacyRecurringProductPriceFixedAmountType = "fixed"
-)
-
-// Valid indicates whether the value is a known member of the LegacyRecurringProductPriceFixedAmountType enum.
-func (e LegacyRecurringProductPriceFixedAmountType) Valid() bool {
-	switch e {
-	case LegacyRecurringProductPriceFixedAmountTypeFixed:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for LegacyRecurringProductPriceFixedLegacy.
-const (
-	LegacyRecurringProductPriceFixedLegacyTrue LegacyRecurringProductPriceFixedLegacy = true
-)
-
-// Valid indicates whether the value is a known member of the LegacyRecurringProductPriceFixedLegacy enum.
-func (e LegacyRecurringProductPriceFixedLegacy) Valid() bool {
-	switch e {
-	case LegacyRecurringProductPriceFixedLegacyTrue:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for LegacyRecurringProductPriceFixedType.
-const (
-	LegacyRecurringProductPriceFixedTypeRecurring LegacyRecurringProductPriceFixedType = "recurring"
-)
-
-// Valid indicates whether the value is a known member of the LegacyRecurringProductPriceFixedType enum.
-func (e LegacyRecurringProductPriceFixedType) Valid() bool {
-	switch e {
-	case LegacyRecurringProductPriceFixedTypeRecurring:
-		return true
-	default:
-		return false
-	}
-}
-
 // Defines values for LicenseKeyStatus.
 const (
 	LicenseKeyStatusDisabled LicenseKeyStatus = "disabled"
@@ -6262,6 +6520,21 @@ func (e LicenseKeyStatus) Valid() bool {
 	case LicenseKeyStatusGranted:
 		return true
 	case LicenseKeyStatusRevoked:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ManualRetryLimitExceededError.
+const (
+	ManualRetryLimitExceededErrorManualRetryLimitExceeded ManualRetryLimitExceededError = "ManualRetryLimitExceeded"
+)
+
+// Valid indicates whether the value is a known member of the ManualRetryLimitExceededError enum.
+func (e ManualRetryLimitExceededError) Valid() bool {
+	switch e {
+	case ManualRetryLimitExceededErrorManualRetryLimitExceeded:
 		return true
 	default:
 		return false
@@ -6349,6 +6622,30 @@ const (
 func (e MeterCreditEventSource) Valid() bool {
 	switch e {
 	case MeterCreditEventSourceSystem:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MeterCreditedMetadataReason.
+const (
+	MeterCreditedMetadataReasonBenefit            MeterCreditedMetadataReason = "benefit"
+	MeterCreditedMetadataReasonManual             MeterCreditedMetadataReason = "manual"
+	MeterCreditedMetadataReasonMeterVersionChange MeterCreditedMetadataReason = "meter_version_change"
+	MeterCreditedMetadataReasonOverdraft          MeterCreditedMetadataReason = "overdraft"
+)
+
+// Valid indicates whether the value is a known member of the MeterCreditedMetadataReason enum.
+func (e MeterCreditedMetadataReason) Valid() bool {
+	switch e {
+	case MeterCreditedMetadataReasonBenefit:
+		return true
+	case MeterCreditedMetadataReasonManual:
+		return true
+	case MeterCreditedMetadataReasonMeterVersionChange:
+		return true
+	case MeterCreditedMetadataReasonOverdraft:
 		return true
 	default:
 		return false
@@ -6802,6 +7099,21 @@ const (
 func (e OrderNotEligibleForInvoiceError) Valid() bool {
 	switch e {
 	case OrderNotEligibleForInvoiceErrorOrderNotEligibleForInvoice:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrderNotEligibleForRetryError.
+const (
+	OrderNotEligibleForRetryErrorOrderNotEligibleForRetry OrderNotEligibleForRetryError = "OrderNotEligibleForRetry"
+)
+
+// Valid indicates whether the value is a known member of the OrderNotEligibleForRetryError enum.
+func (e OrderNotEligibleForRetryError) Valid() bool {
+	switch e {
+	case OrderNotEligibleForRetryErrorOrderNotEligibleForRetry:
 		return true
 	default:
 		return false
@@ -7783,6 +8095,21 @@ func (e OrganizationCountry) Valid() bool {
 	}
 }
 
+// Defines values for OrganizationProrationBehavior1.
+const (
+	OrganizationProrationBehavior1Auto OrganizationProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationProrationBehavior1 enum.
+func (e OrganizationProrationBehavior1) Valid() bool {
+	switch e {
+	case OrganizationProrationBehavior1Auto:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for OrganizationAvatarFileCreateService.
 const (
 	OrganizationAvatarFileCreateServiceOrganizationAvatar OrganizationAvatarFileCreateService = "organization_avatar"
@@ -8572,27 +8899,87 @@ func (e OrganizationCreateCountry) Valid() bool {
 	}
 }
 
-// Defines values for OrganizationDetailsSwitchingFrom.
+// Defines values for OrganizationDetailsInputSwitchingFrom.
 const (
-	OrganizationDetailsSwitchingFromGumroad      OrganizationDetailsSwitchingFrom = "gumroad"
-	OrganizationDetailsSwitchingFromLemonSqueezy OrganizationDetailsSwitchingFrom = "lemon_squeezy"
-	OrganizationDetailsSwitchingFromOther        OrganizationDetailsSwitchingFrom = "other"
-	OrganizationDetailsSwitchingFromPaddle       OrganizationDetailsSwitchingFrom = "paddle"
-	OrganizationDetailsSwitchingFromStripe       OrganizationDetailsSwitchingFrom = "stripe"
+	OrganizationDetailsInputSwitchingFromGumroad      OrganizationDetailsInputSwitchingFrom = "gumroad"
+	OrganizationDetailsInputSwitchingFromLemonSqueezy OrganizationDetailsInputSwitchingFrom = "lemon_squeezy"
+	OrganizationDetailsInputSwitchingFromOther        OrganizationDetailsInputSwitchingFrom = "other"
+	OrganizationDetailsInputSwitchingFromPaddle       OrganizationDetailsInputSwitchingFrom = "paddle"
+	OrganizationDetailsInputSwitchingFromStripe       OrganizationDetailsInputSwitchingFrom = "stripe"
 )
 
-// Valid indicates whether the value is a known member of the OrganizationDetailsSwitchingFrom enum.
-func (e OrganizationDetailsSwitchingFrom) Valid() bool {
+// Valid indicates whether the value is a known member of the OrganizationDetailsInputSwitchingFrom enum.
+func (e OrganizationDetailsInputSwitchingFrom) Valid() bool {
 	switch e {
-	case OrganizationDetailsSwitchingFromGumroad:
+	case OrganizationDetailsInputSwitchingFromGumroad:
 		return true
-	case OrganizationDetailsSwitchingFromLemonSqueezy:
+	case OrganizationDetailsInputSwitchingFromLemonSqueezy:
 		return true
-	case OrganizationDetailsSwitchingFromOther:
+	case OrganizationDetailsInputSwitchingFromOther:
 		return true
-	case OrganizationDetailsSwitchingFromPaddle:
+	case OrganizationDetailsInputSwitchingFromPaddle:
 		return true
-	case OrganizationDetailsSwitchingFromStripe:
+	case OrganizationDetailsInputSwitchingFromStripe:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrganizationDomainAlreadyExistsError.
+const (
+	OrganizationDomainAlreadyExistsErrorOrganizationDomainAlreadyExists OrganizationDomainAlreadyExistsError = "OrganizationDomainAlreadyExists"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationDomainAlreadyExistsError enum.
+func (e OrganizationDomainAlreadyExistsError) Valid() bool {
+	switch e {
+	case OrganizationDomainAlreadyExistsErrorOrganizationDomainAlreadyExists:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrganizationDomainRequiredBySSOError.
+const (
+	OrganizationDomainRequiredBySSOErrorOrganizationDomainRequiredBySSO OrganizationDomainRequiredBySSOError = "OrganizationDomainRequiredBySSO"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationDomainRequiredBySSOError enum.
+func (e OrganizationDomainRequiredBySSOError) Valid() bool {
+	switch e {
+	case OrganizationDomainRequiredBySSOErrorOrganizationDomainRequiredBySSO:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrganizationDomainVerificationFailedError.
+const (
+	OrganizationDomainVerificationFailedErrorOrganizationDomainVerificationFailed OrganizationDomainVerificationFailedError = "OrganizationDomainVerificationFailed"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationDomainVerificationFailedError enum.
+func (e OrganizationDomainVerificationFailedError) Valid() bool {
+	switch e {
+	case OrganizationDomainVerificationFailedErrorOrganizationDomainVerificationFailed:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrganizationDomainVerifiedElsewhereError.
+const (
+	OrganizationDomainVerifiedElsewhereErrorOrganizationDomainVerifiedElsewhere OrganizationDomainVerifiedElsewhereError = "OrganizationDomainVerifiedElsewhere"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationDomainVerifiedElsewhereError enum.
+func (e OrganizationDomainVerifiedElsewhereError) Valid() bool {
+	switch e {
+	case OrganizationDomainVerifiedElsewhereErrorOrganizationDomainVerifiedElsewhere:
 		return true
 	default:
 		return false
@@ -8629,42 +9016,21 @@ func (e OrganizationNotReadyForPaymentsError) Valid() bool {
 	}
 }
 
-// Defines values for OrganizationSocialPlatforms.
+// Defines values for OrganizationPaymentUnavailableReason.
 const (
-	OrganizationSocialPlatformsDiscord   OrganizationSocialPlatforms = "discord"
-	OrganizationSocialPlatformsFacebook  OrganizationSocialPlatforms = "facebook"
-	OrganizationSocialPlatformsGithub    OrganizationSocialPlatforms = "github"
-	OrganizationSocialPlatformsInstagram OrganizationSocialPlatforms = "instagram"
-	OrganizationSocialPlatformsLinkedin  OrganizationSocialPlatforms = "linkedin"
-	OrganizationSocialPlatformsOther     OrganizationSocialPlatforms = "other"
-	OrganizationSocialPlatformsThreads   OrganizationSocialPlatforms = "threads"
-	OrganizationSocialPlatformsTiktok    OrganizationSocialPlatforms = "tiktok"
-	OrganizationSocialPlatformsX         OrganizationSocialPlatforms = "x"
-	OrganizationSocialPlatformsYoutube   OrganizationSocialPlatforms = "youtube"
+	OrganizationPaymentUnavailableReasonDenied      OrganizationPaymentUnavailableReason = "denied"
+	OrganizationPaymentUnavailableReasonTestMode    OrganizationPaymentUnavailableReason = "test_mode"
+	OrganizationPaymentUnavailableReasonUnavailable OrganizationPaymentUnavailableReason = "unavailable"
 )
 
-// Valid indicates whether the value is a known member of the OrganizationSocialPlatforms enum.
-func (e OrganizationSocialPlatforms) Valid() bool {
+// Valid indicates whether the value is a known member of the OrganizationPaymentUnavailableReason enum.
+func (e OrganizationPaymentUnavailableReason) Valid() bool {
 	switch e {
-	case OrganizationSocialPlatformsDiscord:
+	case OrganizationPaymentUnavailableReasonDenied:
 		return true
-	case OrganizationSocialPlatformsFacebook:
+	case OrganizationPaymentUnavailableReasonTestMode:
 		return true
-	case OrganizationSocialPlatformsGithub:
-		return true
-	case OrganizationSocialPlatformsInstagram:
-		return true
-	case OrganizationSocialPlatformsLinkedin:
-		return true
-	case OrganizationSocialPlatformsOther:
-		return true
-	case OrganizationSocialPlatformsThreads:
-		return true
-	case OrganizationSocialPlatformsTiktok:
-		return true
-	case OrganizationSocialPlatformsX:
-		return true
-	case OrganizationSocialPlatformsYoutube:
+	case OrganizationPaymentUnavailableReasonUnavailable:
 		return true
 	default:
 		return false
@@ -8749,21 +9115,72 @@ func (e OrganizationStatus) Valid() bool {
 	}
 }
 
-// Defines values for OrganizationSubscriptionSettingsProrationBehavior.
+// Defines values for OrganizationSubscriptionSettingsInputProrationBehavior0.
 const (
-	OrganizationSubscriptionSettingsProrationBehaviorInvoice    OrganizationSubscriptionSettingsProrationBehavior = "invoice"
-	OrganizationSubscriptionSettingsProrationBehaviorNextPeriod OrganizationSubscriptionSettingsProrationBehavior = "next_period"
-	OrganizationSubscriptionSettingsProrationBehaviorProrate    OrganizationSubscriptionSettingsProrationBehavior = "prorate"
+	OrganizationSubscriptionSettingsInputProrationBehavior0Invoice    OrganizationSubscriptionSettingsInputProrationBehavior0 = "invoice"
+	OrganizationSubscriptionSettingsInputProrationBehavior0NextPeriod OrganizationSubscriptionSettingsInputProrationBehavior0 = "next_period"
+	OrganizationSubscriptionSettingsInputProrationBehavior0Prorate    OrganizationSubscriptionSettingsInputProrationBehavior0 = "prorate"
 )
 
-// Valid indicates whether the value is a known member of the OrganizationSubscriptionSettingsProrationBehavior enum.
-func (e OrganizationSubscriptionSettingsProrationBehavior) Valid() bool {
+// Valid indicates whether the value is a known member of the OrganizationSubscriptionSettingsInputProrationBehavior0 enum.
+func (e OrganizationSubscriptionSettingsInputProrationBehavior0) Valid() bool {
 	switch e {
-	case OrganizationSubscriptionSettingsProrationBehaviorInvoice:
+	case OrganizationSubscriptionSettingsInputProrationBehavior0Invoice:
 		return true
-	case OrganizationSubscriptionSettingsProrationBehaviorNextPeriod:
+	case OrganizationSubscriptionSettingsInputProrationBehavior0NextPeriod:
 		return true
-	case OrganizationSubscriptionSettingsProrationBehaviorProrate:
+	case OrganizationSubscriptionSettingsInputProrationBehavior0Prorate:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrganizationSubscriptionSettingsInputProrationBehavior1.
+const (
+	OrganizationSubscriptionSettingsInputProrationBehavior1Auto OrganizationSubscriptionSettingsInputProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationSubscriptionSettingsInputProrationBehavior1 enum.
+func (e OrganizationSubscriptionSettingsInputProrationBehavior1) Valid() bool {
+	switch e {
+	case OrganizationSubscriptionSettingsInputProrationBehavior1Auto:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrganizationSubscriptionSettingsOutputProrationBehavior0.
+const (
+	OrganizationSubscriptionSettingsOutputProrationBehavior0Invoice    OrganizationSubscriptionSettingsOutputProrationBehavior0 = "invoice"
+	OrganizationSubscriptionSettingsOutputProrationBehavior0NextPeriod OrganizationSubscriptionSettingsOutputProrationBehavior0 = "next_period"
+	OrganizationSubscriptionSettingsOutputProrationBehavior0Prorate    OrganizationSubscriptionSettingsOutputProrationBehavior0 = "prorate"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationSubscriptionSettingsOutputProrationBehavior0 enum.
+func (e OrganizationSubscriptionSettingsOutputProrationBehavior0) Valid() bool {
+	switch e {
+	case OrganizationSubscriptionSettingsOutputProrationBehavior0Invoice:
+		return true
+	case OrganizationSubscriptionSettingsOutputProrationBehavior0NextPeriod:
+		return true
+	case OrganizationSubscriptionSettingsOutputProrationBehavior0Prorate:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for OrganizationSubscriptionSettingsOutputProrationBehavior1.
+const (
+	OrganizationSubscriptionSettingsOutputProrationBehavior1Auto OrganizationSubscriptionSettingsOutputProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the OrganizationSubscriptionSettingsOutputProrationBehavior1 enum.
+func (e OrganizationSubscriptionSettingsOutputProrationBehavior1) Valid() bool {
+	switch e {
+	case OrganizationSubscriptionSettingsOutputProrationBehavior1Auto:
 		return true
 	default:
 		return false
@@ -9544,6 +9961,21 @@ func (e PaymentActionRequiredError) Valid() bool {
 	}
 }
 
+// Defines values for PaymentAlreadyInProgressError.
+const (
+	PaymentAlreadyInProgressErrorPaymentAlreadyInProgress PaymentAlreadyInProgressError = "PaymentAlreadyInProgress"
+)
+
+// Valid indicates whether the value is a known member of the PaymentAlreadyInProgressError enum.
+func (e PaymentAlreadyInProgressError) Valid() bool {
+	switch e {
+	case PaymentAlreadyInProgressErrorPaymentAlreadyInProgress:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PaymentErrorError.
 const (
 	PaymentErrorErrorPaymentError PaymentErrorError = "PaymentError"
@@ -9679,6 +10111,21 @@ func (e PaymentProcessor) Valid() bool {
 	}
 }
 
+// Defines values for PaymentRecoveryOrderType.
+const (
+	PaymentRecoveryOrderTypePaymentRecoveryOrder PaymentRecoveryOrderType = "payment_recovery_order"
+)
+
+// Valid indicates whether the value is a known member of the PaymentRecoveryOrderType enum.
+func (e PaymentRecoveryOrderType) Valid() bool {
+	switch e {
+	case PaymentRecoveryOrderTypePaymentRecoveryOrder:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for PaymentSortProperty.
 const (
 	PaymentSortPropertyAmount         PaymentSortProperty = "amount"
@@ -9763,6 +10210,51 @@ func (e PaymentTrigger) Valid() bool {
 	case PaymentTriggerRetryPaymentMethodUpdate:
 		return true
 	case PaymentTriggerSubscriptionCycle:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PlatformWebhookEndpointFormat.
+const (
+	PlatformWebhookEndpointFormatRaw PlatformWebhookEndpointFormat = "raw"
+)
+
+// Valid indicates whether the value is a known member of the PlatformWebhookEndpointFormat enum.
+func (e PlatformWebhookEndpointFormat) Valid() bool {
+	switch e {
+	case PlatformWebhookEndpointFormatRaw:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PlatformWebhookEndpointCreateFormat.
+const (
+	PlatformWebhookEndpointCreateFormatRaw PlatformWebhookEndpointCreateFormat = "raw"
+)
+
+// Valid indicates whether the value is a known member of the PlatformWebhookEndpointCreateFormat enum.
+func (e PlatformWebhookEndpointCreateFormat) Valid() bool {
+	switch e {
+	case PlatformWebhookEndpointCreateFormatRaw:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PlatformWebhookEndpointWithSecretFormat.
+const (
+	PlatformWebhookEndpointWithSecretFormatRaw PlatformWebhookEndpointWithSecretFormat = "raw"
+)
+
+// Valid indicates whether the value is a known member of the PlatformWebhookEndpointWithSecretFormat enum.
+func (e PlatformWebhookEndpointWithSecretFormat) Valid() bool {
+	switch e {
+	case PlatformWebhookEndpointWithSecretFormatRaw:
 		return true
 	default:
 		return false
@@ -10390,24 +10882,6 @@ func (e ProductPriceSource) Valid() bool {
 	}
 }
 
-// Defines values for ProductPriceType.
-const (
-	ProductPriceTypeOneTime   ProductPriceType = "one_time"
-	ProductPriceTypeRecurring ProductPriceType = "recurring"
-)
-
-// Valid indicates whether the value is a known member of the ProductPriceType enum.
-func (e ProductPriceType) Valid() bool {
-	switch e {
-	case ProductPriceTypeOneTime:
-		return true
-	case ProductPriceTypeRecurring:
-		return true
-	default:
-		return false
-	}
-}
-
 // Defines values for ProductPriceUnitBasedAmountType.
 const (
 	ProductPriceUnitBasedAmountTypeUnitBased ProductPriceUnitBasedAmountType = "unit_based"
@@ -10786,6 +11260,21 @@ func (e SSOEnforcementRequiresConnectionError) Valid() bool {
 	}
 }
 
+// Defines values for SSORequiresVerifiedDomainError.
+const (
+	SSORequiresVerifiedDomainErrorSSORequiresVerifiedDomain SSORequiresVerifiedDomainError = "SSORequiresVerifiedDomain"
+)
+
+// Valid indicates whether the value is a known member of the SSORequiresVerifiedDomainError enum.
+func (e SSORequiresVerifiedDomainError) Valid() bool {
+	switch e {
+	case SSORequiresVerifiedDomainErrorSSORequiresVerifiedDomain:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for Scope.
 const (
 	ScopeBenefitsRead                  Scope = "benefits:read"
@@ -11017,18 +11506,15 @@ func (e SeatStatus) Valid() bool {
 	}
 }
 
-// Defines values for SeatTierType.
+// Defines values for SharedPaymentTokenErrorError.
 const (
-	SeatTierTypeGraduated SeatTierType = "graduated"
-	SeatTierTypeVolume    SeatTierType = "volume"
+	SharedPaymentTokenErrorErrorSharedPaymentTokenError SharedPaymentTokenErrorError = "SharedPaymentTokenError"
 )
 
-// Valid indicates whether the value is a known member of the SeatTierType enum.
-func (e SeatTierType) Valid() bool {
+// Valid indicates whether the value is a known member of the SharedPaymentTokenErrorError enum.
+func (e SharedPaymentTokenErrorError) Valid() bool {
 	switch e {
-	case SeatTierTypeGraduated:
-		return true
-	case SeatTierTypeVolume:
+	case SharedPaymentTokenErrorErrorSharedPaymentTokenError:
 		return true
 	default:
 		return false
@@ -11287,6 +11773,27 @@ const (
 func (e SubscriptionPausedEventSource) Valid() bool {
 	switch e {
 	case SubscriptionPausedEventSourceSystem:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SubscriptionPendingUpdateScope.
+const (
+	SubscriptionPendingUpdateScopeAll       SubscriptionPendingUpdateScope = "all"
+	SubscriptionPendingUpdateScopeChanges   SubscriptionPendingUpdateScope = "changes"
+	SubscriptionPendingUpdateScopeMigration SubscriptionPendingUpdateScope = "migration"
+)
+
+// Valid indicates whether the value is a known member of the SubscriptionPendingUpdateScope enum.
+func (e SubscriptionPendingUpdateScope) Valid() bool {
+	switch e {
+	case SubscriptionPendingUpdateScopeAll:
+		return true
+	case SubscriptionPendingUpdateScopeChanges:
+		return true
+	case SubscriptionPendingUpdateScopeMigration:
 		return true
 	default:
 		return false
@@ -11692,6 +12199,21 @@ func (e SubscriptionUnitsUpdatedEventSource) Valid() bool {
 	}
 }
 
+// Defines values for SubscriptionUpdateBaseProrationBehavior1.
+const (
+	SubscriptionUpdateBaseProrationBehavior1Auto SubscriptionUpdateBaseProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the SubscriptionUpdateBaseProrationBehavior1 enum.
+func (e SubscriptionUpdateBaseProrationBehavior1) Valid() bool {
+	switch e {
+	case SubscriptionUpdateBaseProrationBehavior1Auto:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for SubscriptionUpdateBaseTrialEnd1.
 const (
 	SubscriptionUpdateBaseTrialEnd1Now SubscriptionUpdateBaseTrialEnd1 = "now"
@@ -11731,6 +12253,36 @@ const (
 func (e SubscriptionUpdateClearedEventSource) Valid() bool {
 	switch e {
 	case SubscriptionUpdateClearedEventSourceSystem:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SubscriptionUpdateSeatsProrationBehavior1.
+const (
+	SubscriptionUpdateSeatsProrationBehavior1Auto SubscriptionUpdateSeatsProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the SubscriptionUpdateSeatsProrationBehavior1 enum.
+func (e SubscriptionUpdateSeatsProrationBehavior1) Valid() bool {
+	switch e {
+	case SubscriptionUpdateSeatsProrationBehavior1Auto:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for SubscriptionUpdateUnitsProrationBehavior1.
+const (
+	SubscriptionUpdateUnitsProrationBehavior1Auto SubscriptionUpdateUnitsProrationBehavior1 = "auto"
+)
+
+// Valid indicates whether the value is a known member of the SubscriptionUpdateUnitsProrationBehavior1 enum.
+func (e SubscriptionUpdateUnitsProrationBehavior1) Valid() bool {
+	switch e {
+	case SubscriptionUpdateUnitsProrationBehavior1Auto:
 		return true
 	default:
 		return false
@@ -12169,6 +12721,54 @@ func (e TrialInterval) Valid() bool {
 	case TrialIntervalWeek:
 		return true
 	case TrialIntervalYear:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UCPCardInstrumentType.
+const (
+	UCPCardInstrumentTypeCard UCPCardInstrumentType = "card"
+)
+
+// Valid indicates whether the value is a known member of the UCPCardInstrumentType enum.
+func (e UCPCardInstrumentType) Valid() bool {
+	switch e {
+	case UCPCardInstrumentTypeCard:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UCPLinkInstrumentType.
+const (
+	UCPLinkInstrumentTypeLink UCPLinkInstrumentType = "link"
+)
+
+// Valid indicates whether the value is a known member of the UCPLinkInstrumentType enum.
+func (e UCPLinkInstrumentType) Valid() bool {
+	switch e {
+	case UCPLinkInstrumentTypeLink:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for UCPStripePaymentHandlerConfigEnvironment.
+const (
+	UCPStripePaymentHandlerConfigEnvironmentLivemode UCPStripePaymentHandlerConfigEnvironment = "livemode"
+	UCPStripePaymentHandlerConfigEnvironmentTestmode UCPStripePaymentHandlerConfigEnvironment = "testmode"
+)
+
+// Valid indicates whether the value is a known member of the UCPStripePaymentHandlerConfigEnvironment enum.
+func (e UCPStripePaymentHandlerConfigEnvironment) Valid() bool {
+	switch e {
+	case UCPStripePaymentHandlerConfigEnvironmentLivemode:
+		return true
+	case UCPStripePaymentHandlerConfigEnvironmentTestmode:
 		return true
 	default:
 		return false
@@ -12653,6 +13253,7 @@ func (e WebhookDisputeUpdatedPayloadType) Valid() bool {
 const (
 	WebhookEndpointCreateApiVersionN202604 WebhookEndpointCreateApiVersion = "2026-04"
 	WebhookEndpointCreateApiVersionN202610 WebhookEndpointCreateApiVersion = "2026-10"
+	WebhookEndpointCreateApiVersionN202701 WebhookEndpointCreateApiVersion = "2027-01"
 )
 
 // Valid indicates whether the value is a known member of the WebhookEndpointCreateApiVersion enum.
@@ -12661,6 +13262,8 @@ func (e WebhookEndpointCreateApiVersion) Valid() bool {
 	case WebhookEndpointCreateApiVersionN202604:
 		return true
 	case WebhookEndpointCreateApiVersionN202610:
+		return true
+	case WebhookEndpointCreateApiVersionN202701:
 		return true
 	default:
 		return false
@@ -12692,6 +13295,7 @@ func (e WebhookEndpointCreateFormat) Valid() bool {
 const (
 	WebhookEndpointUpdateApiVersionN202604 WebhookEndpointUpdateApiVersion = "2026-04"
 	WebhookEndpointUpdateApiVersionN202610 WebhookEndpointUpdateApiVersion = "2026-10"
+	WebhookEndpointUpdateApiVersionN202701 WebhookEndpointUpdateApiVersion = "2027-01"
 )
 
 // Valid indicates whether the value is a known member of the WebhookEndpointUpdateApiVersion enum.
@@ -12700,6 +13304,8 @@ func (e WebhookEndpointUpdateApiVersion) Valid() bool {
 	case WebhookEndpointUpdateApiVersionN202604:
 		return true
 	case WebhookEndpointUpdateApiVersionN202610:
+		return true
+	case WebhookEndpointUpdateApiVersionN202701:
 		return true
 	default:
 		return false
@@ -16846,6 +17452,30 @@ func (e MetricsGetParamsTimezone) Valid() bool {
 	}
 }
 
+// Defines values for PlatformWebhooksListDeliveriesParamsHttpCodeClass.
+const (
+	PlatformWebhooksListDeliveriesParamsHttpCodeClassN2xx PlatformWebhooksListDeliveriesParamsHttpCodeClass = "2xx"
+	PlatformWebhooksListDeliveriesParamsHttpCodeClassN3xx PlatformWebhooksListDeliveriesParamsHttpCodeClass = "3xx"
+	PlatformWebhooksListDeliveriesParamsHttpCodeClassN4xx PlatformWebhooksListDeliveriesParamsHttpCodeClass = "4xx"
+	PlatformWebhooksListDeliveriesParamsHttpCodeClassN5xx PlatformWebhooksListDeliveriesParamsHttpCodeClass = "5xx"
+)
+
+// Valid indicates whether the value is a known member of the PlatformWebhooksListDeliveriesParamsHttpCodeClass enum.
+func (e PlatformWebhooksListDeliveriesParamsHttpCodeClass) Valid() bool {
+	switch e {
+	case PlatformWebhooksListDeliveriesParamsHttpCodeClassN2xx:
+		return true
+	case PlatformWebhooksListDeliveriesParamsHttpCodeClassN3xx:
+		return true
+	case PlatformWebhooksListDeliveriesParamsHttpCodeClassN4xx:
+		return true
+	case PlatformWebhooksListDeliveriesParamsHttpCodeClassN5xx:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for WebhooksListWebhookDeliveriesParamsHttpCodeClass.
 const (
 	WebhooksListWebhookDeliveriesParamsHttpCodeClassN2xx WebhooksListWebhookDeliveriesParamsHttpCodeClass = "2xx"
@@ -16916,6 +17546,17 @@ type AggregateField = string
 // AggregationFunction defines model for AggregationFunction.
 type AggregationFunction string
 
+// AlreadyActiveSubscription defines model for AlreadyActiveSubscription.
+type AlreadyActiveSubscription struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: AlreadyActiveSubscription
+	Error AlreadyActiveSubscriptionErrorCode `json:"error"`
+}
+
+// AlreadyActiveSubscriptionErrorCode Examples: AlreadyActiveSubscription
+type AlreadyActiveSubscriptionErrorCode string
+
 // AlreadyActiveSubscriptionError defines model for AlreadyActiveSubscriptionError.
 type AlreadyActiveSubscriptionError struct {
 	Detail string `json:"detail"`
@@ -16938,6 +17579,17 @@ type AlreadyCanceledSubscription struct {
 // AlreadyCanceledSubscriptionError Examples: AlreadyCanceledSubscription
 type AlreadyCanceledSubscriptionError string
 
+// AmbiguousExternalBenefitID defines model for AmbiguousExternalBenefitID.
+type AmbiguousExternalBenefitID struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: AmbiguousExternalBenefitID
+	Error AmbiguousExternalBenefitIDError `json:"error"`
+}
+
+// AmbiguousExternalBenefitIDError Examples: AmbiguousExternalBenefitID
+type AmbiguousExternalBenefitIDError string
+
 // AmbiguousExternalCustomerID defines model for AmbiguousExternalCustomerID.
 type AmbiguousExternalCustomerID struct {
 	Detail string `json:"detail"`
@@ -16948,6 +17600,39 @@ type AmbiguousExternalCustomerID struct {
 
 // AmbiguousExternalCustomerIDError Examples: AmbiguousExternalCustomerID
 type AmbiguousExternalCustomerIDError string
+
+// AmbiguousExternalMeterID defines model for AmbiguousExternalMeterID.
+type AmbiguousExternalMeterID struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: AmbiguousExternalMeterID
+	Error AmbiguousExternalMeterIDError `json:"error"`
+}
+
+// AmbiguousExternalMeterIDError Examples: AmbiguousExternalMeterID
+type AmbiguousExternalMeterIDError string
+
+// AmbiguousExternalOrganizationID defines model for AmbiguousExternalOrganizationID.
+type AmbiguousExternalOrganizationID struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: AmbiguousExternalOrganizationID
+	Error AmbiguousExternalOrganizationIDError `json:"error"`
+}
+
+// AmbiguousExternalOrganizationIDError Examples: AmbiguousExternalOrganizationID
+type AmbiguousExternalOrganizationIDError string
+
+// AmbiguousExternalProductID defines model for AmbiguousExternalProductID.
+type AmbiguousExternalProductID struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: AmbiguousExternalProductID
+	Error AmbiguousExternalProductIDError `json:"error"`
+}
+
+// AmbiguousExternalProductIDError Examples: AmbiguousExternalProductID
+type AmbiguousExternalProductIDError string
 
 // AttachedCustomField Schema of a custom field attached to a resource.
 type AttachedCustomField struct {
@@ -16987,9 +17672,12 @@ type AuthorizationCodeTokenRequestGrantType string
 // AuthorizeOrganization defines model for AuthorizeOrganization.
 type AuthorizeOrganization struct {
 	AvatarUrl *string `json:"avatar_url"`
-	Id        string  `json:"id"`
-	Name      string  `json:"name"`
-	Slug      string  `json:"slug"`
+
+	// DisplayName Organization name for display, falling back to the slug and then the ID.
+	DisplayName string  `json:"display_name"`
+	Id          string  `json:"id"`
+	Name        *string `json:"name"`
+	Slug        *string `json:"slug"`
 }
 
 // AuthorizeResponseOrganization defines model for AuthorizeResponseOrganization.
@@ -17441,6 +18129,9 @@ type BenefitCreate struct {
 //
 // Use it to grant any kind of benefit that doesn't fit in the other types.
 type BenefitCustom struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -17452,8 +18143,16 @@ type BenefitCustom struct {
 	// Description The description of the benefit.
 	Description string `json:"description"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Id The ID of the benefit.
 	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
 
 	// IsDeleted Whether the benefit is deleted.
 	IsDeleted bool               `json:"is_deleted"`
@@ -17484,6 +18183,11 @@ type BenefitCustomType string
 type BenefitCustomCreate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Metadata Key-value object allowing you to store additional information.
 	//
@@ -17619,6 +18323,11 @@ type BenefitCustomUpdate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description *string `json:"description,omitempty"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
 	// Metadata Key-value object allowing you to store additional information.
 	//
 	// The key must be a string with a maximum length of **40 characters**.
@@ -17630,9 +18339,11 @@ type BenefitCustomUpdate struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]BenefitCustomUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Properties *BenefitCustomProperties                                      `json:"properties,omitempty"`
-	Type       BenefitCustomUpdateType                                       `json:"type"`
+	Metadata *map[string]BenefitCustomUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Properties Properties for a benefit of type `custom`.
+	Properties *BenefitCustomProperties `json:"properties,omitempty"`
+	Type       BenefitCustomUpdateType  `json:"type"`
 
 	// Visibility The visibility of the benefit in the customer portal.
 	Visibility *BenefitVisibility `json:"visibility,omitempty"`
@@ -17715,6 +18426,9 @@ type BenefitCycledEventSource string
 //
 // Use it to automatically invite your backers to a Discord server.
 type BenefitDiscord struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -17726,8 +18440,16 @@ type BenefitDiscord struct {
 	// Description The description of the benefit.
 	Description string `json:"description"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Id The ID of the benefit.
 	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
 
 	// IsDeleted Whether the benefit is deleted.
 	IsDeleted bool               `json:"is_deleted"`
@@ -17758,6 +18480,11 @@ type BenefitDiscordType string
 type BenefitDiscordCreate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Metadata Key-value object allowing you to store additional information.
 	//
@@ -17908,6 +18635,11 @@ type BenefitDiscordUpdate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description *string `json:"description,omitempty"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
 	// Metadata Key-value object allowing you to store additional information.
 	//
 	// The key must be a string with a maximum length of **40 characters**.
@@ -17919,9 +18651,11 @@ type BenefitDiscordUpdate struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]BenefitDiscordUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Properties *BenefitDiscordCreateProperties                                `json:"properties,omitempty"`
-	Type       BenefitDiscordUpdateType                                       `json:"type"`
+	Metadata *map[string]BenefitDiscordUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Properties Properties to create a benefit of type `discord`.
+	Properties *BenefitDiscordCreateProperties `json:"properties,omitempty"`
+	Type       BenefitDiscordUpdateType        `json:"type"`
 }
 
 // BenefitDiscordUpdateMetadata0 defines model for BenefitDiscordUpdate.Metadata.0.
@@ -17980,6 +18714,9 @@ type BenefitDownloadableFileService string
 
 // BenefitDownloadables defines model for BenefitDownloadables.
 type BenefitDownloadables struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -17991,8 +18728,16 @@ type BenefitDownloadables struct {
 	// Description The description of the benefit.
 	Description string `json:"description"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Id The ID of the benefit.
 	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
 
 	// IsDeleted Whether the benefit is deleted.
 	IsDeleted bool               `json:"is_deleted"`
@@ -18021,6 +18766,11 @@ type BenefitDownloadablesType string
 type BenefitDownloadablesCreate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Metadata Key-value object allowing you to store additional information.
 	//
@@ -18154,6 +18904,11 @@ type BenefitDownloadablesUpdate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description *string `json:"description,omitempty"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
 	// Metadata Key-value object allowing you to store additional information.
 	//
 	// The key must be a string with a maximum length of **40 characters**.
@@ -18195,6 +18950,9 @@ type BenefitDownloadablesUpdateType string
 // Use it to grant feature flags with key-value metadata
 // that can be queried via the API and webhooks.
 type BenefitFeatureFlag struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -18206,8 +18964,16 @@ type BenefitFeatureFlag struct {
 	// Description The description of the benefit.
 	Description string `json:"description"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Id The ID of the benefit.
 	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
 
 	// IsDeleted Whether the benefit is deleted.
 	IsDeleted bool               `json:"is_deleted"`
@@ -18238,6 +19004,11 @@ type BenefitFeatureFlagType string
 type BenefitFeatureFlagCreate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Metadata Key-value object allowing you to store additional information.
 	//
@@ -18367,6 +19138,11 @@ type BenefitFeatureFlagUpdate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description *string `json:"description,omitempty"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
 	// Metadata Key-value object allowing you to store additional information.
 	//
 	// The key must be a string with a maximum length of **40 characters**.
@@ -18378,9 +19154,11 @@ type BenefitFeatureFlagUpdate struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]BenefitFeatureFlagUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Properties *BenefitFeatureFlagProperties                                      `json:"properties,omitempty"`
-	Type       BenefitFeatureFlagUpdateType                                       `json:"type"`
+	Metadata *map[string]BenefitFeatureFlagUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Properties Properties for a benefit of type `feature_flag`.
+	Properties *BenefitFeatureFlagProperties `json:"properties,omitempty"`
+	Type       BenefitFeatureFlagUpdateType  `json:"type"`
 
 	// Visibility The visibility of the benefit in the customer portal.
 	Visibility *BenefitVisibility `json:"visibility,omitempty"`
@@ -18410,6 +19188,9 @@ type BenefitFeatureFlagUpdateType string
 //
 // Use it to automatically invite your backers to a private GitHub repository.
 type BenefitGitHubRepository struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -18421,8 +19202,16 @@ type BenefitGitHubRepository struct {
 	// Description The description of the benefit.
 	Description string `json:"description"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Id The ID of the benefit.
 	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
 
 	// IsDeleted Whether the benefit is deleted.
 	IsDeleted bool               `json:"is_deleted"`
@@ -18453,6 +19242,11 @@ type BenefitGitHubRepositoryType string
 type BenefitGitHubRepositoryCreate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Metadata Key-value object allowing you to store additional information.
 	//
@@ -18624,6 +19418,11 @@ type BenefitGitHubRepositoryUpdate struct {
 	// Description The description of the benefit. Will be displayed on products having this benefit.
 	Description *string `json:"description,omitempty"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
 	// Metadata Key-value object allowing you to store additional information.
 	//
 	// The key must be a string with a maximum length of **40 characters**.
@@ -18635,9 +19434,11 @@ type BenefitGitHubRepositoryUpdate struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Properties *BenefitGitHubRepositoryCreateProperties                                `json:"properties,omitempty"`
-	Type       BenefitGitHubRepositoryUpdateType                                       `json:"type"`
+	Metadata *map[string]BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Properties Properties to create a benefit of type `github_repository`.
+	Properties *BenefitGitHubRepositoryCreateProperties `json:"properties,omitempty"`
+	Type       BenefitGitHubRepositoryUpdateType        `json:"type"`
 }
 
 // BenefitGitHubRepositoryUpdateMetadata0 defines model for BenefitGitHubRepositoryUpdate.Metadata.0.
@@ -18677,7 +19478,7 @@ type BenefitGrant struct {
 	CustomerId string `json:"customer_id"`
 
 	// Error The error information if the benefit grant failed with an unrecoverable error.
-	Error *BenefitGrantError `json:"error,omitempty"`
+	Error *BenefitGrantErrorCode `json:"error,omitempty"`
 
 	// GrantedAt The timestamp when the benefit was granted. If `None`, the benefit is not granted.
 	GrantedAt *time.Time `json:"granted_at,omitempty"`
@@ -18689,8 +19490,14 @@ type BenefitGrant struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -18709,9 +19516,58 @@ type BenefitGrant struct {
 	SubscriptionId *string `json:"subscription_id"`
 }
 
+// BenefitGrantErrorCode The error information if the benefit grant failed with an unrecoverable error.
+type BenefitGrantErrorCode = BenefitGrantError
+
 // BenefitGrant_Properties defines model for BenefitGrant.Properties.
 type BenefitGrant_Properties struct {
 	union json.RawMessage
+}
+
+// BenefitGrantAlreadyExists defines model for BenefitGrantAlreadyExists.
+type BenefitGrantAlreadyExists struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: BenefitGrantAlreadyExists
+	Error BenefitGrantAlreadyExistsError `json:"error"`
+}
+
+// BenefitGrantAlreadyExistsError Examples: BenefitGrantAlreadyExists
+type BenefitGrantAlreadyExistsError string
+
+// BenefitGrantCreate Manually grant a benefit using Polar IDs.
+type BenefitGrantCreate struct {
+	// BenefitId The ID of the benefit.
+	//
+	// Examples: 397a17aa-15cf-4cb4-9333-18040203cf98
+	BenefitId string `json:"benefit_id"`
+
+	// CustomerId The ID of the customer.
+	//
+	// Examples: 992fae2a-2a17-4b7a-8d9e-e287cf90131b
+	CustomerId string `json:"customer_id"`
+
+	// MemberId The ID of the member receiving the benefit. If not provided, the benefit is granted to the customer's owner.
+	MemberId *string `json:"member_id,omitempty"`
+}
+
+// BenefitGrantCreateExternal Manually grant a benefit using external IDs.
+type BenefitGrantCreateExternal struct {
+	// ExternalBenefitId The ID of the benefit in your system. Resolves to the current version of the benefit.
+	//
+	// Examples: ext_1337
+	ExternalBenefitId string `json:"external_benefit_id"`
+
+	// ExternalCustomerId The ID of the customer in your system.
+	//
+	// Examples: usr_1337
+	ExternalCustomerId string `json:"external_customer_id"`
+
+	// ExternalMemberId The ID of the member in your system, scoped to the customer. If not provided, the benefit is granted to the customer's owner.
+	ExternalMemberId *string `json:"external_member_id,omitempty"`
+
+	// OrganizationId The ID of the organization owning the customer and benefit. **Required unless your credential identifies one organization.** Omit this field when using an organization token.
+	OrganizationId *string `json:"organization_id,omitempty"`
 }
 
 // BenefitGrantCustomProperties defines model for BenefitGrantCustomProperties.
@@ -18749,8 +19605,14 @@ type BenefitGrantCustomWebhook struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -18810,8 +19672,14 @@ type BenefitGrantDiscordWebhook struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -18865,8 +19733,14 @@ type BenefitGrantDownloadablesWebhook struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -18929,8 +19803,14 @@ type BenefitGrantFeatureFlagWebhook struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -18994,8 +19874,14 @@ type BenefitGrantGitHubRepositoryWebhook struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -19051,8 +19937,14 @@ type BenefitGrantLicenseKeysWebhook struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -19119,8 +20011,14 @@ type BenefitGrantMeterCreditWebhook struct {
 	IsGranted bool `json:"is_granted"`
 
 	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
 
 	// MemberId The ID of the member concerned by this grant.
 	MemberId *string `json:"member_id,omitempty"`
@@ -19138,875 +20036,4 @@ type BenefitGrantMeterCreditWebhook struct {
 
 	// SubscriptionId The ID of the subscription that granted this benefit.
 	SubscriptionId *string `json:"subscription_id"`
-}
-
-// BenefitGrantSlackSharedChannelProperties defines model for BenefitGrantSlackSharedChannelProperties.
-type BenefitGrantSlackSharedChannelProperties struct {
-	ChannelId       *string `json:"channel_id,omitempty"`
-	ChannelName     *string `json:"channel_name,omitempty"`
-	ConnectedTeamId *string `json:"connected_team_id,omitempty"`
-	InviteId        *string `json:"invite_id,omitempty"`
-	InviteUrl       *string `json:"invite_url,omitempty"`
-	InvitedEmail    *string `json:"invited_email,omitempty"`
-}
-
-// BenefitGrantSlackSharedChannelWebhook defines model for BenefitGrantSlackSharedChannelWebhook.
-type BenefitGrantSlackSharedChannelWebhook struct {
-	Benefit BenefitSlackSharedChannel `json:"benefit"`
-
-	// BenefitId The ID of the benefit concerned by this grant.
-	BenefitId string `json:"benefit_id"`
-
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-	Customer  Customer  `json:"customer"`
-
-	// CustomerId The ID of the customer concerned by this grant.
-	CustomerId string `json:"customer_id"`
-
-	// Error The error information if the benefit grant failed with an unrecoverable error.
-	Error *BenefitGrantError `json:"error,omitempty"`
-
-	// GrantedAt The timestamp when the benefit was granted. If `None`, the benefit is not granted.
-	GrantedAt *time.Time `json:"granted_at,omitempty"`
-
-	// Id The ID of the grant.
-	Id string `json:"id"`
-
-	// IsGranted Whether the benefit is granted.
-	IsGranted bool `json:"is_granted"`
-
-	// IsRevoked Whether the benefit is revoked.
-	IsRevoked bool    `json:"is_revoked"`
-	Member    *Member `json:"member,omitempty"`
-
-	// MemberId The ID of the member concerned by this grant.
-	MemberId *string `json:"member_id,omitempty"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// OrderId The ID of the order that granted this benefit.
-	OrderId            *string                                   `json:"order_id"`
-	PreviousProperties *BenefitGrantSlackSharedChannelProperties `json:"previous_properties,omitempty"`
-	Properties         BenefitGrantSlackSharedChannelProperties  `json:"properties"`
-
-	// RevokedAt The timestamp when the benefit was revoked. If `None`, the benefit is not revoked.
-	RevokedAt *time.Time `json:"revoked_at,omitempty"`
-
-	// SubscriptionId The ID of the subscription that granted this benefit.
-	SubscriptionId *string `json:"subscription_id"`
-}
-
-// BenefitGrantSortProperty defines model for BenefitGrantSortProperty.
-type BenefitGrantSortProperty string
-
-// BenefitGrantWebhook defines model for BenefitGrantWebhook.
-type BenefitGrantWebhook struct {
-	union json.RawMessage
-}
-
-// BenefitGrantedEvent An event created by Polar when a benefit is granted to a customer.
-type BenefitGrantedEvent struct {
-	// ChildCount Number of direct child events linked to this event.
-	ChildCount *int `json:"child_count,omitempty"`
-
-	// Customer The customer associated with the event.
-	Customer *Customer `json:"customer"`
-
-	// CustomerId ID of the customer in your Polar organization associated with the event.
-	CustomerId *string `json:"customer_id"`
-
-	// ExternalCustomerId ID of the customer in your system associated with the event.
-	ExternalCustomerId *string `json:"external_customer_id"`
-
-	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
-	ExternalMemberId *string `json:"external_member_id,omitempty"`
-
-	// Id The ID of the object.
-	Id string `json:"id"`
-
-	// Label Human readable label of the event type.
-	Label string `json:"label"`
-
-	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
-	MemberId *string              `json:"member_id,omitempty"`
-	Metadata BenefitGrantMetadata `json:"metadata"`
-
-	// Name The name of the event.
-	Name BenefitGrantedEventName `json:"name"`
-
-	// OrganizationId The ID of the organization owning the event.
-	//
-	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
-	OrganizationId string `json:"organization_id"`
-
-	// ParentId The ID of the parent event.
-	ParentId *string `json:"parent_id,omitempty"`
-
-	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
-	Source BenefitGrantedEventSource `json:"source"`
-
-	// Timestamp The timestamp of the event.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	Timestamp time.Time `json:"timestamp"`
-}
-
-// BenefitGrantedEventName The name of the event.
-type BenefitGrantedEventName string
-
-// BenefitGrantedEventSource The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
-type BenefitGrantedEventSource string
-
-// BenefitLicenseKeyActivationCreateProperties defines model for BenefitLicenseKeyActivationCreateProperties.
-type BenefitLicenseKeyActivationCreateProperties struct {
-	EnableCustomerAdmin bool `json:"enable_customer_admin"`
-	Limit               int  `json:"limit"`
-}
-
-// BenefitLicenseKeyActivationProperties defines model for BenefitLicenseKeyActivationProperties.
-type BenefitLicenseKeyActivationProperties struct {
-	EnableCustomerAdmin bool `json:"enable_customer_admin"`
-	Limit               int  `json:"limit"`
-}
-
-// BenefitLicenseKeyExpirationProperties defines model for BenefitLicenseKeyExpirationProperties.
-type BenefitLicenseKeyExpirationProperties struct {
-	Timeframe BenefitLicenseKeyExpirationPropertiesTimeframe `json:"timeframe"`
-	Ttl       int                                            `json:"ttl"`
-}
-
-// BenefitLicenseKeyExpirationPropertiesTimeframe defines model for BenefitLicenseKeyExpirationProperties.Timeframe.
-type BenefitLicenseKeyExpirationPropertiesTimeframe string
-
-// BenefitLicenseKeys defines model for BenefitLicenseKeys.
-type BenefitLicenseKeys struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool               `json:"is_deleted"`
-	Metadata  MetadataOutputType `json:"metadata"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string                       `json:"organization_id"`
-	Properties     BenefitLicenseKeysProperties `json:"properties"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                   `json:"selectable"`
-	Type       BenefitLicenseKeysType `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility             BenefitVisibility `json:"visibility"`
-	VisibilityConfigurable *bool             `json:"visibility_configurable,omitempty"`
-}
-
-// BenefitLicenseKeysType defines model for BenefitLicenseKeys.Type.
-type BenefitLicenseKeysType string
-
-// BenefitLicenseKeysCreate defines model for BenefitLicenseKeysCreate.
-type BenefitLicenseKeysCreate struct {
-	// Description The description of the benefit. Will be displayed on products having this benefit.
-	Description string `json:"description"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata *map[string]BenefitLicenseKeysCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-
-	// OrganizationId The ID of the organization owning the benefit. **Required unless you use an organization token.**
-	OrganizationId *string                            `json:"organization_id,omitempty"`
-	Properties     BenefitLicenseKeysCreateProperties `json:"properties"`
-	Type           BenefitLicenseKeysCreateType       `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility *BenefitVisibility `json:"visibility,omitempty"`
-}
-
-// BenefitLicenseKeysCreateMetadata0 defines model for BenefitLicenseKeysCreate.Metadata.0.
-type BenefitLicenseKeysCreateMetadata0 = string
-
-// BenefitLicenseKeysCreateMetadata1 defines model for BenefitLicenseKeysCreate.Metadata.1.
-type BenefitLicenseKeysCreateMetadata1 = int
-
-// BenefitLicenseKeysCreateMetadata2 defines model for BenefitLicenseKeysCreate.Metadata.2.
-type BenefitLicenseKeysCreateMetadata2 = float64
-
-// BenefitLicenseKeysCreateMetadata3 defines model for BenefitLicenseKeysCreate.Metadata.3.
-type BenefitLicenseKeysCreateMetadata3 = bool
-
-// BenefitLicenseKeysCreate_Metadata_AdditionalProperties defines model for BenefitLicenseKeysCreate.metadata.AdditionalProperties.
-type BenefitLicenseKeysCreate_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// BenefitLicenseKeysCreateType defines model for BenefitLicenseKeysCreate.Type.
-type BenefitLicenseKeysCreateType string
-
-// BenefitLicenseKeysCreateProperties defines model for BenefitLicenseKeysCreateProperties.
-type BenefitLicenseKeysCreateProperties struct {
-	Activations *BenefitLicenseKeyActivationCreateProperties `json:"activations,omitempty"`
-	Expires     *BenefitLicenseKeyExpirationProperties       `json:"expires,omitempty"`
-	LimitUsage  *int                                         `json:"limit_usage,omitempty"`
-	Prefix      *string                                      `json:"prefix,omitempty"`
-}
-
-// BenefitLicenseKeysProperties defines model for BenefitLicenseKeysProperties.
-type BenefitLicenseKeysProperties struct {
-	Activations *BenefitLicenseKeyActivationProperties `json:"activations"`
-	Expires     *BenefitLicenseKeyExpirationProperties `json:"expires"`
-	LimitUsage  *int                                   `json:"limit_usage"`
-	Prefix      *string                                `json:"prefix"`
-}
-
-// BenefitLicenseKeysPublic defines model for BenefitLicenseKeysPublic.
-type BenefitLicenseKeysPublic struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool `json:"is_deleted"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string `json:"organization_id"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                         `json:"selectable"`
-	Type       BenefitLicenseKeysPublicType `json:"type"`
-}
-
-// BenefitLicenseKeysPublicType defines model for BenefitLicenseKeysPublic.Type.
-type BenefitLicenseKeysPublicType string
-
-// BenefitLicenseKeysSubscriber defines model for BenefitLicenseKeysSubscriber.
-type BenefitLicenseKeysSubscriber struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool `json:"is_deleted"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt   *time.Time                    `json:"modified_at"`
-	Organization BenefitSubscriberOrganization `json:"organization"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string                                 `json:"organization_id"`
-	Properties     BenefitLicenseKeysSubscriberProperties `json:"properties"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                             `json:"selectable"`
-	Type       BenefitLicenseKeysSubscriberType `json:"type"`
-}
-
-// BenefitLicenseKeysSubscriberType defines model for BenefitLicenseKeysSubscriber.Type.
-type BenefitLicenseKeysSubscriberType string
-
-// BenefitLicenseKeysSubscriberProperties defines model for BenefitLicenseKeysSubscriberProperties.
-type BenefitLicenseKeysSubscriberProperties struct {
-	Activations *BenefitLicenseKeyActivationProperties `json:"activations"`
-	Expires     *BenefitLicenseKeyExpirationProperties `json:"expires"`
-	LimitUsage  *int                                   `json:"limit_usage"`
-	Prefix      *string                                `json:"prefix"`
-}
-
-// BenefitLicenseKeysUpdate defines model for BenefitLicenseKeysUpdate.
-type BenefitLicenseKeysUpdate struct {
-	// Description The description of the benefit. Will be displayed on products having this benefit.
-	Description *string `json:"description,omitempty"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]BenefitLicenseKeysUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Properties *BenefitLicenseKeysCreateProperties                                `json:"properties,omitempty"`
-	Type       BenefitLicenseKeysUpdateType                                       `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility *BenefitVisibility `json:"visibility,omitempty"`
-}
-
-// BenefitLicenseKeysUpdateMetadata0 defines model for BenefitLicenseKeysUpdate.Metadata.0.
-type BenefitLicenseKeysUpdateMetadata0 = string
-
-// BenefitLicenseKeysUpdateMetadata1 defines model for BenefitLicenseKeysUpdate.Metadata.1.
-type BenefitLicenseKeysUpdateMetadata1 = int
-
-// BenefitLicenseKeysUpdateMetadata2 defines model for BenefitLicenseKeysUpdate.Metadata.2.
-type BenefitLicenseKeysUpdateMetadata2 = float64
-
-// BenefitLicenseKeysUpdateMetadata3 defines model for BenefitLicenseKeysUpdate.Metadata.3.
-type BenefitLicenseKeysUpdateMetadata3 = bool
-
-// BenefitLicenseKeysUpdate_Metadata_AdditionalProperties defines model for BenefitLicenseKeysUpdate.metadata.AdditionalProperties.
-type BenefitLicenseKeysUpdate_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// BenefitLicenseKeysUpdateType defines model for BenefitLicenseKeysUpdate.Type.
-type BenefitLicenseKeysUpdateType string
-
-// BenefitMeterCredit A benefit of type `meter_unit`.
-//
-// Use it to grant a number of units on a specific meter.
-type BenefitMeterCredit struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool               `json:"is_deleted"`
-	Metadata  MetadataOutputType `json:"metadata"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string `json:"organization_id"`
-
-	// Properties Properties for a benefit of type `meter_unit`.
-	Properties BenefitMeterCreditProperties `json:"properties"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                   `json:"selectable"`
-	Type       BenefitMeterCreditType `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility             BenefitVisibility `json:"visibility"`
-	VisibilityConfigurable *bool             `json:"visibility_configurable,omitempty"`
-}
-
-// BenefitMeterCreditType defines model for BenefitMeterCredit.Type.
-type BenefitMeterCreditType string
-
-// BenefitMeterCreditCreate Schema to create a benefit of type `meter_unit`.
-type BenefitMeterCreditCreate struct {
-	// Description The description of the benefit. Will be displayed on products having this benefit.
-	Description string `json:"description"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata *map[string]BenefitMeterCreditCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-
-	// OrganizationId The ID of the organization owning the benefit. **Required unless you use an organization token.**
-	OrganizationId *string `json:"organization_id,omitempty"`
-
-	// Properties Properties for creating a benefit of type `meter_unit`.
-	Properties BenefitMeterCreditCreateProperties `json:"properties"`
-	Type       BenefitMeterCreditCreateType       `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility *BenefitVisibility `json:"visibility,omitempty"`
-}
-
-// BenefitMeterCreditCreateMetadata0 defines model for BenefitMeterCreditCreate.Metadata.0.
-type BenefitMeterCreditCreateMetadata0 = string
-
-// BenefitMeterCreditCreateMetadata1 defines model for BenefitMeterCreditCreate.Metadata.1.
-type BenefitMeterCreditCreateMetadata1 = int
-
-// BenefitMeterCreditCreateMetadata2 defines model for BenefitMeterCreditCreate.Metadata.2.
-type BenefitMeterCreditCreateMetadata2 = float64
-
-// BenefitMeterCreditCreateMetadata3 defines model for BenefitMeterCreditCreate.Metadata.3.
-type BenefitMeterCreditCreateMetadata3 = bool
-
-// BenefitMeterCreditCreate_Metadata_AdditionalProperties defines model for BenefitMeterCreditCreate.metadata.AdditionalProperties.
-type BenefitMeterCreditCreate_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// BenefitMeterCreditCreateType defines model for BenefitMeterCreditCreate.Type.
-type BenefitMeterCreditCreateType string
-
-// BenefitMeterCreditCreateProperties Properties for creating a benefit of type `meter_unit`.
-type BenefitMeterCreditCreateProperties struct {
-	MeterId  string `json:"meter_id"`
-	Rollover bool   `json:"rollover"`
-	Units    int    `json:"units"`
-}
-
-// BenefitMeterCreditProperties Properties for a benefit of type `meter_unit`.
-type BenefitMeterCreditProperties struct {
-	MeterId  string `json:"meter_id"`
-	Rollover bool   `json:"rollover"`
-	Units    int    `json:"units"`
-}
-
-// BenefitMeterCreditPublic A benefit of type `meter_credit`.
-//
-// Grants a number of units on a specific meter.
-type BenefitMeterCreditPublic struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool `json:"is_deleted"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string `json:"organization_id"`
-
-	// Properties Properties for a benefit of type `meter_credit`.
-	Properties BenefitMeterCreditPublicProperties `json:"properties"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                         `json:"selectable"`
-	Type       BenefitMeterCreditPublicType `json:"type"`
-}
-
-// BenefitMeterCreditPublicType defines model for BenefitMeterCreditPublic.Type.
-type BenefitMeterCreditPublicType string
-
-// BenefitMeterCreditPublicProperties Properties for a benefit of type `meter_credit`.
-type BenefitMeterCreditPublicProperties struct {
-	MeterId string `json:"meter_id"`
-	Units   int    `json:"units"`
-}
-
-// BenefitMeterCreditSubscriber defines model for BenefitMeterCreditSubscriber.
-type BenefitMeterCreditSubscriber struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool `json:"is_deleted"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt   *time.Time                    `json:"modified_at"`
-	Organization BenefitSubscriberOrganization `json:"organization"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string `json:"organization_id"`
-
-	// Properties Properties available to subscribers for a benefit of type `meter_unit`.
-	Properties BenefitMeterCreditSubscriberProperties `json:"properties"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                             `json:"selectable"`
-	Type       BenefitMeterCreditSubscriberType `json:"type"`
-}
-
-// BenefitMeterCreditSubscriberType defines model for BenefitMeterCreditSubscriber.Type.
-type BenefitMeterCreditSubscriberType string
-
-// BenefitMeterCreditSubscriberProperties Properties available to subscribers for a benefit of type `meter_unit`.
-type BenefitMeterCreditSubscriberProperties struct {
-	MeterId  string `json:"meter_id"`
-	Rollover bool   `json:"rollover"`
-	Units    int    `json:"units"`
-}
-
-// BenefitMeterCreditUpdate defines model for BenefitMeterCreditUpdate.
-type BenefitMeterCreditUpdate struct {
-	// Description The description of the benefit. Will be displayed on products having this benefit.
-	Description *string `json:"description,omitempty"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]BenefitMeterCreditUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Properties *BenefitMeterCreditCreateProperties                                `json:"properties,omitempty"`
-	Type       BenefitMeterCreditUpdateType                                       `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility *BenefitVisibility `json:"visibility,omitempty"`
-}
-
-// BenefitMeterCreditUpdateMetadata0 defines model for BenefitMeterCreditUpdate.Metadata.0.
-type BenefitMeterCreditUpdateMetadata0 = string
-
-// BenefitMeterCreditUpdateMetadata1 defines model for BenefitMeterCreditUpdate.Metadata.1.
-type BenefitMeterCreditUpdateMetadata1 = int
-
-// BenefitMeterCreditUpdateMetadata2 defines model for BenefitMeterCreditUpdate.Metadata.2.
-type BenefitMeterCreditUpdateMetadata2 = float64
-
-// BenefitMeterCreditUpdateMetadata3 defines model for BenefitMeterCreditUpdate.Metadata.3.
-type BenefitMeterCreditUpdateMetadata3 = bool
-
-// BenefitMeterCreditUpdate_Metadata_AdditionalProperties defines model for BenefitMeterCreditUpdate.metadata.AdditionalProperties.
-type BenefitMeterCreditUpdate_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// BenefitMeterCreditUpdateType defines model for BenefitMeterCreditUpdate.Type.
-type BenefitMeterCreditUpdateType string
-
-// BenefitPublic defines model for BenefitPublic.
-type BenefitPublic struct {
-	union json.RawMessage
-}
-
-// BenefitRevokedEvent An event created by Polar when a benefit is revoked from a customer.
-type BenefitRevokedEvent struct {
-	// ChildCount Number of direct child events linked to this event.
-	ChildCount *int `json:"child_count,omitempty"`
-
-	// Customer The customer associated with the event.
-	Customer *Customer `json:"customer"`
-
-	// CustomerId ID of the customer in your Polar organization associated with the event.
-	CustomerId *string `json:"customer_id"`
-
-	// ExternalCustomerId ID of the customer in your system associated with the event.
-	ExternalCustomerId *string `json:"external_customer_id"`
-
-	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
-	ExternalMemberId *string `json:"external_member_id,omitempty"`
-
-	// Id The ID of the object.
-	Id string `json:"id"`
-
-	// Label Human readable label of the event type.
-	Label string `json:"label"`
-
-	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
-	MemberId *string              `json:"member_id,omitempty"`
-	Metadata BenefitGrantMetadata `json:"metadata"`
-
-	// Name The name of the event.
-	Name BenefitRevokedEventName `json:"name"`
-
-	// OrganizationId The ID of the organization owning the event.
-	//
-	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
-	OrganizationId string `json:"organization_id"`
-
-	// ParentId The ID of the parent event.
-	ParentId *string `json:"parent_id,omitempty"`
-
-	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
-	Source BenefitRevokedEventSource `json:"source"`
-
-	// Timestamp The timestamp of the event.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	Timestamp time.Time `json:"timestamp"`
-}
-
-// BenefitRevokedEventName The name of the event.
-type BenefitRevokedEventName string
-
-// BenefitRevokedEventSource The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
-type BenefitRevokedEventSource string
-
-// BenefitSlackSharedChannel defines model for BenefitSlackSharedChannel.
-type BenefitSlackSharedChannel struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool               `json:"is_deleted"`
-	Metadata  MetadataOutputType `json:"metadata"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string                              `json:"organization_id"`
-	Properties     BenefitSlackSharedChannelProperties `json:"properties"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                          `json:"selectable"`
-	Type       BenefitSlackSharedChannelType `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility             BenefitVisibility `json:"visibility"`
-	VisibilityConfigurable *bool             `json:"visibility_configurable,omitempty"`
-}
-
-// BenefitSlackSharedChannelType defines model for BenefitSlackSharedChannel.Type.
-type BenefitSlackSharedChannelType string
-
-// BenefitSlackSharedChannelCreate defines model for BenefitSlackSharedChannelCreate.
-type BenefitSlackSharedChannelCreate struct {
-	// Description The description of the benefit. Will be displayed on products having this benefit.
-	Description string `json:"description"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata *map[string]BenefitSlackSharedChannelCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-
-	// OrganizationId The ID of the organization owning the benefit. **Required unless you use an organization token.**
-	OrganizationId *string                                   `json:"organization_id,omitempty"`
-	Properties     BenefitSlackSharedChannelCreateProperties `json:"properties"`
-	Type           BenefitSlackSharedChannelCreateType       `json:"type"`
-
-	// Visibility The visibility of the benefit in the customer portal.
-	Visibility *BenefitVisibility `json:"visibility,omitempty"`
-}
-
-// BenefitSlackSharedChannelCreateMetadata0 defines model for BenefitSlackSharedChannelCreate.Metadata.0.
-type BenefitSlackSharedChannelCreateMetadata0 = string
-
-// BenefitSlackSharedChannelCreateMetadata1 defines model for BenefitSlackSharedChannelCreate.Metadata.1.
-type BenefitSlackSharedChannelCreateMetadata1 = int
-
-// BenefitSlackSharedChannelCreateMetadata2 defines model for BenefitSlackSharedChannelCreate.Metadata.2.
-type BenefitSlackSharedChannelCreateMetadata2 = float64
-
-// BenefitSlackSharedChannelCreateMetadata3 defines model for BenefitSlackSharedChannelCreate.Metadata.3.
-type BenefitSlackSharedChannelCreateMetadata3 = bool
-
-// BenefitSlackSharedChannelCreate_Metadata_AdditionalProperties defines model for BenefitSlackSharedChannelCreate.metadata.AdditionalProperties.
-type BenefitSlackSharedChannelCreate_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// BenefitSlackSharedChannelCreateType defines model for BenefitSlackSharedChannelCreate.Type.
-type BenefitSlackSharedChannelCreateType string
-
-// BenefitSlackSharedChannelCreateProperties defines model for BenefitSlackSharedChannelCreateProperties.
-type BenefitSlackSharedChannelCreateProperties struct {
-	ArchiveOnRevoke     *bool  `json:"archive_on_revoke,omitempty"`
-	ChannelNameTemplate string `json:"channel_name_template"`
-	Private             *bool  `json:"private,omitempty"`
-
-	// SlackIntegrationId Polar Slack integration to use for this benefit.
-	SlackIntegrationId string    `json:"slack_integration_id"`
-	TeamInvitees       *[]string `json:"team_invitees,omitempty"`
-	WelcomeMessage     *string   `json:"welcome_message,omitempty"`
-}
-
-// BenefitSlackSharedChannelProperties defines model for BenefitSlackSharedChannelProperties.
-type BenefitSlackSharedChannelProperties struct {
-	// ArchiveOnRevoke Archive the channel when the benefit is revoked.
-	ArchiveOnRevoke *bool `json:"archive_on_revoke,omitempty"`
-
-	// ChannelNameTemplate Template for the channel name. Supports placeholders: {customer_name}, {customer_email_local}, and {metadata.<key>} for any value stored in customer user metadata.
-	ChannelNameTemplate string `json:"channel_name_template"`
-
-	// Private Create the channel as private (recommended).
-	Private *bool `json:"private,omitempty"`
-
-	// SlackIntegrationId Polar Slack integration linked to this benefit.
-	SlackIntegrationId string `json:"slack_integration_id"`
-
-	// TeamInvitees Slack user IDs from the merchant workspace to invite to every channel created for this benefit.
-	TeamInvitees *[]string `json:"team_invitees,omitempty"`
-
-	// WelcomeMessage Optional message posted to the channel right after creation.
-	WelcomeMessage *string `json:"welcome_message,omitempty"`
-}
-
-// BenefitSlackSharedChannelPublic defines model for BenefitSlackSharedChannelPublic.
-type BenefitSlackSharedChannelPublic struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool `json:"is_deleted"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string `json:"organization_id"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                                `json:"selectable"`
-	Type       BenefitSlackSharedChannelPublicType `json:"type"`
-}
-
-// BenefitSlackSharedChannelPublicType defines model for BenefitSlackSharedChannelPublic.Type.
-type BenefitSlackSharedChannelPublicType string
-
-// BenefitSlackSharedChannelSubscriber defines model for BenefitSlackSharedChannelSubscriber.
-type BenefitSlackSharedChannelSubscriber struct {
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Deletable Whether the benefit is deletable.
-	Deletable bool `json:"deletable"`
-
-	// Description The description of the benefit.
-	Description string `json:"description"`
-
-	// Id The ID of the benefit.
-	Id string `json:"id"`
-
-	// IsDeleted Whether the benefit is deleted.
-	IsDeleted bool `json:"is_deleted"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt   *time.Time                    `json:"modified_at"`
-	Organization BenefitSubscriberOrganization `json:"organization"`
-
-	// OrganizationId The ID of the organization owning the benefit.
-	OrganizationId string                                        `json:"organization_id"`
-	Properties     BenefitSlackSharedChannelSubscriberProperties `json:"properties"`
-
-	// Selectable Whether the benefit is selectable when creating a product.
-	Selectable bool                                    `json:"selectable"`
-	Type       BenefitSlackSharedChannelSubscriberType `json:"type"`
-}
-
-// BenefitSlackSharedChannelSubscriberType defines model for BenefitSlackSharedChannelSubscriber.Type.
-type BenefitSlackSharedChannelSubscriberType string
-
-// BenefitSlackSharedChannelSubscriberProperties defines model for BenefitSlackSharedChannelSubscriberProperties.
-type BenefitSlackSharedChannelSubscriberProperties = map[string]interface{}
-
-// BenefitSlackSharedChannelUpdate defines model for BenefitSlackSharedChannelUpdate.
-type BenefitSlackSharedChannelUpdate struct {
-	// Description The description of the benefit. Will be displayed on products having this benefit.
-	Description *string `json:"description,omitempty"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]BenefitSlackSharedChannelUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Properties *BenefitSlackSharedChannelCreateProperties                                `json:"properties,omitempty"`
-	Type       BenefitSlackSharedChannelUpdateType                                       `json:"type"`
 }

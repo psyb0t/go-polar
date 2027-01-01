@@ -5,13 +5,1069 @@ package polar
 
 import (
 	"encoding/json"
-	"errors"
-	"fmt"
 	"time"
 
-	"github.com/oapi-codegen/runtime"
 	openapi_types "github.com/oapi-codegen/runtime/types"
 )
+
+// BenefitGrantSlackSharedChannelProperties defines model for BenefitGrantSlackSharedChannelProperties.
+type BenefitGrantSlackSharedChannelProperties struct {
+	ChannelId       *string `json:"channel_id,omitempty"`
+	ChannelName     *string `json:"channel_name,omitempty"`
+	ConnectedTeamId *string `json:"connected_team_id,omitempty"`
+	InviteId        *string `json:"invite_id,omitempty"`
+	InviteUrl       *string `json:"invite_url,omitempty"`
+	InvitedEmail    *string `json:"invited_email,omitempty"`
+}
+
+// BenefitGrantSlackSharedChannelWebhook defines model for BenefitGrantSlackSharedChannelWebhook.
+type BenefitGrantSlackSharedChannelWebhook struct {
+	Benefit BenefitSlackSharedChannel `json:"benefit"`
+
+	// BenefitId The ID of the benefit concerned by this grant.
+	BenefitId string `json:"benefit_id"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+	Customer  Customer  `json:"customer"`
+
+	// CustomerId The ID of the customer concerned by this grant.
+	CustomerId string `json:"customer_id"`
+
+	// Error The error information if the benefit grant failed with an unrecoverable error.
+	Error *BenefitGrantError `json:"error,omitempty"`
+
+	// GrantedAt The timestamp when the benefit was granted. If `None`, the benefit is not granted.
+	GrantedAt *time.Time `json:"granted_at,omitempty"`
+
+	// Id The ID of the grant.
+	Id string `json:"id"`
+
+	// IsGranted Whether the benefit is granted.
+	IsGranted bool `json:"is_granted"`
+
+	// IsRevoked Whether the benefit is revoked.
+	IsRevoked bool `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	Member            *Member    `json:"member,omitempty"`
+
+	// MemberId The ID of the member concerned by this grant.
+	MemberId *string `json:"member_id,omitempty"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// OrderId The ID of the order that granted this benefit.
+	OrderId            *string                                   `json:"order_id"`
+	PreviousProperties *BenefitGrantSlackSharedChannelProperties `json:"previous_properties,omitempty"`
+	Properties         BenefitGrantSlackSharedChannelProperties  `json:"properties"`
+
+	// RevokedAt The timestamp when the benefit was revoked. If `None`, the benefit is not revoked.
+	RevokedAt *time.Time `json:"revoked_at,omitempty"`
+
+	// SubscriptionId The ID of the subscription that granted this benefit.
+	SubscriptionId *string `json:"subscription_id"`
+}
+
+// BenefitGrantSortProperty defines model for BenefitGrantSortProperty.
+type BenefitGrantSortProperty string
+
+// BenefitGrantUpdate defines model for BenefitGrantUpdate.
+type BenefitGrantUpdate struct {
+	// ManuallyRevokedAt Set to None to undo a manual revocation.
+	//
+	// Examples: null
+	ManuallyRevokedAt any `json:"manually_revoked_at,omitempty"`
+}
+
+// BenefitGrantWebhook defines model for BenefitGrantWebhook.
+type BenefitGrantWebhook struct {
+	union json.RawMessage
+}
+
+// BenefitGrantedEvent An event created by Polar when a benefit is granted to a customer.
+type BenefitGrantedEvent struct {
+	// ChildCount Number of direct child events linked to this event.
+	ChildCount *int `json:"child_count,omitempty"`
+
+	// Customer The customer associated with the event.
+	Customer *Customer `json:"customer"`
+
+	// CustomerId ID of the customer in your Polar organization associated with the event.
+	CustomerId *string `json:"customer_id"`
+
+	// ExternalCustomerId ID of the customer in your system associated with the event.
+	ExternalCustomerId *string `json:"external_customer_id"`
+
+	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
+	ExternalMemberId *string `json:"external_member_id,omitempty"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Label Human readable label of the event type.
+	Label string `json:"label"`
+
+	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
+	MemberId *string              `json:"member_id,omitempty"`
+	Metadata BenefitGrantMetadata `json:"metadata"`
+
+	// Name The name of the event.
+	Name BenefitGrantedEventName `json:"name"`
+
+	// OrganizationId The ID of the organization owning the event.
+	//
+	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
+	OrganizationId string `json:"organization_id"`
+
+	// ParentId The ID of the parent event.
+	ParentId *string `json:"parent_id,omitempty"`
+
+	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+	Source BenefitGrantedEventSource `json:"source"`
+
+	// Timestamp The timestamp of the event.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+}
+
+// BenefitGrantedEventName The name of the event.
+type BenefitGrantedEventName string
+
+// BenefitGrantedEventSource The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+type BenefitGrantedEventSource string
+
+// BenefitLicenseKeyActivationCreateProperties defines model for BenefitLicenseKeyActivationCreateProperties.
+type BenefitLicenseKeyActivationCreateProperties struct {
+	EnableCustomerAdmin bool `json:"enable_customer_admin"`
+	Limit               int  `json:"limit"`
+}
+
+// BenefitLicenseKeyActivationProperties defines model for BenefitLicenseKeyActivationProperties.
+type BenefitLicenseKeyActivationProperties struct {
+	EnableCustomerAdmin bool `json:"enable_customer_admin"`
+	Limit               int  `json:"limit"`
+}
+
+// BenefitLicenseKeyExpirationProperties defines model for BenefitLicenseKeyExpirationProperties.
+type BenefitLicenseKeyExpirationProperties struct {
+	Timeframe BenefitLicenseKeyExpirationPropertiesTimeframe `json:"timeframe"`
+	Ttl       int                                            `json:"ttl"`
+}
+
+// BenefitLicenseKeyExpirationPropertiesTimeframe defines model for BenefitLicenseKeyExpirationProperties.Timeframe.
+type BenefitLicenseKeyExpirationPropertiesTimeframe string
+
+// BenefitLicenseKeys defines model for BenefitLicenseKeys.
+type BenefitLicenseKeys struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool               `json:"is_deleted"`
+	Metadata  MetadataOutputType `json:"metadata"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string                       `json:"organization_id"`
+	Properties     BenefitLicenseKeysProperties `json:"properties"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                   `json:"selectable"`
+	Type       BenefitLicenseKeysType `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility             BenefitVisibility `json:"visibility"`
+	VisibilityConfigurable *bool             `json:"visibility_configurable,omitempty"`
+}
+
+// BenefitLicenseKeysType defines model for BenefitLicenseKeys.Type.
+type BenefitLicenseKeysType string
+
+// BenefitLicenseKeysCreate defines model for BenefitLicenseKeysCreate.
+type BenefitLicenseKeysCreate struct {
+	// Description The description of the benefit. Will be displayed on products having this benefit.
+	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]BenefitLicenseKeysCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// OrganizationId The ID of the organization owning the benefit. **Required unless you use an organization token.**
+	OrganizationId *string                            `json:"organization_id,omitempty"`
+	Properties     BenefitLicenseKeysCreateProperties `json:"properties"`
+	Type           BenefitLicenseKeysCreateType       `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility *BenefitVisibility `json:"visibility,omitempty"`
+}
+
+// BenefitLicenseKeysCreateMetadata0 defines model for BenefitLicenseKeysCreate.Metadata.0.
+type BenefitLicenseKeysCreateMetadata0 = string
+
+// BenefitLicenseKeysCreateMetadata1 defines model for BenefitLicenseKeysCreate.Metadata.1.
+type BenefitLicenseKeysCreateMetadata1 = int
+
+// BenefitLicenseKeysCreateMetadata2 defines model for BenefitLicenseKeysCreate.Metadata.2.
+type BenefitLicenseKeysCreateMetadata2 = float64
+
+// BenefitLicenseKeysCreateMetadata3 defines model for BenefitLicenseKeysCreate.Metadata.3.
+type BenefitLicenseKeysCreateMetadata3 = bool
+
+// BenefitLicenseKeysCreate_Metadata_AdditionalProperties defines model for BenefitLicenseKeysCreate.metadata.AdditionalProperties.
+type BenefitLicenseKeysCreate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// BenefitLicenseKeysCreateType defines model for BenefitLicenseKeysCreate.Type.
+type BenefitLicenseKeysCreateType string
+
+// BenefitLicenseKeysCreateProperties defines model for BenefitLicenseKeysCreateProperties.
+type BenefitLicenseKeysCreateProperties struct {
+	Activations *BenefitLicenseKeyActivationCreateProperties `json:"activations,omitempty"`
+	Expires     *BenefitLicenseKeyExpirationProperties       `json:"expires,omitempty"`
+	LimitUsage  *int                                         `json:"limit_usage,omitempty"`
+	Prefix      *string                                      `json:"prefix,omitempty"`
+}
+
+// BenefitLicenseKeysProperties defines model for BenefitLicenseKeysProperties.
+type BenefitLicenseKeysProperties struct {
+	Activations *BenefitLicenseKeyActivationProperties `json:"activations"`
+	Expires     *BenefitLicenseKeyExpirationProperties `json:"expires"`
+	LimitUsage  *int                                   `json:"limit_usage"`
+	Prefix      *string                                `json:"prefix"`
+}
+
+// BenefitLicenseKeysPublic defines model for BenefitLicenseKeysPublic.
+type BenefitLicenseKeysPublic struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool `json:"is_deleted"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string `json:"organization_id"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                         `json:"selectable"`
+	Type       BenefitLicenseKeysPublicType `json:"type"`
+}
+
+// BenefitLicenseKeysPublicType defines model for BenefitLicenseKeysPublic.Type.
+type BenefitLicenseKeysPublicType string
+
+// BenefitLicenseKeysSubscriber defines model for BenefitLicenseKeysSubscriber.
+type BenefitLicenseKeysSubscriber struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool `json:"is_deleted"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt   *time.Time                    `json:"modified_at"`
+	Organization BenefitSubscriberOrganization `json:"organization"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string                                 `json:"organization_id"`
+	Properties     BenefitLicenseKeysSubscriberProperties `json:"properties"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                             `json:"selectable"`
+	Type       BenefitLicenseKeysSubscriberType `json:"type"`
+}
+
+// BenefitLicenseKeysSubscriberType defines model for BenefitLicenseKeysSubscriber.Type.
+type BenefitLicenseKeysSubscriberType string
+
+// BenefitLicenseKeysSubscriberProperties defines model for BenefitLicenseKeysSubscriberProperties.
+type BenefitLicenseKeysSubscriberProperties struct {
+	Activations *BenefitLicenseKeyActivationProperties `json:"activations"`
+	Expires     *BenefitLicenseKeyExpirationProperties `json:"expires"`
+	LimitUsage  *int                                   `json:"limit_usage"`
+	Prefix      *string                                `json:"prefix"`
+}
+
+// BenefitLicenseKeysUpdate defines model for BenefitLicenseKeysUpdate.
+type BenefitLicenseKeysUpdate struct {
+	// Description The description of the benefit. Will be displayed on products having this benefit.
+	Description *string `json:"description,omitempty"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata   *map[string]BenefitLicenseKeysUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+	Properties *BenefitLicenseKeysCreateProperties                                `json:"properties,omitempty"`
+	Type       BenefitLicenseKeysUpdateType                                       `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility *BenefitVisibility `json:"visibility,omitempty"`
+}
+
+// BenefitLicenseKeysUpdateMetadata0 defines model for BenefitLicenseKeysUpdate.Metadata.0.
+type BenefitLicenseKeysUpdateMetadata0 = string
+
+// BenefitLicenseKeysUpdateMetadata1 defines model for BenefitLicenseKeysUpdate.Metadata.1.
+type BenefitLicenseKeysUpdateMetadata1 = int
+
+// BenefitLicenseKeysUpdateMetadata2 defines model for BenefitLicenseKeysUpdate.Metadata.2.
+type BenefitLicenseKeysUpdateMetadata2 = float64
+
+// BenefitLicenseKeysUpdateMetadata3 defines model for BenefitLicenseKeysUpdate.Metadata.3.
+type BenefitLicenseKeysUpdateMetadata3 = bool
+
+// BenefitLicenseKeysUpdate_Metadata_AdditionalProperties defines model for BenefitLicenseKeysUpdate.metadata.AdditionalProperties.
+type BenefitLicenseKeysUpdate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// BenefitLicenseKeysUpdateType defines model for BenefitLicenseKeysUpdate.Type.
+type BenefitLicenseKeysUpdateType string
+
+// BenefitManuallyGrantedEvent An event created by Polar when a benefit grant is created manually.
+type BenefitManuallyGrantedEvent struct {
+	// ChildCount Number of direct child events linked to this event.
+	ChildCount *int `json:"child_count,omitempty"`
+
+	// Customer The customer associated with the event.
+	Customer *Customer `json:"customer"`
+
+	// CustomerId ID of the customer in your Polar organization associated with the event.
+	CustomerId *string `json:"customer_id"`
+
+	// ExternalCustomerId ID of the customer in your system associated with the event.
+	ExternalCustomerId *string `json:"external_customer_id"`
+
+	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
+	ExternalMemberId *string `json:"external_member_id,omitempty"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Label Human readable label of the event type.
+	Label string `json:"label"`
+
+	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
+	MemberId *string              `json:"member_id,omitempty"`
+	Metadata BenefitGrantMetadata `json:"metadata"`
+
+	// Name The name of the event.
+	Name BenefitManuallyGrantedEventName `json:"name"`
+
+	// OrganizationId The ID of the organization owning the event.
+	//
+	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
+	OrganizationId string `json:"organization_id"`
+
+	// ParentId The ID of the parent event.
+	ParentId *string `json:"parent_id,omitempty"`
+
+	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+	Source BenefitManuallyGrantedEventSource `json:"source"`
+
+	// Timestamp The timestamp of the event.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+}
+
+// BenefitManuallyGrantedEventName The name of the event.
+type BenefitManuallyGrantedEventName string
+
+// BenefitManuallyGrantedEventSource The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+type BenefitManuallyGrantedEventSource string
+
+// BenefitManuallyRevokedEvent An event created by Polar when a benefit grant is manually revoked.
+type BenefitManuallyRevokedEvent struct {
+	// ChildCount Number of direct child events linked to this event.
+	ChildCount *int `json:"child_count,omitempty"`
+
+	// Customer The customer associated with the event.
+	Customer *Customer `json:"customer"`
+
+	// CustomerId ID of the customer in your Polar organization associated with the event.
+	CustomerId *string `json:"customer_id"`
+
+	// ExternalCustomerId ID of the customer in your system associated with the event.
+	ExternalCustomerId *string `json:"external_customer_id"`
+
+	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
+	ExternalMemberId *string `json:"external_member_id,omitempty"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Label Human readable label of the event type.
+	Label string `json:"label"`
+
+	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
+	MemberId *string              `json:"member_id,omitempty"`
+	Metadata BenefitGrantMetadata `json:"metadata"`
+
+	// Name The name of the event.
+	Name BenefitManuallyRevokedEventName `json:"name"`
+
+	// OrganizationId The ID of the organization owning the event.
+	//
+	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
+	OrganizationId string `json:"organization_id"`
+
+	// ParentId The ID of the parent event.
+	ParentId *string `json:"parent_id,omitempty"`
+
+	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+	Source BenefitManuallyRevokedEventSource `json:"source"`
+
+	// Timestamp The timestamp of the event.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+}
+
+// BenefitManuallyRevokedEventName The name of the event.
+type BenefitManuallyRevokedEventName string
+
+// BenefitManuallyRevokedEventSource The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+type BenefitManuallyRevokedEventSource string
+
+// BenefitMeterCredit A benefit of type `meter_unit`.
+//
+// Use it to grant a number of units on a specific meter.
+type BenefitMeterCredit struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool               `json:"is_deleted"`
+	Metadata  MetadataOutputType `json:"metadata"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string `json:"organization_id"`
+
+	// Properties Properties for a benefit of type `meter_unit`.
+	Properties BenefitMeterCreditProperties `json:"properties"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                   `json:"selectable"`
+	Type       BenefitMeterCreditType `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility             BenefitVisibility `json:"visibility"`
+	VisibilityConfigurable *bool             `json:"visibility_configurable,omitempty"`
+}
+
+// BenefitMeterCreditType defines model for BenefitMeterCredit.Type.
+type BenefitMeterCreditType string
+
+// BenefitMeterCreditCreate Schema to create a benefit of type `meter_unit`.
+type BenefitMeterCreditCreate struct {
+	// Description The description of the benefit. Will be displayed on products having this benefit.
+	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]BenefitMeterCreditCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// OrganizationId The ID of the organization owning the benefit. **Required unless you use an organization token.**
+	OrganizationId *string `json:"organization_id,omitempty"`
+
+	// Properties Properties for creating a benefit of type `meter_unit`.
+	Properties BenefitMeterCreditCreateProperties `json:"properties"`
+	Type       BenefitMeterCreditCreateType       `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility *BenefitVisibility `json:"visibility,omitempty"`
+}
+
+// BenefitMeterCreditCreateMetadata0 defines model for BenefitMeterCreditCreate.Metadata.0.
+type BenefitMeterCreditCreateMetadata0 = string
+
+// BenefitMeterCreditCreateMetadata1 defines model for BenefitMeterCreditCreate.Metadata.1.
+type BenefitMeterCreditCreateMetadata1 = int
+
+// BenefitMeterCreditCreateMetadata2 defines model for BenefitMeterCreditCreate.Metadata.2.
+type BenefitMeterCreditCreateMetadata2 = float64
+
+// BenefitMeterCreditCreateMetadata3 defines model for BenefitMeterCreditCreate.Metadata.3.
+type BenefitMeterCreditCreateMetadata3 = bool
+
+// BenefitMeterCreditCreate_Metadata_AdditionalProperties defines model for BenefitMeterCreditCreate.metadata.AdditionalProperties.
+type BenefitMeterCreditCreate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// BenefitMeterCreditCreateType defines model for BenefitMeterCreditCreate.Type.
+type BenefitMeterCreditCreateType string
+
+// BenefitMeterCreditCreateProperties Properties for creating a benefit of type `meter_unit`.
+type BenefitMeterCreditCreateProperties struct {
+	MeterId  string `json:"meter_id"`
+	Prorate  *bool  `json:"prorate,omitempty"`
+	Rollover bool   `json:"rollover"`
+	Units    int    `json:"units"`
+}
+
+// BenefitMeterCreditProperties Properties for a benefit of type `meter_unit`.
+type BenefitMeterCreditProperties struct {
+	MeterId  string `json:"meter_id"`
+	Prorate  *bool  `json:"prorate,omitempty"`
+	Rollover bool   `json:"rollover"`
+	Units    int    `json:"units"`
+}
+
+// BenefitMeterCreditPublic A benefit of type `meter_credit`.
+//
+// Grants a number of units on a specific meter.
+type BenefitMeterCreditPublic struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool `json:"is_deleted"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string `json:"organization_id"`
+
+	// Properties Properties for a benefit of type `meter_credit`.
+	Properties BenefitMeterCreditPublicProperties `json:"properties"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                         `json:"selectable"`
+	Type       BenefitMeterCreditPublicType `json:"type"`
+}
+
+// BenefitMeterCreditPublicType defines model for BenefitMeterCreditPublic.Type.
+type BenefitMeterCreditPublicType string
+
+// BenefitMeterCreditPublicProperties Properties for a benefit of type `meter_credit`.
+type BenefitMeterCreditPublicProperties struct {
+	MeterId string `json:"meter_id"`
+	Units   int    `json:"units"`
+}
+
+// BenefitMeterCreditSubscriber defines model for BenefitMeterCreditSubscriber.
+type BenefitMeterCreditSubscriber struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool `json:"is_deleted"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt   *time.Time                    `json:"modified_at"`
+	Organization BenefitSubscriberOrganization `json:"organization"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string `json:"organization_id"`
+
+	// Properties Properties available to subscribers for a benefit of type `meter_unit`.
+	Properties BenefitMeterCreditSubscriberProperties `json:"properties"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                             `json:"selectable"`
+	Type       BenefitMeterCreditSubscriberType `json:"type"`
+}
+
+// BenefitMeterCreditSubscriberType defines model for BenefitMeterCreditSubscriber.Type.
+type BenefitMeterCreditSubscriberType string
+
+// BenefitMeterCreditSubscriberProperties Properties available to subscribers for a benefit of type `meter_unit`.
+type BenefitMeterCreditSubscriberProperties struct {
+	MeterId  string `json:"meter_id"`
+	Prorate  *bool  `json:"prorate,omitempty"`
+	Rollover bool   `json:"rollover"`
+	Units    int    `json:"units"`
+}
+
+// BenefitMeterCreditUpdate defines model for BenefitMeterCreditUpdate.
+type BenefitMeterCreditUpdate struct {
+	// Description The description of the benefit. Will be displayed on products having this benefit.
+	Description *string `json:"description,omitempty"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]BenefitMeterCreditUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Properties Properties for creating a benefit of type `meter_unit`.
+	Properties *BenefitMeterCreditCreateProperties `json:"properties,omitempty"`
+	Type       BenefitMeterCreditUpdateType        `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility *BenefitVisibility `json:"visibility,omitempty"`
+}
+
+// BenefitMeterCreditUpdateMetadata0 defines model for BenefitMeterCreditUpdate.Metadata.0.
+type BenefitMeterCreditUpdateMetadata0 = string
+
+// BenefitMeterCreditUpdateMetadata1 defines model for BenefitMeterCreditUpdate.Metadata.1.
+type BenefitMeterCreditUpdateMetadata1 = int
+
+// BenefitMeterCreditUpdateMetadata2 defines model for BenefitMeterCreditUpdate.Metadata.2.
+type BenefitMeterCreditUpdateMetadata2 = float64
+
+// BenefitMeterCreditUpdateMetadata3 defines model for BenefitMeterCreditUpdate.Metadata.3.
+type BenefitMeterCreditUpdateMetadata3 = bool
+
+// BenefitMeterCreditUpdate_Metadata_AdditionalProperties defines model for BenefitMeterCreditUpdate.metadata.AdditionalProperties.
+type BenefitMeterCreditUpdate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// BenefitMeterCreditUpdateType defines model for BenefitMeterCreditUpdate.Type.
+type BenefitMeterCreditUpdateType string
+
+// BenefitPublic defines model for BenefitPublic.
+type BenefitPublic struct {
+	union json.RawMessage
+}
+
+// BenefitRevokedEvent An event created by Polar when a benefit is revoked from a customer.
+type BenefitRevokedEvent struct {
+	// ChildCount Number of direct child events linked to this event.
+	ChildCount *int `json:"child_count,omitempty"`
+
+	// Customer The customer associated with the event.
+	Customer *Customer `json:"customer"`
+
+	// CustomerId ID of the customer in your Polar organization associated with the event.
+	CustomerId *string `json:"customer_id"`
+
+	// ExternalCustomerId ID of the customer in your system associated with the event.
+	ExternalCustomerId *string `json:"external_customer_id"`
+
+	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
+	ExternalMemberId *string `json:"external_member_id,omitempty"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Label Human readable label of the event type.
+	Label string `json:"label"`
+
+	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
+	MemberId *string              `json:"member_id,omitempty"`
+	Metadata BenefitGrantMetadata `json:"metadata"`
+
+	// Name The name of the event.
+	Name BenefitRevokedEventName `json:"name"`
+
+	// OrganizationId The ID of the organization owning the event.
+	//
+	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
+	OrganizationId string `json:"organization_id"`
+
+	// ParentId The ID of the parent event.
+	ParentId *string `json:"parent_id,omitempty"`
+
+	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+	Source BenefitRevokedEventSource `json:"source"`
+
+	// Timestamp The timestamp of the event.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+}
+
+// BenefitRevokedEventName The name of the event.
+type BenefitRevokedEventName string
+
+// BenefitRevokedEventSource The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+type BenefitRevokedEventSource string
+
+// BenefitSlackSharedChannel defines model for BenefitSlackSharedChannel.
+type BenefitSlackSharedChannel struct {
+	// CatalogId ID of the catalog that introduced this version of the benefit. None for benefits not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the benefit.
+	IsCurrent bool `json:"is_current"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool               `json:"is_deleted"`
+	Metadata  MetadataOutputType `json:"metadata"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string                              `json:"organization_id"`
+	Properties     BenefitSlackSharedChannelProperties `json:"properties"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                          `json:"selectable"`
+	Type       BenefitSlackSharedChannelType `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility             BenefitVisibility `json:"visibility"`
+	VisibilityConfigurable *bool             `json:"visibility_configurable,omitempty"`
+}
+
+// BenefitSlackSharedChannelType defines model for BenefitSlackSharedChannel.Type.
+type BenefitSlackSharedChannelType string
+
+// BenefitSlackSharedChannelCreate defines model for BenefitSlackSharedChannelCreate.
+type BenefitSlackSharedChannelCreate struct {
+	// Description The description of the benefit. Will be displayed on products having this benefit.
+	Description string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]BenefitSlackSharedChannelCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// OrganizationId The ID of the organization owning the benefit. **Required unless you use an organization token.**
+	OrganizationId *string                                   `json:"organization_id,omitempty"`
+	Properties     BenefitSlackSharedChannelCreateProperties `json:"properties"`
+	Type           BenefitSlackSharedChannelCreateType       `json:"type"`
+
+	// Visibility The visibility of the benefit in the customer portal.
+	Visibility *BenefitVisibility `json:"visibility,omitempty"`
+}
+
+// BenefitSlackSharedChannelCreateMetadata0 defines model for BenefitSlackSharedChannelCreate.Metadata.0.
+type BenefitSlackSharedChannelCreateMetadata0 = string
+
+// BenefitSlackSharedChannelCreateMetadata1 defines model for BenefitSlackSharedChannelCreate.Metadata.1.
+type BenefitSlackSharedChannelCreateMetadata1 = int
+
+// BenefitSlackSharedChannelCreateMetadata2 defines model for BenefitSlackSharedChannelCreate.Metadata.2.
+type BenefitSlackSharedChannelCreateMetadata2 = float64
+
+// BenefitSlackSharedChannelCreateMetadata3 defines model for BenefitSlackSharedChannelCreate.Metadata.3.
+type BenefitSlackSharedChannelCreateMetadata3 = bool
+
+// BenefitSlackSharedChannelCreate_Metadata_AdditionalProperties defines model for BenefitSlackSharedChannelCreate.metadata.AdditionalProperties.
+type BenefitSlackSharedChannelCreate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// BenefitSlackSharedChannelCreateType defines model for BenefitSlackSharedChannelCreate.Type.
+type BenefitSlackSharedChannelCreateType string
+
+// BenefitSlackSharedChannelCreateProperties defines model for BenefitSlackSharedChannelCreateProperties.
+type BenefitSlackSharedChannelCreateProperties struct {
+	ArchiveOnRevoke     *bool  `json:"archive_on_revoke,omitempty"`
+	ChannelNameTemplate string `json:"channel_name_template"`
+	Private             *bool  `json:"private,omitempty"`
+
+	// SlackIntegrationId Polar Slack integration to use for this benefit.
+	SlackIntegrationId string    `json:"slack_integration_id"`
+	TeamInvitees       *[]string `json:"team_invitees,omitempty"`
+	WelcomeMessage     *string   `json:"welcome_message,omitempty"`
+}
+
+// BenefitSlackSharedChannelProperties defines model for BenefitSlackSharedChannelProperties.
+type BenefitSlackSharedChannelProperties struct {
+	// ArchiveOnRevoke Archive the channel when the benefit is revoked.
+	ArchiveOnRevoke *bool `json:"archive_on_revoke,omitempty"`
+
+	// ChannelNameTemplate The channel name template supports {customer_name}, {customer_email_local}, {customer_email_domain} (acme for admin@acme.com), and {metadata.<key>} for any value stored in customer user metadata.
+	ChannelNameTemplate string `json:"channel_name_template"`
+
+	// Private Create the channel as private (recommended).
+	Private *bool `json:"private,omitempty"`
+
+	// SlackIntegrationId Polar Slack integration linked to this benefit.
+	SlackIntegrationId string `json:"slack_integration_id"`
+
+	// TeamInvitees Slack user IDs from the merchant workspace to invite to every channel created for this benefit.
+	TeamInvitees *[]string `json:"team_invitees,omitempty"`
+
+	// WelcomeMessage Optional message posted to the channel right after creation.
+	WelcomeMessage *string `json:"welcome_message,omitempty"`
+}
+
+// BenefitSlackSharedChannelPublic defines model for BenefitSlackSharedChannelPublic.
+type BenefitSlackSharedChannelPublic struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool `json:"is_deleted"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string `json:"organization_id"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                                `json:"selectable"`
+	Type       BenefitSlackSharedChannelPublicType `json:"type"`
+}
+
+// BenefitSlackSharedChannelPublicType defines model for BenefitSlackSharedChannelPublic.Type.
+type BenefitSlackSharedChannelPublicType string
+
+// BenefitSlackSharedChannelSubscriber defines model for BenefitSlackSharedChannelSubscriber.
+type BenefitSlackSharedChannelSubscriber struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Deletable Whether the benefit is deletable.
+	Deletable bool `json:"deletable"`
+
+	// Description The description of the benefit.
+	Description string `json:"description"`
+
+	// Id The ID of the benefit.
+	Id string `json:"id"`
+
+	// IsDeleted Whether the benefit is deleted.
+	IsDeleted bool `json:"is_deleted"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt   *time.Time                    `json:"modified_at"`
+	Organization BenefitSubscriberOrganization `json:"organization"`
+
+	// OrganizationId The ID of the organization owning the benefit.
+	OrganizationId string                                        `json:"organization_id"`
+	Properties     BenefitSlackSharedChannelSubscriberProperties `json:"properties"`
+
+	// Selectable Whether the benefit is selectable when creating a product.
+	Selectable bool                                    `json:"selectable"`
+	Type       BenefitSlackSharedChannelSubscriberType `json:"type"`
+}
+
+// BenefitSlackSharedChannelSubscriberType defines model for BenefitSlackSharedChannelSubscriber.Type.
+type BenefitSlackSharedChannelSubscriberType string
+
+// BenefitSlackSharedChannelSubscriberProperties defines model for BenefitSlackSharedChannelSubscriberProperties.
+type BenefitSlackSharedChannelSubscriberProperties = map[string]interface{}
+
+// BenefitSlackSharedChannelUpdate defines model for BenefitSlackSharedChannelUpdate.
+type BenefitSlackSharedChannelUpdate struct {
+	// Description The description of the benefit. Will be displayed on products having this benefit.
+	Description *string `json:"description,omitempty"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata   *map[string]BenefitSlackSharedChannelUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+	Properties *BenefitSlackSharedChannelCreateProperties                                `json:"properties,omitempty"`
+	Type       BenefitSlackSharedChannelUpdateType                                       `json:"type"`
+}
 
 // BenefitSlackSharedChannelUpdateMetadata0 defines model for BenefitSlackSharedChannelUpdate.Metadata.0.
 type BenefitSlackSharedChannelUpdateMetadata0 = string
@@ -49,6 +1105,9 @@ type BenefitSubscriberOrganization struct {
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
+	// DisplayName Organization name for display, falling back to the slug and then the ID.
+	DisplayName string `json:"display_name"`
+
 	// Id The ID of the object.
 	Id string `json:"id"`
 
@@ -56,17 +1115,78 @@ type BenefitSubscriberOrganization struct {
 	ModifiedAt *time.Time `json:"modified_at"`
 
 	// Name Organization name shown in checkout, customer portal, emails etc.
-	Name string `json:"name"`
+	Name *string `json:"name"`
 
 	// ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
-	ProrationBehavior SubscriptionProrationBehavior `json:"proration_behavior"`
+	ProrationBehavior BenefitSubscriberOrganization_ProrationBehavior `json:"proration_behavior"`
 
-	// Slug Unique organization slug in checkout, customer portal and credit card statements.
-	Slug string `json:"slug"`
+	// Slug Organization slug used in checkout, the customer portal and card statements.
+	Slug *string `json:"slug"`
+}
+
+// BenefitSubscriberOrganizationProrationBehavior1 defines model for BenefitSubscriberOrganization.ProrationBehavior.1.
+type BenefitSubscriberOrganizationProrationBehavior1 string
+
+// BenefitSubscriberOrganization_ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
+type BenefitSubscriberOrganization_ProrationBehavior struct {
+	union json.RawMessage
 }
 
 // BenefitType defines model for BenefitType.
 type BenefitType string
+
+// BenefitUnrevokedEvent An event created by Polar when a manual revocation is cleared.
+type BenefitUnrevokedEvent struct {
+	// ChildCount Number of direct child events linked to this event.
+	ChildCount *int `json:"child_count,omitempty"`
+
+	// Customer The customer associated with the event.
+	Customer *Customer `json:"customer"`
+
+	// CustomerId ID of the customer in your Polar organization associated with the event.
+	CustomerId *string `json:"customer_id"`
+
+	// ExternalCustomerId ID of the customer in your system associated with the event.
+	ExternalCustomerId *string `json:"external_customer_id"`
+
+	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action inside B2B.
+	ExternalMemberId *string `json:"external_member_id,omitempty"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Label Human readable label of the event type.
+	Label string `json:"label"`
+
+	// MemberId ID of the member within the customer's organization who performed the action inside B2B.
+	MemberId *string              `json:"member_id,omitempty"`
+	Metadata BenefitGrantMetadata `json:"metadata"`
+
+	// Name The name of the event.
+	Name BenefitUnrevokedEventName `json:"name"`
+
+	// OrganizationId The ID of the organization owning the event.
+	//
+	// Examples: 1dbfc517-0bbf-4301-9ba8-555ca42b9737
+	OrganizationId string `json:"organization_id"`
+
+	// ParentId The ID of the parent event.
+	ParentId *string `json:"parent_id,omitempty"`
+
+	// Source The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+	Source BenefitUnrevokedEventSource `json:"source"`
+
+	// Timestamp The timestamp of the event.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	Timestamp time.Time `json:"timestamp"`
+}
+
+// BenefitUnrevokedEventName The name of the event.
+type BenefitUnrevokedEventName string
+
+// BenefitUnrevokedEventSource The source of the event. `system` events are created by Polar. `user` events are the one you create through our ingestion API.
+type BenefitUnrevokedEventSource string
 
 // BenefitUpdatedEvent An event created by Polar when a benefit is updated.
 type BenefitUpdatedEvent struct {
@@ -229,7 +1349,15 @@ type CardPaymentMetadata struct {
 	//
 	// Examples: 4242
 	Last4 string `json:"last4"`
+
+	// Wallet The digital wallet the card was paid through, if any, e.g. Apple Pay or Google Pay.
+	//
+	// Examples: apple_pay, google_pay
+	Wallet *string `json:"wallet"`
 }
+
+// CatalogStatus defines model for CatalogStatus.
+type CatalogStatus string
 
 // Checkout Checkout session data retrieved using an access token.
 type Checkout struct {
@@ -364,10 +1492,6 @@ type Checkout struct {
 		union json.RawMessage
 	} `json:"product_price"`
 
-	// ProductPriceId ID of the product price to checkout.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	ProductPriceId *string `json:"product_price_id"`
-
 	// Products List of products available to select.
 	Products []CheckoutProduct `json:"products"`
 
@@ -466,22 +1590,32 @@ type CheckoutBillingAddressFields struct {
 	State      BillingAddressFieldMode `json:"state"`
 }
 
-// CheckoutConfirmStripe Confirm a checkout session using a Stripe confirmation token.
-type CheckoutConfirmStripe struct {
-	// AllowTrial Disable the trial period for the checkout session. It's mainly useful when the trial is blocked because the customer already redeemed one.
-	AllowTrial *CheckoutConfirmStripeAllowTrial `json:"allow_trial,omitempty"`
-	Amount     *int                             `json:"amount,omitempty"`
+// CheckoutConfirm defines model for CheckoutConfirm.
+type CheckoutConfirm struct {
+	union json.RawMessage
+}
 
-	// ConfirmationTokenId ID of the Stripe confirmation token. Required for fixed prices and custom prices.
-	ConfirmationTokenId *string `json:"confirmation_token_id,omitempty"`
+// CheckoutConfirmSharedPaymentToken Confirm a checkout session using a Stripe shared payment token granted by an agent.
+//
+// Subscriptions require a recurring token matching the product's interval and
+// currency, which is then charged on every renewal. On a trial, the token is
+// first charged when the trial ends. Not supported for free checkouts.
+type CheckoutConfirmSharedPaymentToken struct {
+	// AllowTrial Disable the trial period for the checkout session. It's mainly useful when the trial is blocked because the customer already redeemed one.
+	AllowTrial *CheckoutConfirmSharedPaymentTokenAllowTrial `json:"allow_trial,omitempty"`
+
+	// Amount Amount in cents, before discounts and taxes. Only useful for custom prices, it'll be ignored for fixed and free prices.
+	Amount *int `json:"amount,omitempty"`
 
 	// CustomFieldData Key-value object storing custom field values.
-	CustomFieldData        *map[string]*CheckoutConfirmStripe_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
-	CustomerBillingAddress *AddressInput                                                           `json:"customer_billing_address,omitempty"`
-	CustomerBillingName    *string                                                                 `json:"customer_billing_name,omitempty"`
-	CustomerEmail          *openapi_types.Email                                                    `json:"customer_email,omitempty"`
-	CustomerName           *string                                                                 `json:"customer_name,omitempty"`
-	CustomerTaxId          *string                                                                 `json:"customer_tax_id,omitempty"`
+	CustomFieldData *map[string]*CheckoutConfirmSharedPaymentToken_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+
+	// CustomerBillingAddress Billing address of the customer.
+	CustomerBillingAddress *AddressInput        `json:"customer_billing_address,omitempty"`
+	CustomerBillingName    *string              `json:"customer_billing_name,omitempty"`
+	CustomerEmail          *openapi_types.Email `json:"customer_email,omitempty"`
+	CustomerName           *string              `json:"customer_name,omitempty"`
+	CustomerTaxId          *string              `json:"customer_tax_id,omitempty"`
 
 	// DiscountCode Discount code to apply to the checkout.
 	DiscountCode       *string `json:"discount_code,omitempty"`
@@ -494,9 +1628,67 @@ type CheckoutConfirmStripe struct {
 	// ProductId ID of the product to checkout. Must be present in the checkout's product list.
 	ProductId *string `json:"product_id,omitempty"`
 
-	// ProductPriceId ID of the product price to checkout. Must correspond to a price present in the checkout's product list.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	ProductPriceId *string `json:"product_price_id,omitempty"`
+	// Seats Number of seats for seat-based pricing.
+	Seats *int `json:"seats,omitempty"`
+
+	// SharedPaymentTokenId ID of the Stripe shared payment token (`spt_...`).
+	SharedPaymentTokenId string `json:"shared_payment_token_id"`
+
+	// Units Number of units for unit-based pricing.
+	Units *int `json:"units,omitempty"`
+}
+
+// CheckoutConfirmSharedPaymentTokenAllowTrial Disable the trial period for the checkout session. It's mainly useful when the trial is blocked because the customer already redeemed one.
+type CheckoutConfirmSharedPaymentTokenAllowTrial bool
+
+// CheckoutConfirmSharedPaymentTokenCustomFieldData0 defines model for CheckoutConfirmSharedPaymentToken.CustomFieldData.0.
+type CheckoutConfirmSharedPaymentTokenCustomFieldData0 = string
+
+// CheckoutConfirmSharedPaymentTokenCustomFieldData1 defines model for CheckoutConfirmSharedPaymentToken.CustomFieldData.1.
+type CheckoutConfirmSharedPaymentTokenCustomFieldData1 = int
+
+// CheckoutConfirmSharedPaymentTokenCustomFieldData2 defines model for CheckoutConfirmSharedPaymentToken.CustomFieldData.2.
+type CheckoutConfirmSharedPaymentTokenCustomFieldData2 = bool
+
+// CheckoutConfirmSharedPaymentTokenCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
+type CheckoutConfirmSharedPaymentTokenCustomFieldData3 = time.Time
+
+// CheckoutConfirmSharedPaymentToken_CustomFieldData_AdditionalProperties defines model for CheckoutConfirmSharedPaymentToken.custom_field_data.AdditionalProperties.
+type CheckoutConfirmSharedPaymentToken_CustomFieldData_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// CheckoutConfirmStripe Confirm a checkout session using a Stripe confirmation token.
+type CheckoutConfirmStripe struct {
+	// AllowTrial Disable the trial period for the checkout session. It's mainly useful when the trial is blocked because the customer already redeemed one.
+	AllowTrial *CheckoutConfirmStripeAllowTrial `json:"allow_trial,omitempty"`
+
+	// Amount Amount in cents, before discounts and taxes. Only useful for custom prices, it'll be ignored for fixed and free prices.
+	Amount *int `json:"amount,omitempty"`
+
+	// ConfirmationTokenId ID of the Stripe confirmation token. Required for fixed prices and custom prices.
+	ConfirmationTokenId *string `json:"confirmation_token_id,omitempty"`
+
+	// CustomFieldData Key-value object storing custom field values.
+	CustomFieldData *map[string]*CheckoutConfirmStripe_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+
+	// CustomerBillingAddress Billing address of the customer.
+	CustomerBillingAddress *AddressInput        `json:"customer_billing_address,omitempty"`
+	CustomerBillingName    *string              `json:"customer_billing_name,omitempty"`
+	CustomerEmail          *openapi_types.Email `json:"customer_email,omitempty"`
+	CustomerName           *string              `json:"customer_name,omitempty"`
+	CustomerTaxId          *string              `json:"customer_tax_id,omitempty"`
+
+	// DiscountCode Discount code to apply to the checkout.
+	DiscountCode       *string `json:"discount_code,omitempty"`
+	IsBusinessCustomer *bool   `json:"is_business_customer,omitempty"`
+	Locale             *string `json:"locale,omitempty"`
+
+	// PaymentMethodType Payment method type selected by the customer in the checkout form, e.g. `card`, `apple_pay` or `upi`.
+	PaymentMethodType *string `json:"payment_method_type,omitempty"`
+
+	// ProductId ID of the product to checkout. Must be present in the checkout's product list.
+	ProductId *string `json:"product_id,omitempty"`
 
 	// Seats Number of seats for seat-based pricing.
 	Seats *int `json:"seats,omitempty"`
@@ -505,7 +1697,7 @@ type CheckoutConfirmStripe struct {
 	Units *int `json:"units,omitempty"`
 }
 
-// CheckoutConfirmStripeAllowTrial defines model for CheckoutConfirmStripe.AllowTrial.
+// CheckoutConfirmStripeAllowTrial Disable the trial period for the checkout session. It's mainly useful when the trial is blocked because the customer already redeemed one.
 type CheckoutConfirmStripeAllowTrial bool
 
 // CheckoutConfirmStripeCustomFieldData0 defines model for CheckoutConfirmStripe.CustomFieldData.0.
@@ -525,12 +1717,10 @@ type CheckoutConfirmStripe_CustomFieldData_AdditionalProperties struct {
 	union json.RawMessage
 }
 
-// CheckoutCreate Create a new checkout session from a list of products.
-// Customers will be able to switch between those products.
-//
-// Metadata set on the checkout will be copied
-// to the resulting order and/or subscription.
-type CheckoutCreate = CheckoutProductsCreate
+// CheckoutCreate defines model for CheckoutCreate.
+type CheckoutCreate struct {
+	union json.RawMessage
+}
 
 // CheckoutCreatedEvent An event created by Polar when a checkout is created.
 type CheckoutCreatedEvent struct {
@@ -594,19 +1784,11 @@ type CheckoutCreatedMetadata struct {
 
 // CheckoutDiscountFixedOnceForeverDuration Schema for a fixed amount discount that is applied once or forever.
 type CheckoutDiscountFixedOnceForeverDuration struct {
-	// Amount Examples: 1000
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount int `json:"amount"`
-
 	// Amounts Map of currency to fixed amount to discount from the total.
 	//
 	// Examples: {"eur":900,"usd":1000}
-	Amounts map[string]int `json:"amounts"`
-	Code    *string        `json:"code"`
-
-	// Currency Examples: usd
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency string           `json:"currency"`
+	Amounts  map[string]int   `json:"amounts"`
+	Code     *string          `json:"code"`
 	Duration DiscountDuration `json:"duration"`
 
 	// Id The ID of the object.
@@ -618,19 +1800,11 @@ type CheckoutDiscountFixedOnceForeverDuration struct {
 // CheckoutDiscountFixedRepeatDuration Schema for a fixed amount discount that is applied on every invoice
 // for a certain number of months.
 type CheckoutDiscountFixedRepeatDuration struct {
-	// Amount Examples: 1000
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount int `json:"amount"`
-
 	// Amounts Map of currency to fixed amount to discount from the total.
 	//
 	// Examples: {"eur":900,"usd":1000}
-	Amounts map[string]int `json:"amounts"`
-	Code    *string        `json:"code"`
-
-	// Currency Examples: usd
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency         string           `json:"currency"`
+	Amounts          map[string]int   `json:"amounts"`
+	Code             *string          `json:"code"`
 	Duration         DiscountDuration `json:"duration"`
 	DurationInMonths int              `json:"duration_in_months"`
 
@@ -733,159 +1907,13 @@ type CheckoutLink struct {
 	// TrialIntervalCount The number of interval units for the trial period.
 	TrialIntervalCount *int `json:"trial_interval_count"`
 
+	// TrialPaymentSetupRequired Whether customers must provide a payment method to start a trial. If `false`, customers can start a trial without entering payment details. If `null`, the product's setting is used.
+	TrialPaymentSetupRequired *bool `json:"trial_payment_setup_required"`
+
 	// Units Preconfigured number of units for unit-based pricing. When set, checkout sessions created from this link are locked to this number of units and the customer won't be able to change it. All products on the link must use unit-based pricing and allow this number of units. If the products no longer accommodate this value when the link is opened, it'll be ignored.
 	Units *int    `json:"units"`
 	Url   *string `json:"url,omitempty"`
 }
-
-// CheckoutLinkCreate defines model for CheckoutLinkCreate.
-type CheckoutLinkCreate struct {
-	union json.RawMessage
-}
-
-// CheckoutLinkCreateProduct Schema to create a new checkout link from a a single product.
-//
-// **Deprecated**: Use `CheckoutLinkCreateProducts` instead.
-type CheckoutLinkCreateProduct struct {
-	// AllowDiscountCodes Whether to allow the customer to apply discount codes. If you apply a discount through `discount_id`, it'll still be applied, but the customer won't be able to change it.
-	AllowDiscountCodes *bool `json:"allow_discount_codes,omitempty"`
-
-	// DiscountId ID of the discount to apply to the checkout. If the discount is not applicable anymore when opening the checkout link, it'll be ignored.
-	DiscountId *string `json:"discount_id,omitempty"`
-
-	// Label Optional label to distinguish links internally
-	Label *string `json:"label,omitempty"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata *map[string]CheckoutLinkCreateProduct_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-
-	// PaymentProcessor Payment processor to use. Currently only Stripe is supported.
-	PaymentProcessor CheckoutLinkCreateProductPaymentProcessor `json:"payment_processor"`
-	ProductId        string                                    `json:"product_id"`
-
-	// RequireBillingAddress Whether to require the customer to fill their full billing address, instead of just the country. Customers in the US will always be required to fill their full address, regardless of this setting.
-	RequireBillingAddress *bool `json:"require_billing_address,omitempty"`
-
-	// ReturnUrl When set, a back button will be shown in the checkout to return to this URL.
-	ReturnUrl *string `json:"return_url,omitempty"`
-
-	// Seats Preconfigured number of seats for seat-based pricing. When set, checkout sessions created from this link are locked to this number of seats and the customer won't be able to change it. All products on the link must use seat-based pricing and allow this number of seats. If the products no longer accommodate this value when the link is opened, it'll be ignored.
-	Seats *int `json:"seats,omitempty"`
-
-	// SuccessUrl URL where the customer will be redirected after a successful payment.You can add the `checkout_id={CHECKOUT_ID}` query parameter to retrieve the checkout session id.
-	SuccessUrl *string `json:"success_url,omitempty"`
-
-	// TrialInterval The interval unit for the trial period.
-	TrialInterval *TrialInterval `json:"trial_interval,omitempty"`
-
-	// TrialIntervalCount The number of interval units for the trial period.
-	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
-
-	// Units Preconfigured number of units for unit-based pricing. When set, checkout sessions created from this link are locked to this number of units and the customer won't be able to change it. All products on the link must use unit-based pricing and allow this number of units. If the products no longer accommodate this value when the link is opened, it'll be ignored.
-	Units *int `json:"units,omitempty"`
-}
-
-// CheckoutLinkCreateProductMetadata0 defines model for CheckoutLinkCreateProduct.Metadata.0.
-type CheckoutLinkCreateProductMetadata0 = string
-
-// CheckoutLinkCreateProductMetadata1 defines model for CheckoutLinkCreateProduct.Metadata.1.
-type CheckoutLinkCreateProductMetadata1 = int
-
-// CheckoutLinkCreateProductMetadata2 defines model for CheckoutLinkCreateProduct.Metadata.2.
-type CheckoutLinkCreateProductMetadata2 = float64
-
-// CheckoutLinkCreateProductMetadata3 defines model for CheckoutLinkCreateProduct.Metadata.3.
-type CheckoutLinkCreateProductMetadata3 = bool
-
-// CheckoutLinkCreateProduct_Metadata_AdditionalProperties defines model for CheckoutLinkCreateProduct.metadata.AdditionalProperties.
-type CheckoutLinkCreateProduct_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// CheckoutLinkCreateProductPaymentProcessor Payment processor to use. Currently only Stripe is supported.
-type CheckoutLinkCreateProductPaymentProcessor string
-
-// CheckoutLinkCreateProductPrice Schema to create a new checkout link from a a single product price.
-//
-// **Deprecated**: Use `CheckoutLinkCreateProducts` instead.
-type CheckoutLinkCreateProductPrice struct {
-	// AllowDiscountCodes Whether to allow the customer to apply discount codes. If you apply a discount through `discount_id`, it'll still be applied, but the customer won't be able to change it.
-	AllowDiscountCodes *bool `json:"allow_discount_codes,omitempty"`
-
-	// DiscountId ID of the discount to apply to the checkout. If the discount is not applicable anymore when opening the checkout link, it'll be ignored.
-	DiscountId *string `json:"discount_id,omitempty"`
-
-	// Label Optional label to distinguish links internally
-	Label *string `json:"label,omitempty"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata *map[string]CheckoutLinkCreateProductPrice_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-
-	// PaymentProcessor Payment processor to use. Currently only Stripe is supported.
-	PaymentProcessor CheckoutLinkCreateProductPricePaymentProcessor `json:"payment_processor"`
-	ProductPriceId   string                                         `json:"product_price_id"`
-
-	// RequireBillingAddress Whether to require the customer to fill their full billing address, instead of just the country. Customers in the US will always be required to fill their full address, regardless of this setting.
-	RequireBillingAddress *bool `json:"require_billing_address,omitempty"`
-
-	// ReturnUrl When set, a back button will be shown in the checkout to return to this URL.
-	ReturnUrl *string `json:"return_url,omitempty"`
-
-	// Seats Preconfigured number of seats for seat-based pricing. When set, checkout sessions created from this link are locked to this number of seats and the customer won't be able to change it. All products on the link must use seat-based pricing and allow this number of seats. If the products no longer accommodate this value when the link is opened, it'll be ignored.
-	Seats *int `json:"seats,omitempty"`
-
-	// SuccessUrl URL where the customer will be redirected after a successful payment.You can add the `checkout_id={CHECKOUT_ID}` query parameter to retrieve the checkout session id.
-	SuccessUrl *string `json:"success_url,omitempty"`
-
-	// TrialInterval The interval unit for the trial period.
-	TrialInterval *TrialInterval `json:"trial_interval,omitempty"`
-
-	// TrialIntervalCount The number of interval units for the trial period.
-	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
-
-	// Units Preconfigured number of units for unit-based pricing. When set, checkout sessions created from this link are locked to this number of units and the customer won't be able to change it. All products on the link must use unit-based pricing and allow this number of units. If the products no longer accommodate this value when the link is opened, it'll be ignored.
-	Units *int `json:"units,omitempty"`
-}
-
-// CheckoutLinkCreateProductPriceMetadata0 defines model for CheckoutLinkCreateProductPrice.Metadata.0.
-type CheckoutLinkCreateProductPriceMetadata0 = string
-
-// CheckoutLinkCreateProductPriceMetadata1 defines model for CheckoutLinkCreateProductPrice.Metadata.1.
-type CheckoutLinkCreateProductPriceMetadata1 = int
-
-// CheckoutLinkCreateProductPriceMetadata2 defines model for CheckoutLinkCreateProductPrice.Metadata.2.
-type CheckoutLinkCreateProductPriceMetadata2 = float64
-
-// CheckoutLinkCreateProductPriceMetadata3 defines model for CheckoutLinkCreateProductPrice.Metadata.3.
-type CheckoutLinkCreateProductPriceMetadata3 = bool
-
-// CheckoutLinkCreateProductPrice_Metadata_AdditionalProperties defines model for CheckoutLinkCreateProductPrice.metadata.AdditionalProperties.
-type CheckoutLinkCreateProductPrice_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// CheckoutLinkCreateProductPricePaymentProcessor Payment processor to use. Currently only Stripe is supported.
-type CheckoutLinkCreateProductPricePaymentProcessor string
 
 // CheckoutLinkCreateProducts Schema to create a new checkout link.
 type CheckoutLinkCreateProducts struct {
@@ -934,6 +1962,9 @@ type CheckoutLinkCreateProducts struct {
 
 	// TrialIntervalCount The number of interval units for the trial period.
 	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
+
+	// TrialPaymentSetupRequired Whether customers must provide a payment method to start a trial. If `false`, customers can start a trial without entering payment details. If `null`, the product's setting is used.
+	TrialPaymentSetupRequired *bool `json:"trial_payment_setup_required,omitempty"`
 
 	// Units Preconfigured number of units for unit-based pricing. When set, checkout sessions created from this link are locked to this number of units and the customer won't be able to change it. All products on the link must use unit-based pricing and allow this number of units. If the products no longer accommodate this value when the link is opened, it'll be ignored.
 	Units *int `json:"units,omitempty"`
@@ -1070,6 +2101,9 @@ type CheckoutLinkUpdate struct {
 	// TrialIntervalCount The number of interval units for the trial period.
 	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
 
+	// TrialPaymentSetupRequired Whether customers must provide a payment method to start a trial. If `false`, customers can start a trial without entering payment details. If `null`, the product's setting is used.
+	TrialPaymentSetupRequired *bool `json:"trial_payment_setup_required,omitempty"`
+
 	// Units Preconfigured number of units for unit-based pricing. When set, checkout sessions created from this link are locked to this number of units and the customer won't be able to change it. All products on the link must use unit-based pricing and allow this number of units. If the products no longer accommodate this value when the link is opened, it'll be ignored.
 	Units *int `json:"units,omitempty"`
 }
@@ -1115,6 +2149,12 @@ type CheckoutOrganization struct {
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
+	// DisplayName Organization name for display, falling back to the slug and then the ID.
+	DisplayName string `json:"display_name"`
+
+	// HasHostedPortal Whether this organization has a Polar-hosted customer portal.
+	HasHostedPortal bool `json:"has_hosted_portal"`
+
 	// Id The ID of the object.
 	Id string `json:"id"`
 
@@ -1122,168 +2162,31 @@ type CheckoutOrganization struct {
 	ModifiedAt *time.Time `json:"modified_at"`
 
 	// Name Organization name shown in checkout, customer portal, emails etc.
-	Name string `json:"name"`
+	Name *string `json:"name"`
+
+	// PaymentReady Whether the organization can accept payments.
+	PaymentReady bool `json:"payment_ready"`
+
+	// PaymentUnavailableReason Why the organization can't accept payments.
+	PaymentUnavailableReason *OrganizationPaymentUnavailableReason `json:"payment_unavailable_reason"`
 
 	// ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
-	ProrationBehavior SubscriptionProrationBehavior `json:"proration_behavior"`
+	ProrationBehavior CheckoutOrganization_ProrationBehavior `json:"proration_behavior"`
 
-	// Slug Unique organization slug in checkout, customer portal and credit card statements.
-	Slug string `json:"slug"`
+	// Slug Organization slug used in checkout, the customer portal and card statements.
+	Slug *string `json:"slug"`
 }
 
-// CheckoutPriceCreate Create a new checkout session from a product price.
-//
-// **Deprecated**: Use `CheckoutProductsCreate` instead.
-//
-// Metadata set on the checkout will be copied
-// to the resulting order and/or subscription.
-type CheckoutPriceCreate struct {
-	// AllowDiscountCodes Whether to allow the customer to apply discount codes. If you apply a discount through `discount_id`, it'll still be applied, but the customer won't be able to change it.
-	AllowDiscountCodes *bool `json:"allow_discount_codes,omitempty"`
+// CheckoutOrganizationProrationBehavior1 defines model for CheckoutOrganization.ProrationBehavior.1.
+type CheckoutOrganizationProrationBehavior1 string
 
-	// AllowTrial Whether to enable the trial period for the checkout session. If `false`, the trial period will be disabled, even if the selected product has a trial configured.
-	AllowTrial *bool `json:"allow_trial,omitempty"`
-	Amount     *int  `json:"amount,omitempty"`
-
-	// CustomFieldData Key-value object storing custom field values.
-	CustomFieldData        *map[string]*CheckoutPriceCreate_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
-	CustomerBillingAddress *AddressInput                                                         `json:"customer_billing_address,omitempty"`
-	CustomerBillingName    *string                                                               `json:"customer_billing_name,omitempty"`
-	CustomerEmail          *openapi_types.Email                                                  `json:"customer_email,omitempty"`
-
-	// CustomerId ID of an existing customer in the organization. The customer data will be pre-filled in the checkout form. The resulting order will be linked to this customer.
-	CustomerId        *string `json:"customer_id,omitempty"`
-	CustomerIpAddress *string `json:"customer_ip_address,omitempty"`
-
-	// CustomerMetadata Key-value object allowing you to store additional information that'll be copied to the created customer.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	CustomerMetadata *map[string]CheckoutPriceCreate_CustomerMetadata_AdditionalProperties `json:"customer_metadata,omitempty"`
-	CustomerName     *string                                                               `json:"customer_name,omitempty"`
-	CustomerTaxId    *string                                                               `json:"customer_tax_id,omitempty"`
-
-	// DiscountId ID of the discount to apply to the checkout.
-	DiscountId *string `json:"discount_id,omitempty"`
-
-	// EmbedOrigin If you plan to embed the checkout session, set this to the Origin of the embedding page. It'll allow the Polar iframe to communicate with the parent page.
-	EmbedOrigin *string `json:"embed_origin,omitempty"`
-
-	// ExternalCustomerId ID of the customer in your system. If a matching customer exists on Polar, the resulting order will be linked to this customer. Otherwise, a new customer will be created with this external ID set.
-	ExternalCustomerId *string `json:"external_customer_id,omitempty"`
-
-	// IsBusinessCustomer Whether the customer is a business or an individual. If `true`, the customer will be required to fill their full billing address and billing name.
-	IsBusinessCustomer *bool   `json:"is_business_customer,omitempty"`
-	Locale             *string `json:"locale,omitempty"`
-
-	// MaxSeats Maximum number of seats (works with seat-based pricing only)
-	MaxSeats *int `json:"max_seats,omitempty"`
-
-	// MaxUnits Maximum number of units (works with unit-based pricing only)
-	MaxUnits *int `json:"max_units,omitempty"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata *map[string]CheckoutPriceCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-
-	// MinSeats Minimum number of seats (works with seat-based pricing only)
-	MinSeats *int `json:"min_seats,omitempty"`
-
-	// MinUnits Minimum number of units (works with unit-based pricing only)
-	MinUnits *int `json:"min_units,omitempty"`
-
-	// ProductPriceId ID of the product price to checkout.
-	ProductPriceId string `json:"product_price_id"`
-
-	// RequireBillingAddress Whether to require the customer to fill their full billing address, instead of just the country. Customers in the US will always be required to fill their full address, regardless of this setting. If you preset the billing address, this setting will be automatically set to `true`.
-	RequireBillingAddress *bool `json:"require_billing_address,omitempty"`
-
-	// ReturnUrl When set, a back button will be shown in the checkout to return to this URL.
-	ReturnUrl *string `json:"return_url,omitempty"`
-
-	// Seats Predefined number of seats (works with seat-based pricing only)
-	Seats *int `json:"seats,omitempty"`
-
-	// SubscriptionId ID of a subscription to upgrade. It must be on a free pricing. If checkout is successful, metadata set on this checkout will be copied to the subscription, and existing keys will be overwritten.
-	SubscriptionId *string `json:"subscription_id,omitempty"`
-
-	// SuccessUrl URL where the customer will be redirected after a successful payment.You can add the `checkout_id={CHECKOUT_ID}` query parameter to retrieve the checkout session id.
-	SuccessUrl *string `json:"success_url,omitempty"`
-
-	// TrialInterval The interval unit for the trial period.
-	TrialInterval *TrialInterval `json:"trial_interval,omitempty"`
-
-	// TrialIntervalCount The number of interval units for the trial period.
-	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
-
-	// Units Predefined number of units (works with unit-based pricing only)
-	Units *int `json:"units,omitempty"`
-}
-
-// CheckoutPriceCreateCustomFieldData0 defines model for CheckoutPriceCreate.CustomFieldData.0.
-type CheckoutPriceCreateCustomFieldData0 = string
-
-// CheckoutPriceCreateCustomFieldData1 defines model for CheckoutPriceCreate.CustomFieldData.1.
-type CheckoutPriceCreateCustomFieldData1 = int
-
-// CheckoutPriceCreateCustomFieldData2 defines model for CheckoutPriceCreate.CustomFieldData.2.
-type CheckoutPriceCreateCustomFieldData2 = bool
-
-// CheckoutPriceCreateCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
-type CheckoutPriceCreateCustomFieldData3 = time.Time
-
-// CheckoutPriceCreate_CustomFieldData_AdditionalProperties defines model for CheckoutPriceCreate.custom_field_data.AdditionalProperties.
-type CheckoutPriceCreate_CustomFieldData_AdditionalProperties struct {
+// CheckoutOrganization_ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
+type CheckoutOrganization_ProrationBehavior struct {
 	union json.RawMessage
 }
 
-// CheckoutPriceCreateCustomerMetadata0 defines model for CheckoutPriceCreate.CustomerMetadata.0.
-type CheckoutPriceCreateCustomerMetadata0 = string
-
-// CheckoutPriceCreateCustomerMetadata1 defines model for CheckoutPriceCreate.CustomerMetadata.1.
-type CheckoutPriceCreateCustomerMetadata1 = int
-
-// CheckoutPriceCreateCustomerMetadata2 defines model for CheckoutPriceCreate.CustomerMetadata.2.
-type CheckoutPriceCreateCustomerMetadata2 = float64
-
-// CheckoutPriceCreateCustomerMetadata3 defines model for CheckoutPriceCreate.CustomerMetadata.3.
-type CheckoutPriceCreateCustomerMetadata3 = bool
-
-// CheckoutPriceCreate_CustomerMetadata_AdditionalProperties defines model for CheckoutPriceCreate.customer_metadata.AdditionalProperties.
-type CheckoutPriceCreate_CustomerMetadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// CheckoutPriceCreateMetadata0 defines model for CheckoutPriceCreate.Metadata.0.
-type CheckoutPriceCreateMetadata0 = string
-
-// CheckoutPriceCreateMetadata1 defines model for CheckoutPriceCreate.Metadata.1.
-type CheckoutPriceCreateMetadata1 = int
-
-// CheckoutPriceCreateMetadata2 defines model for CheckoutPriceCreate.Metadata.2.
-type CheckoutPriceCreateMetadata2 = float64
-
-// CheckoutPriceCreateMetadata3 defines model for CheckoutPriceCreate.Metadata.3.
-type CheckoutPriceCreateMetadata3 = bool
-
-// CheckoutPriceCreate_Metadata_AdditionalProperties defines model for CheckoutPriceCreate.metadata.AdditionalProperties.
-type CheckoutPriceCreate_Metadata_AdditionalProperties struct {
+// CheckoutPaymentError defines model for CheckoutPaymentError.
+type CheckoutPaymentError struct {
 	union json.RawMessage
 }
 
@@ -1291,6 +2194,9 @@ type CheckoutPriceCreate_Metadata_AdditionalProperties struct {
 type CheckoutProduct struct {
 	// Benefits List of benefits granted by the product.
 	Benefits []BenefitPublic `json:"benefits"`
+
+	// CatalogId ID of the catalog that introduced this version of the product. None for products not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
 
 	// CreatedAt Creation timestamp of the object.
 	//
@@ -1305,6 +2211,9 @@ type CheckoutProduct struct {
 
 	// IsArchived Whether the product is archived and no longer available.
 	IsArchived bool `json:"is_archived"`
+
+	// IsCurrent Whether this is the current version of the product.
+	IsCurrent bool `json:"is_current"`
 
 	// IsRecurring Whether the product is a subscription.
 	IsRecurring bool `json:"is_recurring"`
@@ -1351,163 +2260,6 @@ type CheckoutProduct_Prices_Item struct {
 	union json.RawMessage
 }
 
-// CheckoutProductCreate Create a new checkout session from a product.
-//
-// **Deprecated**: Use `CheckoutProductsCreate` instead.
-//
-// Metadata set on the checkout will be copied
-// to the resulting order and/or subscription.
-type CheckoutProductCreate struct {
-	// AllowDiscountCodes Whether to allow the customer to apply discount codes. If you apply a discount through `discount_id`, it'll still be applied, but the customer won't be able to change it.
-	AllowDiscountCodes *bool `json:"allow_discount_codes,omitempty"`
-
-	// AllowTrial Whether to enable the trial period for the checkout session. If `false`, the trial period will be disabled, even if the selected product has a trial configured.
-	AllowTrial *bool                `json:"allow_trial,omitempty"`
-	Amount     *int                 `json:"amount,omitempty"`
-	Currency   *PresentmentCurrency `json:"currency,omitempty"`
-
-	// CustomFieldData Key-value object storing custom field values.
-	CustomFieldData        *map[string]*CheckoutProductCreate_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
-	CustomerBillingAddress *AddressInput                                                           `json:"customer_billing_address,omitempty"`
-	CustomerBillingName    *string                                                                 `json:"customer_billing_name,omitempty"`
-	CustomerEmail          *openapi_types.Email                                                    `json:"customer_email,omitempty"`
-
-	// CustomerId ID of an existing customer in the organization. The customer data will be pre-filled in the checkout form. The resulting order will be linked to this customer.
-	CustomerId        *string `json:"customer_id,omitempty"`
-	CustomerIpAddress *string `json:"customer_ip_address,omitempty"`
-
-	// CustomerMetadata Key-value object allowing you to store additional information that'll be copied to the created customer.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	CustomerMetadata *map[string]CheckoutProductCreate_CustomerMetadata_AdditionalProperties `json:"customer_metadata,omitempty"`
-	CustomerName     *string                                                                 `json:"customer_name,omitempty"`
-	CustomerTaxId    *string                                                                 `json:"customer_tax_id,omitempty"`
-
-	// DiscountId ID of the discount to apply to the checkout.
-	DiscountId *string `json:"discount_id,omitempty"`
-
-	// EmbedOrigin If you plan to embed the checkout session, set this to the Origin of the embedding page. It'll allow the Polar iframe to communicate with the parent page.
-	EmbedOrigin *string `json:"embed_origin,omitempty"`
-
-	// ExternalCustomerId ID of the customer in your system. If a matching customer exists on Polar, the resulting order will be linked to this customer. Otherwise, a new customer will be created with this external ID set.
-	ExternalCustomerId *string `json:"external_customer_id,omitempty"`
-
-	// IsBusinessCustomer Whether the customer is a business or an individual. If `true`, the customer will be required to fill their full billing address and billing name.
-	IsBusinessCustomer *bool   `json:"is_business_customer,omitempty"`
-	Locale             *string `json:"locale,omitempty"`
-
-	// MaxSeats Maximum number of seats (works with seat-based pricing only)
-	MaxSeats *int `json:"max_seats,omitempty"`
-
-	// MaxUnits Maximum number of units (works with unit-based pricing only)
-	MaxUnits *int `json:"max_units,omitempty"`
-
-	// Metadata Key-value object allowing you to store additional information.
-	//
-	// The key must be a string with a maximum length of **40 characters**.
-	// The value must be either:
-	//
-	// * A string with a maximum length of **500 characters**
-	// * An integer
-	// * A floating-point number
-	// * A boolean
-	//
-	// You can store up to **50 key-value pairs**.
-	Metadata *map[string]CheckoutProductCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-
-	// MinSeats Minimum number of seats (works with seat-based pricing only)
-	MinSeats *int `json:"min_seats,omitempty"`
-
-	// MinUnits Minimum number of units (works with unit-based pricing only)
-	MinUnits *int `json:"min_units,omitempty"`
-
-	// ProductId ID of the product to checkout. First available price will be selected.
-	ProductId string `json:"product_id"`
-
-	// RequireBillingAddress Whether to require the customer to fill their full billing address, instead of just the country. Customers in the US will always be required to fill their full address, regardless of this setting. If you preset the billing address, this setting will be automatically set to `true`.
-	RequireBillingAddress *bool `json:"require_billing_address,omitempty"`
-
-	// ReturnUrl When set, a back button will be shown in the checkout to return to this URL.
-	ReturnUrl *string `json:"return_url,omitempty"`
-
-	// Seats Predefined number of seats (works with seat-based pricing only)
-	Seats *int `json:"seats,omitempty"`
-
-	// SubscriptionId ID of a subscription to upgrade. It must be on a free pricing. If checkout is successful, metadata set on this checkout will be copied to the subscription, and existing keys will be overwritten.
-	SubscriptionId *string `json:"subscription_id,omitempty"`
-
-	// SuccessUrl URL where the customer will be redirected after a successful payment.You can add the `checkout_id={CHECKOUT_ID}` query parameter to retrieve the checkout session id.
-	SuccessUrl *string `json:"success_url,omitempty"`
-
-	// TrialInterval The interval unit for the trial period.
-	TrialInterval *TrialInterval `json:"trial_interval,omitempty"`
-
-	// TrialIntervalCount The number of interval units for the trial period.
-	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
-
-	// Units Predefined number of units (works with unit-based pricing only)
-	Units *int `json:"units,omitempty"`
-}
-
-// CheckoutProductCreateCustomFieldData0 defines model for CheckoutProductCreate.CustomFieldData.0.
-type CheckoutProductCreateCustomFieldData0 = string
-
-// CheckoutProductCreateCustomFieldData1 defines model for CheckoutProductCreate.CustomFieldData.1.
-type CheckoutProductCreateCustomFieldData1 = int
-
-// CheckoutProductCreateCustomFieldData2 defines model for CheckoutProductCreate.CustomFieldData.2.
-type CheckoutProductCreateCustomFieldData2 = bool
-
-// CheckoutProductCreateCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
-type CheckoutProductCreateCustomFieldData3 = time.Time
-
-// CheckoutProductCreate_CustomFieldData_AdditionalProperties defines model for CheckoutProductCreate.custom_field_data.AdditionalProperties.
-type CheckoutProductCreate_CustomFieldData_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// CheckoutProductCreateCustomerMetadata0 defines model for CheckoutProductCreate.CustomerMetadata.0.
-type CheckoutProductCreateCustomerMetadata0 = string
-
-// CheckoutProductCreateCustomerMetadata1 defines model for CheckoutProductCreate.CustomerMetadata.1.
-type CheckoutProductCreateCustomerMetadata1 = int
-
-// CheckoutProductCreateCustomerMetadata2 defines model for CheckoutProductCreate.CustomerMetadata.2.
-type CheckoutProductCreateCustomerMetadata2 = float64
-
-// CheckoutProductCreateCustomerMetadata3 defines model for CheckoutProductCreate.CustomerMetadata.3.
-type CheckoutProductCreateCustomerMetadata3 = bool
-
-// CheckoutProductCreate_CustomerMetadata_AdditionalProperties defines model for CheckoutProductCreate.customer_metadata.AdditionalProperties.
-type CheckoutProductCreate_CustomerMetadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
-// CheckoutProductCreateMetadata0 defines model for CheckoutProductCreate.Metadata.0.
-type CheckoutProductCreateMetadata0 = string
-
-// CheckoutProductCreateMetadata1 defines model for CheckoutProductCreate.Metadata.1.
-type CheckoutProductCreateMetadata1 = int
-
-// CheckoutProductCreateMetadata2 defines model for CheckoutProductCreate.Metadata.2.
-type CheckoutProductCreateMetadata2 = float64
-
-// CheckoutProductCreateMetadata3 defines model for CheckoutProductCreate.Metadata.3.
-type CheckoutProductCreateMetadata3 = bool
-
-// CheckoutProductCreate_Metadata_AdditionalProperties defines model for CheckoutProductCreate.metadata.AdditionalProperties.
-type CheckoutProductCreate_Metadata_AdditionalProperties struct {
-	union json.RawMessage
-}
-
 // CheckoutProductsCreate Create a new checkout session from a list of products.
 // Customers will be able to switch between those products.
 //
@@ -1528,7 +2280,7 @@ type CheckoutProductsCreate struct {
 	CustomerBillingName    *string                                                                  `json:"customer_billing_name,omitempty"`
 	CustomerEmail          *openapi_types.Email                                                     `json:"customer_email,omitempty"`
 
-	// CustomerId ID of an existing customer in the organization. The customer data will be pre-filled in the checkout form. The resulting order will be linked to this customer.
+	// CustomerId ID of an existing customer in the organization. The customer data will be pre-filled in the checkout form. The resulting order will be linked to this customer. Can't be combined with `external_customer_id`.
 	CustomerId        *string `json:"customer_id,omitempty"`
 	CustomerIpAddress *string `json:"customer_ip_address,omitempty"`
 
@@ -1553,7 +2305,7 @@ type CheckoutProductsCreate struct {
 	// EmbedOrigin If you plan to embed the checkout session, set this to the Origin of the embedding page. It'll allow the Polar iframe to communicate with the parent page.
 	EmbedOrigin *string `json:"embed_origin,omitempty"`
 
-	// ExternalCustomerId ID of the customer in your system. If a matching customer exists on Polar, the resulting order will be linked to this customer. Otherwise, a new customer will be created with this external ID set.
+	// ExternalCustomerId ID of the customer in your system. If a matching customer exists on Polar, the resulting order will be linked to this customer. Otherwise, a new customer will be created with this external ID set. Can't be combined with `customer_id`.
 	ExternalCustomerId *string `json:"external_customer_id,omitempty"`
 
 	// IsBusinessCustomer Whether the customer is a business or an individual. If `true`, the customer will be required to fill their full billing address and billing name.
@@ -1672,6 +2424,171 @@ type CheckoutProductsCreate_Prices_Item struct {
 	union json.RawMessage
 }
 
+// CheckoutProductsExternalCreate Create a new checkout session from a list of products,
+// referenced by their external ID.
+// Customers will be able to switch between those products.
+//
+// Metadata set on the checkout will be copied
+// to the resulting order and/or subscription.
+type CheckoutProductsExternalCreate struct {
+	// AllowDiscountCodes Whether to allow the customer to apply discount codes. If you apply a discount through `discount_id`, it'll still be applied, but the customer won't be able to change it.
+	AllowDiscountCodes *bool `json:"allow_discount_codes,omitempty"`
+
+	// AllowTrial Whether to enable the trial period for the checkout session. If `false`, the trial period will be disabled, even if the selected product has a trial configured.
+	AllowTrial *bool                `json:"allow_trial,omitempty"`
+	Amount     *int                 `json:"amount,omitempty"`
+	Currency   *PresentmentCurrency `json:"currency,omitempty"`
+
+	// CustomFieldData Key-value object storing custom field values.
+	CustomFieldData        *map[string]*CheckoutProductsExternalCreate_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+	CustomerBillingAddress *AddressInput                                                                    `json:"customer_billing_address,omitempty"`
+	CustomerBillingName    *string                                                                          `json:"customer_billing_name,omitempty"`
+	CustomerEmail          *openapi_types.Email                                                             `json:"customer_email,omitempty"`
+
+	// CustomerId ID of an existing customer in the organization. The customer data will be pre-filled in the checkout form. The resulting order will be linked to this customer. Can't be combined with `external_customer_id`.
+	CustomerId        *string `json:"customer_id,omitempty"`
+	CustomerIpAddress *string `json:"customer_ip_address,omitempty"`
+
+	// CustomerMetadata Key-value object allowing you to store additional information that'll be copied to the created customer.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	CustomerMetadata *map[string]CheckoutProductsExternalCreate_CustomerMetadata_AdditionalProperties `json:"customer_metadata,omitempty"`
+	CustomerName     *string                                                                          `json:"customer_name,omitempty"`
+	CustomerTaxId    *string                                                                          `json:"customer_tax_id,omitempty"`
+
+	// DiscountId ID of the discount to apply to the checkout.
+	DiscountId *string `json:"discount_id,omitempty"`
+
+	// EmbedOrigin If you plan to embed the checkout session, set this to the Origin of the embedding page. It'll allow the Polar iframe to communicate with the parent page.
+	EmbedOrigin *string `json:"embed_origin,omitempty"`
+
+	// ExternalCustomerId ID of the customer in your system. If a matching customer exists on Polar, the resulting order will be linked to this customer. Otherwise, a new customer will be created with this external ID set. Can't be combined with `customer_id`.
+	ExternalCustomerId *string `json:"external_customer_id,omitempty"`
+
+	// ExternalProducts List of product external IDs available to select at that checkout. The first one will be selected by default.
+	ExternalProducts []string `json:"external_products"`
+
+	// IsBusinessCustomer Whether the customer is a business or an individual. If `true`, the customer will be required to fill their full billing address and billing name.
+	IsBusinessCustomer *bool   `json:"is_business_customer,omitempty"`
+	Locale             *string `json:"locale,omitempty"`
+
+	// MaxSeats Maximum number of seats (works with seat-based pricing only)
+	MaxSeats *int `json:"max_seats,omitempty"`
+
+	// MaxUnits Maximum number of units (works with unit-based pricing only)
+	MaxUnits *int `json:"max_units,omitempty"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]CheckoutProductsExternalCreate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// MinSeats Minimum number of seats (works with seat-based pricing only)
+	MinSeats *int `json:"min_seats,omitempty"`
+
+	// MinUnits Minimum number of units (works with unit-based pricing only)
+	MinUnits *int `json:"min_units,omitempty"`
+
+	// Prices Optional mapping of product external IDs to a list of ad-hoc prices to create for that product. If not set, catalog prices of the product will be used.
+	Prices *map[string][]CheckoutProductsExternalCreate_Prices_Item `json:"prices,omitempty"`
+
+	// RequireBillingAddress Whether to require the customer to fill their full billing address, instead of just the country. Customers in the US will always be required to fill their full address, regardless of this setting. If you preset the billing address, this setting will be automatically set to `true`.
+	RequireBillingAddress *bool `json:"require_billing_address,omitempty"`
+
+	// ReturnUrl When set, a back button will be shown in the checkout to return to this URL.
+	ReturnUrl *string `json:"return_url,omitempty"`
+
+	// Seats Predefined number of seats (works with seat-based pricing only)
+	Seats *int `json:"seats,omitempty"`
+
+	// SubscriptionId ID of a subscription to upgrade. It must be on a free pricing. If checkout is successful, metadata set on this checkout will be copied to the subscription, and existing keys will be overwritten.
+	SubscriptionId *string `json:"subscription_id,omitempty"`
+
+	// SuccessUrl URL where the customer will be redirected after a successful payment.You can add the `checkout_id={CHECKOUT_ID}` query parameter to retrieve the checkout session id.
+	SuccessUrl *string `json:"success_url,omitempty"`
+
+	// TrialInterval The interval unit for the trial period.
+	TrialInterval *TrialInterval `json:"trial_interval,omitempty"`
+
+	// TrialIntervalCount The number of interval units for the trial period.
+	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
+
+	// Units Predefined number of units (works with unit-based pricing only)
+	Units *int `json:"units,omitempty"`
+}
+
+// CheckoutProductsExternalCreateCustomFieldData0 defines model for CheckoutProductsExternalCreate.CustomFieldData.0.
+type CheckoutProductsExternalCreateCustomFieldData0 = string
+
+// CheckoutProductsExternalCreateCustomFieldData1 defines model for CheckoutProductsExternalCreate.CustomFieldData.1.
+type CheckoutProductsExternalCreateCustomFieldData1 = int
+
+// CheckoutProductsExternalCreateCustomFieldData2 defines model for CheckoutProductsExternalCreate.CustomFieldData.2.
+type CheckoutProductsExternalCreateCustomFieldData2 = bool
+
+// CheckoutProductsExternalCreateCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
+type CheckoutProductsExternalCreateCustomFieldData3 = time.Time
+
+// CheckoutProductsExternalCreate_CustomFieldData_AdditionalProperties defines model for CheckoutProductsExternalCreate.custom_field_data.AdditionalProperties.
+type CheckoutProductsExternalCreate_CustomFieldData_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// CheckoutProductsExternalCreateCustomerMetadata0 defines model for CheckoutProductsExternalCreate.CustomerMetadata.0.
+type CheckoutProductsExternalCreateCustomerMetadata0 = string
+
+// CheckoutProductsExternalCreateCustomerMetadata1 defines model for CheckoutProductsExternalCreate.CustomerMetadata.1.
+type CheckoutProductsExternalCreateCustomerMetadata1 = int
+
+// CheckoutProductsExternalCreateCustomerMetadata2 defines model for CheckoutProductsExternalCreate.CustomerMetadata.2.
+type CheckoutProductsExternalCreateCustomerMetadata2 = float64
+
+// CheckoutProductsExternalCreateCustomerMetadata3 defines model for CheckoutProductsExternalCreate.CustomerMetadata.3.
+type CheckoutProductsExternalCreateCustomerMetadata3 = bool
+
+// CheckoutProductsExternalCreate_CustomerMetadata_AdditionalProperties defines model for CheckoutProductsExternalCreate.customer_metadata.AdditionalProperties.
+type CheckoutProductsExternalCreate_CustomerMetadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// CheckoutProductsExternalCreateMetadata0 defines model for CheckoutProductsExternalCreate.Metadata.0.
+type CheckoutProductsExternalCreateMetadata0 = string
+
+// CheckoutProductsExternalCreateMetadata1 defines model for CheckoutProductsExternalCreate.Metadata.1.
+type CheckoutProductsExternalCreateMetadata1 = int
+
+// CheckoutProductsExternalCreateMetadata2 defines model for CheckoutProductsExternalCreate.Metadata.2.
+type CheckoutProductsExternalCreateMetadata2 = float64
+
+// CheckoutProductsExternalCreateMetadata3 defines model for CheckoutProductsExternalCreate.Metadata.3.
+type CheckoutProductsExternalCreateMetadata3 = bool
+
+// CheckoutProductsExternalCreate_Metadata_AdditionalProperties defines model for CheckoutProductsExternalCreate.metadata.AdditionalProperties.
+type CheckoutProductsExternalCreate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// CheckoutProductsExternalCreate_Prices_Item defines model for CheckoutProductsExternalCreate.prices.Item.
+type CheckoutProductsExternalCreate_Prices_Item struct {
+	union json.RawMessage
+}
+
 // CheckoutPublic Checkout session data retrieved using the client secret.
 type CheckoutPublic struct {
 	// ActiveTrialInterval Interval unit of the trial period, if any. This value is either set from the checkout, if `trial_interval` is set, or from the selected product.
@@ -1782,6 +2699,9 @@ type CheckoutPublic struct {
 	// PaymentMethodType Payment method type selected by the customer in the checkout form, e.g. `card`, `apple_pay` or `upi`.
 	PaymentMethodType *string `json:"payment_method_type"`
 
+	// PaymentMethodTypes Payment method types to offer in the payment form.
+	PaymentMethodTypes []string `json:"payment_method_types"`
+
 	// PaymentProcessor Payment processor used.
 	PaymentProcessor         PaymentProcessor  `json:"payment_processor"`
 	PaymentProcessorMetadata map[string]string `json:"payment_processor_metadata"`
@@ -1800,10 +2720,6 @@ type CheckoutPublic struct {
 	ProductPrice *struct {
 		union json.RawMessage
 	} `json:"product_price"`
-
-	// ProductPriceId ID of the product price to checkout.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	ProductPriceId *string `json:"product_price_id"`
 
 	// Products List of products available to select.
 	Products []CheckoutProduct `json:"products"`
@@ -1842,6 +2758,9 @@ type CheckoutPublic struct {
 
 	// TrialEnd End date and time of the trial period, if any.
 	TrialEnd *time.Time `json:"trial_end"`
+
+	// Ucp Universal Commerce Protocol metadata.
+	Ucp UCP `json:"ucp"`
 
 	// Units Predefined number of units (works with unit-based pricing only)
 	Units *int `json:"units"`
@@ -1986,6 +2905,9 @@ type CheckoutPublicConfirmed struct {
 	// PaymentMethodType Payment method type selected by the customer in the checkout form, e.g. `card`, `apple_pay` or `upi`.
 	PaymentMethodType *string `json:"payment_method_type"`
 
+	// PaymentMethodTypes Payment method types to offer in the payment form.
+	PaymentMethodTypes []string `json:"payment_method_types"`
+
 	// PaymentProcessor Payment processor used.
 	PaymentProcessor         PaymentProcessor  `json:"payment_processor"`
 	PaymentProcessorMetadata map[string]string `json:"payment_processor_metadata"`
@@ -2004,10 +2926,6 @@ type CheckoutPublicConfirmed struct {
 	ProductPrice *struct {
 		union json.RawMessage
 	} `json:"product_price"`
-
-	// ProductPriceId ID of the product price to checkout.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	ProductPriceId *string `json:"product_price_id"`
 
 	// Products List of products available to select.
 	Products []CheckoutProduct `json:"products"`
@@ -2036,6 +2954,9 @@ type CheckoutPublicConfirmed struct {
 
 	// TrialEnd End date and time of the trial period, if any.
 	TrialEnd *time.Time `json:"trial_end"`
+
+	// Ucp Universal Commerce Protocol metadata.
+	Ucp UCP `json:"ucp"`
 
 	// Units Predefined number of units (works with unit-based pricing only)
 	Units *int `json:"units"`
@@ -2081,16 +3002,20 @@ type CheckoutUpdate struct {
 	AllowDiscountCodes *bool `json:"allow_discount_codes,omitempty"`
 
 	// AllowTrial Whether to enable the trial period for the checkout session. If `false`, the trial period will be disabled, even if the selected product has a trial configured.
-	AllowTrial *bool                `json:"allow_trial,omitempty"`
-	Amount     *int                 `json:"amount,omitempty"`
-	Currency   *PresentmentCurrency `json:"currency,omitempty"`
+	AllowTrial *bool `json:"allow_trial,omitempty"`
+
+	// Amount Amount in cents, before discounts and taxes. Only useful for custom prices, it'll be ignored for fixed and free prices.
+	Amount   *int                 `json:"amount,omitempty"`
+	Currency *PresentmentCurrency `json:"currency,omitempty"`
 
 	// CustomFieldData Key-value object storing custom field values.
-	CustomFieldData        *map[string]*CheckoutUpdate_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
-	CustomerBillingAddress *AddressInput                                                    `json:"customer_billing_address,omitempty"`
-	CustomerBillingName    *string                                                          `json:"customer_billing_name,omitempty"`
-	CustomerEmail          *openapi_types.Email                                             `json:"customer_email,omitempty"`
-	CustomerIpAddress      *string                                                          `json:"customer_ip_address,omitempty"`
+	CustomFieldData *map[string]*CheckoutUpdate_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+
+	// CustomerBillingAddress Billing address of the customer.
+	CustomerBillingAddress *AddressInput        `json:"customer_billing_address,omitempty"`
+	CustomerBillingName    *string              `json:"customer_billing_name,omitempty"`
+	CustomerEmail          *openapi_types.Email `json:"customer_email,omitempty"`
+	CustomerIpAddress      *string              `json:"customer_ip_address,omitempty"`
 
 	// CustomerMetadata Key-value object allowing you to store additional information that'll be copied to the created customer.
 	//
@@ -2111,7 +3036,12 @@ type CheckoutUpdate struct {
 	DiscountId *string `json:"discount_id,omitempty"`
 
 	// EmbedOrigin If you plan to embed the checkout session, set this to the Origin of the embedding page. It'll allow the Polar iframe to communicate with the parent page.
-	EmbedOrigin        *string `json:"embed_origin,omitempty"`
+	EmbedOrigin *string `json:"embed_origin,omitempty"`
+
+	// ExternalProductId ID in your system of the product to checkout. Must be present in the checkout's product list. Can't be combined with `product_id`.
+	//
+	// Examples: ext_1337
+	ExternalProductId  *string `json:"external_product_id,omitempty"`
 	IsBusinessCustomer *bool   `json:"is_business_customer,omitempty"`
 	Locale             *string `json:"locale,omitempty"`
 
@@ -2130,10 +3060,6 @@ type CheckoutUpdate struct {
 
 	// ProductId ID of the product to checkout. Must be present in the checkout's product list.
 	ProductId *string `json:"product_id,omitempty"`
-
-	// ProductPriceId ID of the product price to checkout. Must correspond to a price present in the checkout's product list.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	ProductPriceId *string `json:"product_price_id,omitempty"`
 
 	// RequireBillingAddress Whether to require the customer to fill their full billing address, instead of just the country. Customers in the US will always be required to fill their full address, regardless of this setting. If you preset the billing address, this setting will be automatically set to `true`.
 	RequireBillingAddress *bool `json:"require_billing_address,omitempty"`
@@ -2212,15 +3138,19 @@ type CheckoutUpdate_Metadata_AdditionalProperties struct {
 type CheckoutUpdatePublic struct {
 	// AllowTrial Disable the trial period for the checkout session. It's mainly useful when the trial is blocked because the customer already redeemed one.
 	AllowTrial *CheckoutUpdatePublicAllowTrial `json:"allow_trial,omitempty"`
-	Amount     *int                            `json:"amount,omitempty"`
+
+	// Amount Amount in cents, before discounts and taxes. Only useful for custom prices, it'll be ignored for fixed and free prices.
+	Amount *int `json:"amount,omitempty"`
 
 	// CustomFieldData Key-value object storing custom field values.
-	CustomFieldData        *map[string]*CheckoutUpdatePublic_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
-	CustomerBillingAddress *AddressInput                                                          `json:"customer_billing_address,omitempty"`
-	CustomerBillingName    *string                                                                `json:"customer_billing_name,omitempty"`
-	CustomerEmail          *openapi_types.Email                                                   `json:"customer_email,omitempty"`
-	CustomerName           *string                                                                `json:"customer_name,omitempty"`
-	CustomerTaxId          *string                                                                `json:"customer_tax_id,omitempty"`
+	CustomFieldData *map[string]*CheckoutUpdatePublic_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+
+	// CustomerBillingAddress Billing address of the customer.
+	CustomerBillingAddress *AddressInput        `json:"customer_billing_address,omitempty"`
+	CustomerBillingName    *string              `json:"customer_billing_name,omitempty"`
+	CustomerEmail          *openapi_types.Email `json:"customer_email,omitempty"`
+	CustomerName           *string              `json:"customer_name,omitempty"`
+	CustomerTaxId          *string              `json:"customer_tax_id,omitempty"`
 
 	// DiscountCode Discount code to apply to the checkout.
 	DiscountCode       *string `json:"discount_code,omitempty"`
@@ -2233,10 +3163,6 @@ type CheckoutUpdatePublic struct {
 	// ProductId ID of the product to checkout. Must be present in the checkout's product list.
 	ProductId *string `json:"product_id,omitempty"`
 
-	// ProductPriceId ID of the product price to checkout. Must correspond to a price present in the checkout's product list.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	ProductPriceId *string `json:"product_price_id,omitempty"`
-
 	// Seats Number of seats for seat-based pricing.
 	Seats *int `json:"seats,omitempty"`
 
@@ -2244,7 +3170,7 @@ type CheckoutUpdatePublic struct {
 	Units *int `json:"units,omitempty"`
 }
 
-// CheckoutUpdatePublicAllowTrial defines model for CheckoutUpdatePublic.AllowTrial.
+// CheckoutUpdatePublicAllowTrial Disable the trial period for the checkout session. It's mainly useful when the trial is blocked because the customer already redeemed one.
 type CheckoutUpdatePublicAllowTrial bool
 
 // CheckoutUpdatePublicCustomFieldData0 defines model for CheckoutUpdatePublic.CustomFieldData.0.
@@ -2319,14 +3245,20 @@ type CustomField struct {
 
 // CustomFieldCheckbox Schema for a custom field of type checkbox.
 type CustomFieldCheckbox struct {
+	// CatalogId ID of the catalog that introduced this version of the custom field. None for custom fields not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
 	// Id The ID of the object.
-	Id       string             `json:"id"`
-	Metadata MetadataOutputType `json:"metadata"`
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the custom field.
+	IsCurrent bool               `json:"is_current"`
+	Metadata  MetadataOutputType `json:"metadata"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
@@ -2597,14 +3529,20 @@ type CustomFieldCreateTextType string
 
 // CustomFieldDate Schema for a custom field of type date.
 type CustomFieldDate struct {
+	// CatalogId ID of the catalog that introduced this version of the custom field. None for custom fields not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
 	// Id The ID of the object.
-	Id       string             `json:"id"`
-	Metadata MetadataOutputType `json:"metadata"`
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the custom field.
+	IsCurrent bool               `json:"is_current"`
+	Metadata  MetadataOutputType `json:"metadata"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
@@ -2637,14 +3575,20 @@ type CustomFieldDateProperties struct {
 
 // CustomFieldNumber Schema for a custom field of type number.
 type CustomFieldNumber struct {
+	// CatalogId ID of the catalog that introduced this version of the custom field. None for custom fields not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
 	// Id The ID of the object.
-	Id       string             `json:"id"`
-	Metadata MetadataOutputType `json:"metadata"`
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the custom field.
+	IsCurrent bool               `json:"is_current"`
+	Metadata  MetadataOutputType `json:"metadata"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
@@ -2677,14 +3621,20 @@ type CustomFieldNumberProperties struct {
 
 // CustomFieldSelect Schema for a custom field of type select.
 type CustomFieldSelect struct {
+	// CatalogId ID of the catalog that introduced this version of the custom field. None for custom fields not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
 	// Id The ID of the object.
-	Id       string             `json:"id"`
-	Metadata MetadataOutputType `json:"metadata"`
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the custom field.
+	IsCurrent bool               `json:"is_current"`
+	Metadata  MetadataOutputType `json:"metadata"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
@@ -2725,14 +3675,20 @@ type CustomFieldSortProperty string
 
 // CustomFieldText Schema for a custom field of type text.
 type CustomFieldText struct {
+	// CatalogId ID of the catalog that introduced this version of the custom field. None for custom fields not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
 	// Id The ID of the object.
-	Id       string             `json:"id"`
-	Metadata MetadataOutputType `json:"metadata"`
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the custom field.
+	IsCurrent bool               `json:"is_current"`
+	Metadata  MetadataOutputType `json:"metadata"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
@@ -2785,11 +3741,15 @@ type CustomFieldUpdateCheckbox struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]CustomFieldUpdateCheckbox_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Name       *string                                                             `json:"name,omitempty"`
-	Properties *CustomFieldCheckboxProperties                                      `json:"properties,omitempty"`
-	Slug       *string                                                             `json:"slug,omitempty"`
-	Type       CustomFieldUpdateCheckboxType                                       `json:"type"`
+	Metadata *map[string]CustomFieldUpdateCheckbox_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Name Name of the custom field.
+	Name       *string                        `json:"name,omitempty"`
+	Properties *CustomFieldCheckboxProperties `json:"properties,omitempty"`
+
+	// Slug Identifier of the custom field. It'll be used as key when storing the value. Must be unique across the organization.It can only contain ASCII letters, numbers and hyphens.
+	Slug *string                       `json:"slug,omitempty"`
+	Type CustomFieldUpdateCheckboxType `json:"type"`
 }
 
 // CustomFieldUpdateCheckboxMetadata0 defines model for CustomFieldUpdateCheckbox.Metadata.0.
@@ -2825,11 +3785,15 @@ type CustomFieldUpdateDate struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]CustomFieldUpdateDate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Name       *string                                                         `json:"name,omitempty"`
-	Properties *CustomFieldDateProperties                                      `json:"properties,omitempty"`
-	Slug       *string                                                         `json:"slug,omitempty"`
-	Type       CustomFieldUpdateDateType                                       `json:"type"`
+	Metadata *map[string]CustomFieldUpdateDate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Name Name of the custom field.
+	Name       *string                    `json:"name,omitempty"`
+	Properties *CustomFieldDateProperties `json:"properties,omitempty"`
+
+	// Slug Identifier of the custom field. It'll be used as key when storing the value. Must be unique across the organization.It can only contain ASCII letters, numbers and hyphens.
+	Slug *string                   `json:"slug,omitempty"`
+	Type CustomFieldUpdateDateType `json:"type"`
 }
 
 // CustomFieldUpdateDateMetadata0 defines model for CustomFieldUpdateDate.Metadata.0.
@@ -2865,11 +3829,15 @@ type CustomFieldUpdateNumber struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]CustomFieldUpdateNumber_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Name       *string                                                           `json:"name,omitempty"`
-	Properties *CustomFieldNumberProperties                                      `json:"properties,omitempty"`
-	Slug       *string                                                           `json:"slug,omitempty"`
-	Type       CustomFieldUpdateNumberType                                       `json:"type"`
+	Metadata *map[string]CustomFieldUpdateNumber_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Name Name of the custom field.
+	Name       *string                      `json:"name,omitempty"`
+	Properties *CustomFieldNumberProperties `json:"properties,omitempty"`
+
+	// Slug Identifier of the custom field. It'll be used as key when storing the value. Must be unique across the organization.It can only contain ASCII letters, numbers and hyphens.
+	Slug *string                     `json:"slug,omitempty"`
+	Type CustomFieldUpdateNumberType `json:"type"`
 }
 
 // CustomFieldUpdateNumberMetadata0 defines model for CustomFieldUpdateNumber.Metadata.0.
@@ -2905,11 +3873,15 @@ type CustomFieldUpdateSelect struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]CustomFieldUpdateSelect_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Name       *string                                                           `json:"name,omitempty"`
-	Properties *CustomFieldSelectProperties                                      `json:"properties,omitempty"`
-	Slug       *string                                                           `json:"slug,omitempty"`
-	Type       CustomFieldUpdateSelectType                                       `json:"type"`
+	Metadata *map[string]CustomFieldUpdateSelect_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Name Name of the custom field.
+	Name       *string                      `json:"name,omitempty"`
+	Properties *CustomFieldSelectProperties `json:"properties,omitempty"`
+
+	// Slug Identifier of the custom field. It'll be used as key when storing the value. Must be unique across the organization.It can only contain ASCII letters, numbers and hyphens.
+	Slug *string                     `json:"slug,omitempty"`
+	Type CustomFieldUpdateSelectType `json:"type"`
 }
 
 // CustomFieldUpdateSelectMetadata0 defines model for CustomFieldUpdateSelect.Metadata.0.
@@ -2945,11 +3917,15 @@ type CustomFieldUpdateText struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Metadata   *map[string]CustomFieldUpdateText_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Name       *string                                                         `json:"name,omitempty"`
-	Properties *CustomFieldTextProperties                                      `json:"properties,omitempty"`
-	Slug       *string                                                         `json:"slug,omitempty"`
-	Type       CustomFieldUpdateTextType                                       `json:"type"`
+	Metadata *map[string]CustomFieldUpdateText_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// Name Name of the custom field.
+	Name       *string                    `json:"name,omitempty"`
+	Properties *CustomFieldTextProperties `json:"properties,omitempty"`
+
+	// Slug Identifier of the custom field. It'll be used as key when storing the value. Must be unique across the organization.It can only contain ASCII letters, numbers and hyphens.
+	Slug *string                   `json:"slug,omitempty"`
+	Type CustomFieldUpdateTextType `json:"type"`
 }
 
 // CustomFieldUpdateTextMetadata0 defines model for CustomFieldUpdateText.Metadata.0.
@@ -2997,10 +3973,16 @@ type CustomerBenefitGrantCustom struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string  `json:"id"`
-	IsGranted bool    `json:"is_granted"`
-	IsRevoked bool    `json:"is_revoked"`
-	MemberId  *string `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	MemberId          *string    `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                   `json:"modified_at"`
@@ -3033,11 +4015,17 @@ type CustomerBenefitGrantDiscord struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string                      `json:"id"`
-	IsGranted bool                        `json:"is_granted"`
-	IsRevoked bool                        `json:"is_revoked"`
-	Member    *CustomerBenefitGrantMember `json:"member,omitempty"`
-	MemberId  *string                     `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time                  `json:"manually_revoked_at"`
+	Member            *CustomerBenefitGrantMember `json:"member,omitempty"`
+	MemberId          *string                     `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                    `json:"modified_at"`
@@ -3076,10 +4064,16 @@ type CustomerBenefitGrantDownloadables struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string  `json:"id"`
-	IsGranted bool    `json:"is_granted"`
-	IsRevoked bool    `json:"is_revoked"`
-	MemberId  *string `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	MemberId          *string    `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                          `json:"modified_at"`
@@ -3112,10 +4106,16 @@ type CustomerBenefitGrantFeatureFlag struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string  `json:"id"`
-	IsGranted bool    `json:"is_granted"`
-	IsRevoked bool    `json:"is_revoked"`
-	MemberId  *string `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	MemberId          *string    `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                        `json:"modified_at"`
@@ -3148,11 +4148,17 @@ type CustomerBenefitGrantGitHubRepository struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string                      `json:"id"`
-	IsGranted bool                        `json:"is_granted"`
-	IsRevoked bool                        `json:"is_revoked"`
-	Member    *CustomerBenefitGrantMember `json:"member,omitempty"`
-	MemberId  *string                     `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time                  `json:"manually_revoked_at"`
+	Member            *CustomerBenefitGrantMember `json:"member,omitempty"`
+	MemberId          *string                     `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                             `json:"modified_at"`
@@ -3191,10 +4197,16 @@ type CustomerBenefitGrantLicenseKeys struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string  `json:"id"`
-	IsGranted bool    `json:"is_granted"`
-	IsRevoked bool    `json:"is_revoked"`
-	MemberId  *string `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	MemberId          *string    `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                        `json:"modified_at"`
@@ -3234,10 +4246,16 @@ type CustomerBenefitGrantMeterCredit struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string  `json:"id"`
-	IsGranted bool    `json:"is_granted"`
-	IsRevoked bool    `json:"is_revoked"`
-	MemberId  *string `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	MemberId          *string    `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                        `json:"modified_at"`
@@ -3270,10 +4288,16 @@ type CustomerBenefitGrantSlackSharedChannel struct {
 	GrantedAt  *time.Time             `json:"granted_at"`
 
 	// Id The ID of the object.
-	Id        string  `json:"id"`
-	IsGranted bool    `json:"is_granted"`
-	IsRevoked bool    `json:"is_revoked"`
-	MemberId  *string `json:"member_id,omitempty"`
+	Id        string `json:"id"`
+	IsGranted bool   `json:"is_granted"`
+	IsRevoked bool   `json:"is_revoked"`
+
+	// ManuallyGrantedAt When the manual grant was requested, if applicable.
+	ManuallyGrantedAt *time.Time `json:"manually_granted_at"`
+
+	// ManuallyRevokedAt When this grant was manually revoked, if applicable.
+	ManuallyRevokedAt *time.Time `json:"manually_revoked_at"`
+	MemberId          *string    `json:"member_id,omitempty"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt     *time.Time                               `json:"modified_at"`
@@ -3394,7 +4418,7 @@ type CustomerCustomerMeter struct {
 	// CreditedUnits The number of credited units.
 	//
 	// Examples: 100
-	CreditedUnits int `json:"credited_units"`
+	CreditedUnits float64 `json:"credited_units"`
 
 	// CustomerId The ID of the customer.
 	//
@@ -3592,6 +4616,7 @@ type CustomerIndividualType string
 // CustomerIndividualCreate defines model for CustomerIndividualCreate.
 type CustomerIndividualCreate struct {
 	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+	BillingName    *string       `json:"billing_name,omitempty"`
 
 	// Email The email address of the customer. This must be unique within the organization.
 	//
@@ -3667,7 +4692,7 @@ type CustomerMeter struct {
 	// CreditedUnits The number of credited units.
 	//
 	// Examples: 100
-	CreditedUnits int `json:"credited_units"`
+	CreditedUnits float64 `json:"credited_units"`
 
 	// Customer The customer associated with this meter.
 	Customer Customer `json:"customer"`
@@ -3690,6 +4715,76 @@ type CustomerMeter struct {
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
+}
+
+// CustomerMeterCreditExternalIDConflict defines model for CustomerMeterCreditExternalIDConflict.
+type CustomerMeterCreditExternalIDConflict struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: CustomerMeterCreditExternalIDConflict
+	Error CustomerMeterCreditExternalIDConflictError `json:"error"`
+}
+
+// CustomerMeterCreditExternalIDConflictError Examples: CustomerMeterCreditExternalIDConflict
+type CustomerMeterCreditExternalIDConflictError string
+
+// CustomerMeterCreditNotReversible defines model for CustomerMeterCreditNotReversible.
+type CustomerMeterCreditNotReversible struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: CustomerMeterCreditNotReversible
+	Error CustomerMeterCreditNotReversibleError `json:"error"`
+}
+
+// CustomerMeterCreditNotReversibleError Examples: CustomerMeterCreditNotReversible
+type CustomerMeterCreditNotReversibleError string
+
+// CustomerMeterCreditsExternalIDCreate Schema to manually grant credits on a customer meter using external IDs.
+type CustomerMeterCreditsExternalIDCreate struct {
+	// ExternalCustomerId The external ID of the customer.
+	//
+	// Examples: usr_1337
+	ExternalCustomerId string `json:"external_customer_id"`
+
+	// ExternalId Your unique identifier for this credit. Retrying with the same `external_id` doesn't grant the credit twice.
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// ExternalMeterId The external ID of the meter, as set by config as code.
+	//
+	// Examples: tool_call
+	ExternalMeterId string `json:"external_meter_id"`
+
+	// Rollover Whether unused credits carry over to the next meter period.
+	Rollover *bool `json:"rollover,omitempty"`
+
+	// Units The number of units to credit.
+	//
+	// Examples: 100
+	Units int `json:"units"`
+}
+
+// CustomerMeterCreditsIDCreate Schema to manually grant credits on a customer meter using Polar IDs.
+type CustomerMeterCreditsIDCreate struct {
+	// CustomerId The ID of the customer.
+	//
+	// Examples: 992fae2a-2a17-4b7a-8d9e-e287cf90131b
+	CustomerId string `json:"customer_id"`
+
+	// ExternalId Your unique identifier for this credit. Retrying with the same `external_id` doesn't grant the credit twice.
+	ExternalId *string `json:"external_id,omitempty"`
+
+	// MeterId The ID of the meter.
+	//
+	// Examples: d498a884-e2cd-4d3e-8002-f536468a8b22
+	MeterId string `json:"meter_id"`
+
+	// Rollover Whether unused credits carry over to the next meter period.
+	Rollover *bool `json:"rollover,omitempty"`
+
+	// Units The number of units to credit.
+	//
+	// Examples: 100
+	Units int `json:"units"`
 }
 
 // CustomerMeterSortProperty defines model for CustomerMeterSortProperty.
@@ -3753,6 +4848,12 @@ type CustomerOrder struct {
 	// IsInvoiceGenerated Whether an invoice has been generated for this order.
 	IsInvoiceGenerated bool `json:"is_invoice_generated"`
 
+	// IsPaymentRequired Whether the order has a positive amount due after discounts, taxes, and applied balance.
+	IsPaymentRequired bool `json:"is_payment_required"`
+
+	// IsPaymentSetupRequired Whether a payment method must be set up for future subscription charges, even if the order has no amount due.
+	IsPaymentSetupRequired bool `json:"is_payment_setup_required"`
+
 	// Items Line items composing the order.
 	Items []OrderItemSchema `json:"items"`
 
@@ -3770,9 +4871,13 @@ type CustomerOrder struct {
 	// Paid Whether the order has been paid for.
 	//
 	// Examples: true
-	Paid      bool                  `json:"paid"`
-	Product   *CustomerOrderProduct `json:"product"`
-	ProductId *string               `json:"product_id"`
+	Paid bool `json:"paid"`
+
+	// PaymentMethodTypes Payment method types to offer in the payment form.
+	PaymentMethodTypes       []string              `json:"payment_method_types"`
+	PaymentProcessorMetadata map[string]string     `json:"payment_processor_metadata"`
+	Product                  *CustomerOrderProduct `json:"product"`
+	ProductId                *string               `json:"product_id"`
 
 	// ReceiptNumber The receipt number for this order. Set once the order is paid for organizations with receipts enabled. When set, a downloadable receipt PDF can be obtained via the receipt endpoint.
 	ReceiptNumber *string `json:"receipt_number"`
@@ -3815,6 +4920,10 @@ type CustomerOrder struct {
 	// Examples: 720
 	TaxAmount int `json:"tax_amount"`
 
+	// TaxBehavior Tax behavior of the order. `inclusive` means the price includes tax, `exclusive` means tax is added on top. `null` if tax was not calculated.
+	TaxBehavior *TaxBehavior   `json:"tax_behavior"`
+	TaxId       *[]interface{} `json:"tax_id"`
+
 	// TotalAmount Amount in cents, after discounts and taxes.
 	//
 	// Examples: 9720
@@ -3824,10 +4933,93 @@ type CustomerOrder struct {
 	Units *int `json:"units"`
 }
 
+// CustomerOrderCreate defines model for CustomerOrderCreate.
+type CustomerOrderCreate struct {
+	// SubscriptionId ID of the subscription whose trial ended.
+	SubscriptionId string `json:"subscription_id"`
+}
+
 // CustomerOrderInvoice Order's invoice data.
 type CustomerOrderInvoice struct {
 	// Url The URL to the invoice.
 	Url string `json:"url"`
+}
+
+// CustomerOrderPay defines model for CustomerOrderPay.
+type CustomerOrderPay struct {
+	union json.RawMessage
+}
+
+// CustomerOrderPayConfirmationToken defines model for CustomerOrderPayConfirmationToken.
+type CustomerOrderPayConfirmationToken struct {
+	// BillingAddress The address of the customer that should appear on the invoice. Address fields used for tax calculation can only be updated on draft orders.
+	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+
+	// BillingName The name of the customer that should appear on the invoice.
+	BillingName         *string `json:"billing_name,omitempty"`
+	ConfirmationTokenId string  `json:"confirmation_token_id"`
+
+	// DiscountCode Discount code to apply to the draft order. Set to null to remove it.
+	DiscountCode     *string          `json:"discount_code,omitempty"`
+	PaymentProcessor PaymentProcessor `json:"payment_processor"`
+
+	// ReturnUrl Where to send the customer back after authorizing the payment with their bank. Defaults to the order's payment confirmation page in the customer portal.
+	ReturnUrl *string `json:"return_url,omitempty"`
+
+	// TaxId Tax ID for the billing address on a draft order. Set to null to remove it.
+	TaxId *string `json:"tax_id,omitempty"`
+}
+
+// CustomerOrderPayPaymentMethod defines model for CustomerOrderPayPaymentMethod.
+type CustomerOrderPayPaymentMethod struct {
+	// BillingAddress The address of the customer that should appear on the invoice. Address fields used for tax calculation can only be updated on draft orders.
+	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+
+	// BillingName The name of the customer that should appear on the invoice.
+	BillingName *string `json:"billing_name,omitempty"`
+
+	// DiscountCode Discount code to apply to the draft order. Set to null to remove it.
+	DiscountCode    *string `json:"discount_code,omitempty"`
+	PaymentMethodId string  `json:"payment_method_id"`
+
+	// ReturnUrl Where to send the customer back after authorizing the payment with their bank. Defaults to the order's payment confirmation page in the customer portal.
+	ReturnUrl *string `json:"return_url,omitempty"`
+
+	// TaxId Tax ID for the billing address on a draft order. Set to null to remove it.
+	TaxId *string `json:"tax_id,omitempty"`
+}
+
+// CustomerOrderPaySharedPaymentToken Pay an order with a Stripe shared payment token granted by an agent.
+type CustomerOrderPaySharedPaymentToken struct {
+	// BillingAddress The address of the customer that should appear on the invoice. Address fields used for tax calculation can only be updated on draft orders.
+	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+
+	// BillingName The name of the customer that should appear on the invoice.
+	BillingName *string `json:"billing_name,omitempty"`
+
+	// DiscountCode Discount code to apply to the draft order. Set to null to remove it.
+	DiscountCode *string `json:"discount_code,omitempty"`
+
+	// SharedPaymentTokenId ID of the Stripe shared payment token (`spt_...`).
+	SharedPaymentTokenId string `json:"shared_payment_token_id"`
+
+	// TaxId Tax ID for the billing address on a draft order. Set to null to remove it.
+	TaxId *string `json:"tax_id,omitempty"`
+}
+
+// CustomerOrderPayWithoutCredentials Pay a zero-due order that needs no payment method for future charges.
+type CustomerOrderPayWithoutCredentials struct {
+	// BillingAddress The address of the customer that should appear on the invoice. Address fields used for tax calculation can only be updated on draft orders.
+	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+
+	// BillingName The name of the customer that should appear on the invoice.
+	BillingName *string `json:"billing_name,omitempty"`
+
+	// DiscountCode Discount code to apply to the draft order. Set to null to remove it.
+	DiscountCode *string `json:"discount_code,omitempty"`
+
+	// TaxId Tax ID for the billing address on a draft order. Set to null to remove it.
+	TaxId *string `json:"tax_id,omitempty"`
 }
 
 // CustomerOrderProduct defines model for CustomerOrderProduct.
@@ -3991,7 +5183,9 @@ type CustomerOrderSubscription struct {
 	Seats *int `json:"seats,omitempty"`
 
 	// StartedAt The timestamp when the subscription started.
-	StartedAt *time.Time `json:"started_at"`
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	StartedAt time.Time `json:"started_at"`
 
 	// Status The status of the subscription.
 	//
@@ -4015,6 +5209,12 @@ type CustomerOrderUpdate struct {
 
 	// BillingName The name of the customer that should appear on the invoice.
 	BillingName *string `json:"billing_name,omitempty"`
+
+	// DiscountCode Discount code to apply to the draft order. Set to null to remove it.
+	DiscountCode *string `json:"discount_code,omitempty"`
+
+	// TaxId Tax ID for the billing address on a draft order. Set to null to remove it.
+	TaxId *string `json:"tax_id,omitempty"`
 }
 
 // CustomerOrganization defines model for CustomerOrganization.
@@ -4033,6 +5233,9 @@ type CustomerOrganization struct {
 	// CustomerPortalSettings Settings related to the customer portal
 	CustomerPortalSettings OrganizationCustomerPortalSettings `json:"customer_portal_settings"`
 
+	// DisplayName Organization name for display, falling back to the slug and then the ID.
+	DisplayName string `json:"display_name"`
+
 	// Id The ID of the object.
 	Id string `json:"id"`
 
@@ -4040,16 +5243,24 @@ type CustomerOrganization struct {
 	ModifiedAt *time.Time `json:"modified_at"`
 
 	// Name Organization name shown in checkout, customer portal, emails etc.
-	Name string `json:"name"`
+	Name *string `json:"name"`
 
 	// OrganizationFeatures Feature flags for the customer portal.
 	OrganizationFeatures *CustomerOrganizationFeatureSettings `json:"organization_features,omitempty"`
 
 	// ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
-	ProrationBehavior SubscriptionProrationBehavior `json:"proration_behavior"`
+	ProrationBehavior CustomerOrganization_ProrationBehavior `json:"proration_behavior"`
 
-	// Slug Unique organization slug in checkout, customer portal and credit card statements.
-	Slug string `json:"slug"`
+	// Slug Organization slug used in checkout, the customer portal and card statements.
+	Slug *string `json:"slug"`
+}
+
+// CustomerOrganizationProrationBehavior1 defines model for CustomerOrganization.ProrationBehavior.1.
+type CustomerOrganizationProrationBehavior1 string
+
+// CustomerOrganization_ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
+type CustomerOrganization_ProrationBehavior struct {
+	union json.RawMessage
 }
 
 // CustomerOrganizationData Schema of an organization and related data for customer portal.
@@ -4062,9 +5273,6 @@ type CustomerOrganizationData struct {
 type CustomerOrganizationFeatureSettings struct {
 	// CheckoutLocalizationEnabled Whether localization is enabled for this organization.
 	CheckoutLocalizationEnabled *bool `json:"checkout_localization_enabled,omitempty"`
-
-	// MemberModelEnabled Whether the member model is enabled for this organization.
-	MemberModelEnabled *bool `json:"member_model_enabled,omitempty"`
 }
 
 // CustomerPaymentMethod defines model for CustomerPaymentMethod.
@@ -4260,6 +5468,8 @@ type CustomerPortalMemberCreate struct {
 // CustomerPortalMemberUpdate Schema for updating a member in the customer portal.
 type CustomerPortalMemberUpdate struct {
 	// Name The new name for the member.
+	//
+	// Examples: Jane Doe
 	Name *string `json:"name,omitempty"`
 
 	// Role The new role for the member.
@@ -4299,6 +5509,11 @@ type CustomerProduct struct {
 
 	// Description The description of the product.
 	Description *string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
 
 	// Id The ID of the object.
 	Id string `json:"id"`
@@ -4467,13 +5682,13 @@ type CustomerSession struct {
 
 // CustomerSessionCustomerExternalIDCreate Schema for creating a customer session using an external customer ID.
 type CustomerSessionCustomerExternalIDCreate struct {
-	// ExternalCustomerId External ID of the customer to create a session for.
+	// ExternalCustomerId External ID of the customer to create a session for. Can't be combined with `customer_id`.
 	ExternalCustomerId string `json:"external_customer_id"`
 
-	// ExternalMemberId External ID of the member to create a session for. Alternative to `member_id`.
+	// ExternalMemberId External ID of the member to create a session for. Alternative to `member_id`. Don't pass `external_member_id` with `member_id`. You can use this field with either `customer_id` or `external_customer_id`. The member must belong to that customer.
 	ExternalMemberId *string `json:"external_member_id,omitempty"`
 
-	// MemberId ID of the member to create a session for. When not provided, the owner member of the customer will be used for individual customers.
+	// MemberId ID of the member to create a session for. When not provided, the owner member of the customer will be used for individual customers. Don't pass `member_id` with `external_member_id`.
 	MemberId *string `json:"member_id,omitempty"`
 
 	// ReturnUrl When set, a back button will be shown in the customer portal to return to this URL.
@@ -4484,13 +5699,13 @@ type CustomerSessionCustomerExternalIDCreate struct {
 
 // CustomerSessionCustomerIDCreate Schema for creating a customer session using a customer ID.
 type CustomerSessionCustomerIDCreate struct {
-	// CustomerId ID of the customer to create a session for.
+	// CustomerId ID of the customer to create a session for. Can't be combined with `external_customer_id`.
 	CustomerId string `json:"customer_id"`
 
-	// ExternalMemberId External ID of the member to create a session for. Alternative to `member_id`.
+	// ExternalMemberId External ID of the member to create a session for. Alternative to `member_id`. Don't pass `external_member_id` with `member_id`. You can use this field with either `customer_id` or `external_customer_id`. The member must belong to that customer.
 	ExternalMemberId *string `json:"external_member_id,omitempty"`
 
-	// MemberId ID of the member to create a session for. When not provided, the owner member of the customer will be used for individual customers.
+	// MemberId ID of the member to create a session for. When not provided, the owner member of the customer will be used for individual customers. Don't pass `member_id` with `external_member_id`.
 	MemberId *string `json:"member_id,omitempty"`
 
 	// ReturnUrl When set, a back button will be shown in the customer portal to return to this URL.
@@ -4529,6 +5744,14 @@ type CustomerStateBenefitGrant struct {
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
 
+	// ExternalBenefitId The external ID of the benefit concerned by this grant, if any. It stays the same across benefit versions.
+	//
+	// Examples: premium_support
+	ExternalBenefitId *string `json:"external_benefit_id"`
+
+	// ExternalMemberId The external ID of the member holding this grant, if any. `None` for a grant to the whole customer.
+	ExternalMemberId *string `json:"external_member_id"`
+
 	// GrantedAt The timestamp when the benefit was granted.
 	//
 	// Examples: 2025-01-03T13:37:00Z
@@ -4538,6 +5761,9 @@ type CustomerStateBenefitGrant struct {
 	//
 	// Examples: d322132c-a9d0-4e0d-b8d3-d81ad021a3a9
 	Id string `json:"id"`
+
+	// MemberId The ID of the member holding this grant, or `None` for a grant to the whole customer.
+	MemberId *string `json:"member_id"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time                           `json:"modified_at"`
@@ -4654,7 +5880,12 @@ type CustomerStateMeter struct {
 	// CreditedUnits The number of credited units.
 	//
 	// Examples: 100
-	CreditedUnits int `json:"credited_units"`
+	CreditedUnits float64 `json:"credited_units"`
+
+	// ExternalMeterId The external ID of the meter, if any. It stays the same across meter versions.
+	//
+	// Examples: tool_call
+	ExternalMeterId *string `json:"external_meter_id"`
 
 	// Id The ID of the object.
 	Id string `json:"id"`
@@ -4718,6 +5949,11 @@ type CustomerStateSubscription struct {
 	// Examples: null
 	EndsAt *time.Time `json:"ends_at"`
 
+	// ExternalProductId The external ID of the subscribed product, if any. It stays the same across product versions.
+	//
+	// Examples: pro_monthly
+	ExternalProductId *string `json:"external_product_id"`
+
 	// Id The ID of the subscription.
 	//
 	// Examples: e5149aae-e521-42b9-b24c-abb3d71eea2e
@@ -4746,7 +5982,7 @@ type CustomerStateSubscription struct {
 	// StartedAt The timestamp when the subscription started.
 	//
 	// Examples: 2025-01-03T13:37:00Z
-	StartedAt *time.Time `json:"started_at"`
+	StartedAt time.Time `json:"started_at"`
 
 	// Status Examples: active, trialing
 	Status CustomerStateSubscriptionStatus `json:"status"`
@@ -4807,7 +6043,7 @@ type CustomerStateSubscriptionMeter struct {
 	// CreditedUnits The number of credited units so far in this billing period.
 	//
 	// Examples: 100
-	CreditedUnits int `json:"credited_units"`
+	CreditedUnits float64 `json:"credited_units"`
 
 	// Id The ID of the object.
 	Id string `json:"id"`
@@ -4978,6 +6214,9 @@ type CustomerSubscription struct {
 	// PausedAt The timestamp when the subscription was paused.
 	PausedAt *time.Time `json:"paused_at"`
 
+	// PaymentMethodId ID of the payment method pinned to the subscription, if any.
+	PaymentMethodId *string `json:"payment_method_id"`
+
 	// PendingUpdate Pending subscription update that will be applied at the beginning of the next period. If `null`, there is no pending update.
 	PendingUpdate *PendingSubscriptionUpdate `json:"pending_update"`
 
@@ -5003,7 +6242,9 @@ type CustomerSubscription struct {
 	Seats *int `json:"seats,omitempty"`
 
 	// StartedAt The timestamp when the subscription started.
-	StartedAt *time.Time `json:"started_at"`
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	StartedAt time.Time `json:"started_at"`
 
 	// Status The status of the subscription.
 	//
@@ -5068,7 +6309,7 @@ type CustomerSubscriptionMeter struct {
 	// CreditedUnits The number of credited units so far in this billing period.
 	//
 	// Examples: 100
-	CreditedUnits int `json:"credited_units"`
+	CreditedUnits float64 `json:"credited_units"`
 
 	// Id The ID of the object.
 	Id    string                         `json:"id"`
@@ -5124,6 +6365,11 @@ type CustomerSubscriptionProduct struct {
 
 	// Description The description of the product.
 	Description *string `json:"description"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
 
 	// Id The ID of the object.
 	Id string `json:"id"`
@@ -5293,6 +6539,7 @@ type CustomerTeamType string
 // CustomerTeamCreate defines model for CustomerTeamCreate.
 type CustomerTeamCreate struct {
 	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+	BillingName    *string       `json:"billing_name,omitempty"`
 
 	// Email The email address of the team customer. Optional for team customers , if omitted, an owner with an email must be provided.
 	//
@@ -5354,6 +6601,7 @@ type CustomerType string
 // CustomerUpdate defines model for CustomerUpdate.
 type CustomerUpdate struct {
 	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+	BillingName    *string       `json:"billing_name,omitempty"`
 
 	// Email The email address of the customer. This must be unique within the organization.
 	//
@@ -5407,6 +6655,7 @@ type CustomerUpdate_Metadata_AdditionalProperties struct {
 // CustomerUpdateExternalID defines model for CustomerUpdateExternalID.
 type CustomerUpdateExternalID struct {
 	BillingAddress *AddressInput `json:"billing_address,omitempty"`
+	BillingName    *string       `json:"billing_name,omitempty"`
 
 	// Email The email address of the customer. This must be unique within the organization.
 	//
@@ -5546,16 +6795,13 @@ type DiscountCreate struct {
 // DiscountDuration defines model for DiscountDuration.
 type DiscountDuration string
 
-// DiscountFixedCreate defines model for DiscountFixedCreate.
+// DiscountFixedCreate Schema to create a fixed amount discount.
 type DiscountFixedCreate struct {
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount  *int            `json:"amount,omitempty"`
-	Amounts *map[string]int `json:"amounts,omitempty"`
+	// Amounts Map of currency to fixed amount to discount from the total. This allows specifying different discount amounts for different currencies.
+	Amounts map[string]int `json:"amounts"`
 
 	// Code Code customers can use to apply the discount during checkout. Must be between 3 and 256 characters long and contain only alphanumeric characters.If not provided, the discount can only be applied via the API.
 	Code *string `json:"code,omitempty"`
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency *PresentmentCurrency `json:"currency,omitempty"`
 
 	// Duration For subscriptions, determines if the discount should be applied once on the first invoice, forever, or for a certain number of months determined by `duration_in_months`.
 	Duration DiscountDuration `json:"duration"`
@@ -5624,10 +6870,6 @@ type DiscountFixedCreateType string
 
 // DiscountFixedOnceForeverDuration Schema for a fixed amount discount that is applied once or forever.
 type DiscountFixedOnceForeverDuration struct {
-	// Amount Examples: 1000
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount int `json:"amount"`
-
 	// Amounts Map of currency to fixed amount to discount from the total.
 	//
 	// Examples: {"eur":900,"usd":1000}
@@ -5639,12 +6881,8 @@ type DiscountFixedOnceForeverDuration struct {
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Currency Examples: usd
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency string           `json:"currency"`
-	Duration DiscountDuration `json:"duration"`
+	CreatedAt time.Time        `json:"created_at"`
+	Duration  DiscountDuration `json:"duration"`
 
 	// EndsAt Timestamp after which the discount is no longer redeemable.
 	EndsAt *time.Time `json:"ends_at"`
@@ -5681,10 +6919,6 @@ type DiscountFixedOnceForeverDuration struct {
 
 // DiscountFixedOnceForeverDurationBase defines model for DiscountFixedOnceForeverDurationBase.
 type DiscountFixedOnceForeverDurationBase struct {
-	// Amount Examples: 1000
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount int `json:"amount"`
-
 	// Amounts Map of currency to fixed amount to discount from the total.
 	//
 	// Examples: {"eur":900,"usd":1000}
@@ -5696,12 +6930,8 @@ type DiscountFixedOnceForeverDurationBase struct {
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Currency Examples: usd
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency string           `json:"currency"`
-	Duration DiscountDuration `json:"duration"`
+	CreatedAt time.Time        `json:"created_at"`
+	Duration  DiscountDuration `json:"duration"`
 
 	// EndsAt Timestamp after which the discount is no longer redeemable.
 	EndsAt *time.Time `json:"ends_at"`
@@ -5738,10 +6968,6 @@ type DiscountFixedOnceForeverDurationBase struct {
 // DiscountFixedRepeatDuration Schema for a fixed amount discount that is applied on every invoice
 // for a certain number of months.
 type DiscountFixedRepeatDuration struct {
-	// Amount Examples: 1000
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount int `json:"amount"`
-
 	// Amounts Map of currency to fixed amount to discount from the total.
 	//
 	// Examples: {"eur":900,"usd":1000}
@@ -5753,11 +6979,7 @@ type DiscountFixedRepeatDuration struct {
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Currency Examples: usd
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency         string           `json:"currency"`
+	CreatedAt        time.Time        `json:"created_at"`
 	Duration         DiscountDuration `json:"duration"`
 	DurationInMonths int              `json:"duration_in_months"`
 
@@ -5796,10 +7018,6 @@ type DiscountFixedRepeatDuration struct {
 
 // DiscountFixedRepeatDurationBase defines model for DiscountFixedRepeatDurationBase.
 type DiscountFixedRepeatDurationBase struct {
-	// Amount Examples: 1000
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount int `json:"amount"`
-
 	// Amounts Map of currency to fixed amount to discount from the total.
 	//
 	// Examples: {"eur":900,"usd":1000}
@@ -5811,11 +7029,7 @@ type DiscountFixedRepeatDurationBase struct {
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Currency Examples: usd
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency         string           `json:"currency"`
+	CreatedAt        time.Time        `json:"created_at"`
 	Duration         DiscountDuration `json:"duration"`
 	DurationInMonths int              `json:"duration_in_months"`
 
@@ -6192,19 +7406,26 @@ type DiscountSortProperty string
 // DiscountType defines model for DiscountType.
 type DiscountType string
 
-// DiscountUpdate defines model for DiscountUpdate.
+// DiscountUpdate Schema to update a discount.
 type DiscountUpdate struct {
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Amount      *int            `json:"amount,omitempty"`
-	Amounts     *map[string]int `json:"amounts,omitempty"`
-	BasisPoints *int            `json:"basis_points,omitempty"`
+	// Amounts Map of currency to fixed amount to discount from the total. This allows specifying different discount amounts for different currencies.
+	Amounts *map[string]int `json:"amounts,omitempty"`
+
+	// BasisPoints Discount percentage in basis points.
+	//
+	// A basis point is 1/100th of a percent.
+	// For example, to create a 25.5% discount, set this to 2550.
+	BasisPoints *int `json:"basis_points,omitempty"`
 
 	// Code Code customers can use to apply the discount during checkout. Must be between 3 and 256 characters long and contain only alphanumeric characters.If not provided, the discount can only be applied via the API.
-	Code *string `json:"code,omitempty"`
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Currency         *PresentmentCurrency `json:"currency,omitempty"`
-	Duration         *DiscountDuration    `json:"duration,omitempty"`
-	DurationInMonths *int                 `json:"duration_in_months,omitempty"`
+	Code     *string           `json:"code,omitempty"`
+	Duration *DiscountDuration `json:"duration,omitempty"`
+
+	// DurationInMonths Number of months the discount should be applied.
+	//
+	// For this to work on yearly pricing, you should multiply this by 12.
+	// For example, to apply the discount for 2 years, set this to 24.
+	DurationInMonths *int `json:"duration_in_months,omitempty"`
 
 	// EndsAt Optional timestamp after which the discount is no longer redeemable.
 	EndsAt *time.Time `json:"ends_at,omitempty"`
@@ -6227,8 +7448,12 @@ type DiscountUpdate struct {
 	//
 	// You can store up to **50 key-value pairs**.
 	Metadata *map[string]DiscountUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Name     *string                                                  `json:"name,omitempty"`
-	Products *[]string                                                `json:"products,omitempty"`
+
+	// Name Name of the discount. Will be displayed to the customer when the discount is applied.
+	Name *string `json:"name,omitempty"`
+
+	// Products List of product IDs the discount can be applied to.
+	Products *[]string `json:"products,omitempty"`
 
 	// StartsAt Optional timestamp after which the discount is redeemable.
 	StartsAt *time.Time    `json:"starts_at,omitempty"`
@@ -6284,6 +7509,9 @@ type Dispute struct {
 
 	// EvidenceDueBy Deadline to submit evidence in response to the dispute. `None` when no response is required.
 	EvidenceDueBy *time.Time `json:"evidence_due_by"`
+
+	// EvidenceRequirements The evidence to provide when countering the dispute, based on its `reason`.
+	EvidenceRequirements []DisputeEvidenceRequirement `json:"evidence_requirements"`
 
 	// Id The ID of the object.
 	Id string `json:"id"`
@@ -6405,6 +7633,27 @@ type DisputeCustomer struct {
 	Type CustomerType `json:"type"`
 }
 
+// DisputeEvidenceField defines model for DisputeEvidenceField.
+type DisputeEvidenceField string
+
+// DisputeEvidenceKind defines model for DisputeEvidenceKind.
+type DisputeEvidenceKind string
+
+// DisputeEvidenceRequirement A piece of evidence that supports countering a dispute.
+type DisputeEvidenceRequirement struct {
+	// Field The evidence the card network expects.
+	Field DisputeEvidenceField `json:"field"`
+
+	// Kind Whether the evidence is text or an uploaded file.
+	Kind DisputeEvidenceKind `json:"kind"`
+
+	// Source Who provides the evidence. `platform` evidence is filled in by Polar from the order.
+	Source DisputeEvidenceSource `json:"source"`
+}
+
+// DisputeEvidenceSource defines model for DisputeEvidenceSource.
+type DisputeEvidenceSource string
+
 // DisputeNotOpenError defines model for DisputeNotOpenError.
 type DisputeNotOpenError struct {
 	Detail string `json:"detail"`
@@ -6479,13 +7728,13 @@ type Event struct {
 
 // EventCreateCustomer defines model for EventCreateCustomer.
 type EventCreateCustomer struct {
-	// CustomerId ID of the customer in your Polar organization associated with the event.
+	// CustomerId ID of the customer in your Polar organization associated with the event. Can't be combined with `external_customer_id` or `external_member_id`.
 	CustomerId string `json:"customer_id"`
 
 	// ExternalId Your unique identifier for this event. Useful for deduplication and parent-child relationships.
 	ExternalId *string `json:"external_id,omitempty"`
 
-	// MemberId ID of the member within the customer's organization who performed the action. Used for member-level attribution in B2B.
+	// MemberId ID of the member within the customer's organization who performed the action. Used for member-level attribution in B2B. Can't be combined with `external_customer_id` or `external_member_id`.
 	MemberId *string `json:"member_id,omitempty"`
 
 	// Metadata Key-value object allowing you to store additional information about the event. Some keys like `_llm` are structured data that are handled specially by Polar.
@@ -6518,13 +7767,13 @@ type EventCreateCustomer struct {
 
 // EventCreateExternalCustomer defines model for EventCreateExternalCustomer.
 type EventCreateExternalCustomer struct {
-	// ExternalCustomerId ID of the customer in your system associated with the event.
+	// ExternalCustomerId ID of the customer in your system associated with the event. Can't be combined with `customer_id` or `member_id`.
 	ExternalCustomerId string `json:"external_customer_id"`
 
 	// ExternalId Your unique identifier for this event. Useful for deduplication and parent-child relationships.
 	ExternalId *string `json:"external_id,omitempty"`
 
-	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action. Used for member-level attribution in B2B.
+	// ExternalMemberId ID of the member in your system within the customer's organization who performed the action. Used for member-level attribution in B2B. Can't be combined with `customer_id` or `member_id`.
 	ExternalMemberId *string `json:"external_member_id,omitempty"`
 
 	// Metadata Key-value object allowing you to store additional information about the event. Some keys like `_llm` are structured data that are handled specially by Polar.
@@ -6961,11 +8210,23 @@ type GrantedLicenseKey struct {
 	MemberId *string `json:"member_id"`
 
 	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt     *time.Time              `json:"modified_at"`
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// Order The one-time order granting the license key, if any.
+	Order *LicenseKeyOrder `json:"order"`
+
+	// OrderId The ID of the one-time order granting the license key.
+	OrderId        *string                 `json:"order_id"`
 	OrganizationId string                  `json:"organization_id"`
 	Status         GrantedLicenseKeyStatus `json:"status"`
-	Usage          int                     `json:"usage"`
-	Validations    int                     `json:"validations"`
+
+	// Subscription The subscription granting the license key, if any.
+	Subscription *LicenseKeySubscription `json:"subscription"`
+
+	// SubscriptionId The ID of the subscription granting the license key.
+	SubscriptionId *string `json:"subscription_id"`
+	Usage          int     `json:"usage"`
+	Validations    int     `json:"validations"`
 }
 
 // GrantedLicenseKeyStatus defines model for GrantedLicenseKey.Status.
@@ -6975,6 +8236,17 @@ type GrantedLicenseKeyStatus string
 type HTTPValidationError struct {
 	Detail *[]ValidationError `json:"detail,omitempty"`
 }
+
+// HostedPortalUnavailable defines model for HostedPortalUnavailable.
+type HostedPortalUnavailable struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: HostedPortalUnavailable
+	Error HostedPortalUnavailableError `json:"error"`
+}
+
+// HostedPortalUnavailableError Examples: HostedPortalUnavailable
+type HostedPortalUnavailableError string
 
 // InactiveSubscription defines model for InactiveSubscription.
 type InactiveSubscription struct {
@@ -7111,7 +8383,17 @@ type KrCardPaymentMetadata struct {
 
 // LLMMetadata defines model for LLMMetadata.
 type LLMMetadata struct {
+	// CacheReadInputTokens The number of LLM input tokens read from the cache. Part of `input_tokens`. Replaces the deprecated `cached_input_tokens`.
+	CacheReadInputTokens *int `json:"cache_read_input_tokens,omitempty"`
+
+	// CacheWrite1hInputTokens The part of `cache_write_input_tokens` written to the cache with a 1-hour retention.
+	CacheWrite1hInputTokens *int `json:"cache_write_1h_input_tokens,omitempty"`
+
+	// CacheWriteInputTokens The number of LLM input tokens written to the cache, with any retention. Part of `input_tokens`.
+	CacheWriteInputTokens *int `json:"cache_write_input_tokens,omitempty"`
+
 	// CachedInputTokens The number of LLM cached tokens that were used for the event.
+	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	CachedInputTokens *int `json:"cached_input_tokens,omitempty"`
 
 	// InputTokens The number of LLM input tokens used for the event.
@@ -7126,134 +8408,21 @@ type LLMMetadata struct {
 	// Prompt The LLM prompt used for the event.
 	Prompt *string `json:"prompt,omitempty"`
 
+	// ReasoningOutputTokens The number of LLM reasoning (thinking) tokens used for the event. Part of `output_tokens`.
+	ReasoningOutputTokens *int `json:"reasoning_output_tokens,omitempty"`
+
 	// Response The LLM response used for the event.
 	Response *string `json:"response,omitempty"`
 
 	// TotalTokens The total number of LLM tokens used for the event.
 	TotalTokens int `json:"total_tokens"`
 
+	// UncachedInputTokens The number of LLM input tokens neither read from nor written to the cache. `input_tokens` is the sum of `uncached_input_tokens`, `cache_read_input_tokens` and `cache_write_input_tokens`.
+	UncachedInputTokens *int `json:"uncached_input_tokens,omitempty"`
+
 	// Vendor The vendor of the event.
 	Vendor string `json:"vendor"`
 }
-
-// LegacyOrganizationStatus Legacy organization status values kept for backward compatibility in schemas
-// using OrganizationPublicBase.
-type LegacyOrganizationStatus string
-
-// LegacyRecurringProductPrice defines model for LegacyRecurringProductPrice.
-type LegacyRecurringProductPrice struct {
-	union json.RawMessage
-}
-
-// LegacyRecurringProductPriceCustom A pay-what-you-want recurring price for a product, i.e. a subscription.
-//
-// **Deprecated**: The recurring interval should be set on the product itself.
-type LegacyRecurringProductPriceCustom struct {
-	AmountType LegacyRecurringProductPriceCustomAmountType `json:"amount_type"`
-
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Id The ID of the price.
-	Id string `json:"id"`
-
-	// IsArchived Whether the price is archived and no longer available.
-	IsArchived bool                                     `json:"is_archived"`
-	Legacy     *LegacyRecurringProductPriceCustomLegacy `json:"legacy,omitempty"`
-
-	// MaximumAmount The maximum amount the customer can pay.
-	MaximumAmount *int `json:"maximum_amount"`
-
-	// MinimumAmount The minimum amount the customer can pay. If 0, the price is 'free or pay what you want'.
-	MinimumAmount int `json:"minimum_amount"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// PresetAmount The initial amount shown to the customer.
-	PresetAmount *int `json:"preset_amount"`
-
-	// PriceCurrency The currency in which the customer will be charged.
-	PriceCurrency string `json:"price_currency"`
-
-	// ProductId The ID of the product owning the price.
-	ProductId string `json:"product_id"`
-
-	// RecurringInterval The recurring interval of the price.
-	RecurringInterval RecurringInterval `json:"recurring_interval"`
-
-	// Source The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.
-	Source ProductPriceSource `json:"source"`
-
-	// TaxBehavior The tax behavior of the price. If null, it defaults to the organization's default tax behavior.
-	TaxBehavior *TaxBehaviorOption `json:"tax_behavior"`
-
-	// Type The type of the price.
-	Type LegacyRecurringProductPriceCustomType `json:"type"`
-}
-
-// LegacyRecurringProductPriceCustomAmountType defines model for LegacyRecurringProductPriceCustom.AmountType.
-type LegacyRecurringProductPriceCustomAmountType string
-
-// LegacyRecurringProductPriceCustomLegacy defines model for LegacyRecurringProductPriceCustom.Legacy.
-type LegacyRecurringProductPriceCustomLegacy bool
-
-// LegacyRecurringProductPriceCustomType The type of the price.
-type LegacyRecurringProductPriceCustomType string
-
-// LegacyRecurringProductPriceFixed A recurring price for a product, i.e. a subscription.
-//
-// **Deprecated**: The recurring interval should be set on the product itself.
-type LegacyRecurringProductPriceFixed struct {
-	AmountType LegacyRecurringProductPriceFixedAmountType `json:"amount_type"`
-
-	// CreatedAt Creation timestamp of the object.
-	//
-	// Examples: 2026-01-01T00:00:00.000000Z
-	CreatedAt time.Time `json:"created_at"`
-
-	// Id The ID of the price.
-	Id string `json:"id"`
-
-	// IsArchived Whether the price is archived and no longer available.
-	IsArchived bool                                    `json:"is_archived"`
-	Legacy     *LegacyRecurringProductPriceFixedLegacy `json:"legacy,omitempty"`
-
-	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt *time.Time `json:"modified_at"`
-
-	// PriceAmount The price in cents.
-	PriceAmount int `json:"price_amount"`
-
-	// PriceCurrency The currency in which the customer will be charged.
-	PriceCurrency string `json:"price_currency"`
-
-	// ProductId The ID of the product owning the price.
-	ProductId string `json:"product_id"`
-
-	// RecurringInterval The recurring interval of the price.
-	RecurringInterval RecurringInterval `json:"recurring_interval"`
-
-	// Source The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.
-	Source ProductPriceSource `json:"source"`
-
-	// TaxBehavior The tax behavior of the price. If null, it defaults to the organization's default tax behavior.
-	TaxBehavior *TaxBehaviorOption `json:"tax_behavior"`
-
-	// Type The type of the price.
-	Type LegacyRecurringProductPriceFixedType `json:"type"`
-}
-
-// LegacyRecurringProductPriceFixedAmountType defines model for LegacyRecurringProductPriceFixed.AmountType.
-type LegacyRecurringProductPriceFixedAmountType string
-
-// LegacyRecurringProductPriceFixedLegacy defines model for LegacyRecurringProductPriceFixed.Legacy.
-type LegacyRecurringProductPriceFixedLegacy bool
-
-// LegacyRecurringProductPriceFixedType The type of the price.
-type LegacyRecurringProductPriceFixedType string
 
 // LicenseKeyActivate defines model for LicenseKeyActivate.
 type LicenseKeyActivate struct {
@@ -7493,6 +8662,25 @@ type LicenseKeyMember struct {
 	Id string `json:"id"`
 }
 
+// LicenseKeyOrder defines model for LicenseKeyOrder.
+type LicenseKeyOrder struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Paid Whether the order has been paid for.
+	//
+	// Examples: true
+	Paid bool `json:"paid"`
+
+	// Status Examples: paid
+	Status OrderStatus `json:"status"`
+}
+
 // LicenseKeyRead defines model for LicenseKeyRead.
 type LicenseKeyRead struct {
 	// BenefitId The benefit ID.
@@ -7531,6 +8719,33 @@ type LicenseKeyRead struct {
 // LicenseKeyStatus defines model for LicenseKeyStatus.
 type LicenseKeyStatus string
 
+// LicenseKeySubscription defines model for LicenseKeySubscription.
+type LicenseKeySubscription struct {
+	// CancelAtPeriodEnd Whether the subscription will be canceled at the end of the current period.
+	CancelAtPeriodEnd bool `json:"cancel_at_period_end"`
+
+	// CurrentPeriodEnd The end timestamp of the current billing period.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CurrentPeriodEnd time.Time `json:"current_period_end"`
+
+	// CurrentPeriodStart The start timestamp of the current billing period.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CurrentPeriodStart time.Time `json:"current_period_start"`
+
+	// EndsAt The timestamp when the subscription will end.
+	EndsAt *time.Time `json:"ends_at"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// Status The status of the subscription.
+	//
+	// Examples: active
+	Status SubscriptionStatus `json:"status"`
+}
+
 // LicenseKeyUpdate defines model for LicenseKeyUpdate.
 type LicenseKeyUpdate struct {
 	ExpiresAt        *time.Time        `json:"expires_at,omitempty"`
@@ -7540,18 +8755,12 @@ type LicenseKeyUpdate struct {
 	Usage            *int              `json:"usage,omitempty"`
 }
 
-// LicenseKeyUser defines model for LicenseKeyUser.
-type LicenseKeyUser struct {
-	AvatarUrl  *string `json:"avatar_url,omitempty"`
-	Email      *string `json:"email,omitempty"`
-	Id         string  `json:"id"`
-	PublicName string  `json:"public_name"`
-}
-
 // LicenseKeyValidate defines model for LicenseKeyValidate.
 type LicenseKeyValidate struct {
 	ActivationId *string `json:"activation_id,omitempty"`
-	BenefitId    *string `json:"benefit_id,omitempty"`
+
+	// BenefitId The benefit ID.
+	BenefitId *string `json:"benefit_id,omitempty"`
 
 	// Conditions Key-value object allowing you to set conditions that must match when validating the license key.
 	//
@@ -7564,11 +8773,21 @@ type LicenseKeyValidate struct {
 	// * A boolean
 	//
 	// You can store up to **50 key-value pairs**.
-	Conditions     *map[string]LicenseKeyValidate_Conditions_AdditionalProperties `json:"conditions,omitempty"`
-	CustomerId     *string                                                        `json:"customer_id,omitempty"`
-	IncrementUsage *int                                                           `json:"increment_usage,omitempty"`
-	Key            string                                                         `json:"key"`
-	OrganizationId string                                                         `json:"organization_id"`
+	Conditions *map[string]LicenseKeyValidate_Conditions_AdditionalProperties `json:"conditions,omitempty"`
+	CustomerId *string                                                        `json:"customer_id,omitempty"`
+
+	// ExternalBenefitId The ID in your system of the benefit the license key must belong to. Matches every version of the benefit. Can't be combined with `benefit_id`.
+	//
+	// Examples: ext_1337
+	ExternalBenefitId *string `json:"external_benefit_id,omitempty"`
+
+	// ExternalCustomerId The ID in your system of the customer the license key must belong to. Can't be combined with `customer_id`.
+	//
+	// Examples: usr_1337
+	ExternalCustomerId *string `json:"external_customer_id,omitempty"`
+	IncrementUsage     *int    `json:"increment_usage,omitempty"`
+	Key                string  `json:"key"`
+	OrganizationId     string  `json:"organization_id"`
 }
 
 // LicenseKeyValidateConditions0 defines model for LicenseKeyValidate.Conditions.0.
@@ -7781,6 +9000,12 @@ type ListResourceOrder struct {
 	Pagination Pagination `json:"pagination"`
 }
 
+// ListResourceOrganizationDomain defines model for ListResource_OrganizationDomain_.
+type ListResourceOrganizationDomain struct {
+	Items      []OrganizationDomain `json:"items"`
+	Pagination Pagination           `json:"pagination"`
+}
+
 // ListResourceOrganization defines model for ListResource_Organization_.
 type ListResourceOrganization struct {
 	Items      []Organization `json:"items"`
@@ -7797,6 +9022,12 @@ type ListResourcePaymentMethod struct {
 type ListResourcePayment struct {
 	Items      []Payment  `json:"items"`
 	Pagination Pagination `json:"pagination"`
+}
+
+// ListResourcePlatformWebhookEndpoint defines model for ListResource_PlatformWebhookEndpoint_.
+type ListResourcePlatformWebhookEndpoint struct {
+	Items      []PlatformWebhookEndpoint `json:"items"`
+	Pagination Pagination                `json:"pagination"`
 }
 
 // ListResourceProduct defines model for ListResource_Product_.
@@ -7828,6 +9059,17 @@ type ListResourceWebhookEndpoint struct {
 	Items      []WebhookEndpoint `json:"items"`
 	Pagination Pagination        `json:"pagination"`
 }
+
+// ManualRetryLimitExceeded defines model for ManualRetryLimitExceeded.
+type ManualRetryLimitExceeded struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: ManualRetryLimitExceeded
+	Error ManualRetryLimitExceededError `json:"error"`
+}
+
+// ManualRetryLimitExceededError Examples: ManualRetryLimitExceeded
+type ManualRetryLimitExceededError string
 
 // Member A member of a customer.
 type Member struct {
@@ -7915,7 +9157,11 @@ type MemberSortProperty string
 // MemberUpdate Schema for updating a member.
 type MemberUpdate struct {
 	Email *openapi_types.Email `json:"email,omitempty"`
-	Name  *string              `json:"name,omitempty"`
+
+	// Name The name of the member.
+	//
+	// Examples: Jane Doe
+	Name *string `json:"name,omitempty"`
 
 	// Role The role of the member within the customer.
 	//
@@ -7977,6 +9223,9 @@ type Meter struct {
 	// ArchivedAt Whether the meter is archived and the time it was archived.
 	ArchivedAt *time.Time `json:"archived_at,omitempty"`
 
+	// CatalogId ID of the catalog that introduced this version of the meter. None for meters not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -7988,12 +9237,20 @@ type Meter struct {
 	// CustomMultiplier The multiplier to convert from base unit to display scale.
 	CustomMultiplier *int `json:"custom_multiplier,omitempty"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Filter The filter to apply on events that'll be used to calculate the meter.
 	Filter Filter `json:"filter"`
 
 	// Id The ID of the object.
-	Id       string             `json:"id"`
-	Metadata MetadataOutputType `json:"metadata"`
+	Id string `json:"id"`
+
+	// IsCurrent Whether this is the current version of the meter.
+	IsCurrent bool               `json:"is_current"`
+	Metadata  MetadataOutputType `json:"metadata"`
 
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
@@ -8023,6 +9280,11 @@ type MeterCreate struct {
 
 	// CustomMultiplier The multiplier to convert from the base unit to display scale, e.g. 1000 to display per 1000 units. Defaults to 1 when not provided.
 	CustomMultiplier *int `json:"custom_multiplier,omitempty"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Filter The filter to apply on events that'll be used to calculate the meter.
 	Filter Filter `json:"filter"`
@@ -8127,10 +9389,17 @@ type MeterCreditEventSource string
 
 // MeterCreditedMetadata defines model for MeterCreditedMetadata.
 type MeterCreditedMetadata struct {
-	MeterId  string `json:"meter_id"`
-	Rollover bool   `json:"rollover"`
-	Units    int    `json:"units"`
+	CatalogMigrationId *string                      `json:"catalog_migration_id,omitempty"`
+	FromMeterId        *string                      `json:"from_meter_id,omitempty"`
+	MeterId            string                       `json:"meter_id"`
+	Reason             *MeterCreditedMetadataReason `json:"reason,omitempty"`
+	Rollover           bool                         `json:"rollover"`
+	SubscriptionId     *string                      `json:"subscription_id,omitempty"`
+	Units              float64                      `json:"units"`
 }
+
+// MeterCreditedMetadataReason defines model for MeterCreditedMetadata.Reason.
+type MeterCreditedMetadataReason string
 
 // MeterQuantities defines model for MeterQuantities.
 type MeterQuantities struct {
@@ -8210,7 +9479,8 @@ type MeterResetEventSource string
 
 // MeterResetMetadata defines model for MeterResetMetadata.
 type MeterResetMetadata struct {
-	MeterId string `json:"meter_id"`
+	MeterId   string  `json:"meter_id"`
+	ToMeterId *string `json:"to_meter_id,omitempty"`
 }
 
 // MeterSortProperty defines model for MeterSortProperty.
@@ -8222,15 +9492,18 @@ type MeterUnit string
 // MeterUpdate defines model for MeterUpdate.
 type MeterUpdate struct {
 	// Aggregation The aggregation to apply on the filtered events to calculate the meter.
-	Aggregation *struct {
-		union json.RawMessage
-	} `json:"aggregation,omitempty"`
+	Aggregation *MeterUpdate_Aggregation `json:"aggregation,omitempty"`
 
 	// CustomLabel The label for the custom unit. Required when unit is 'custom'.
 	CustomLabel *string `json:"custom_label,omitempty"`
 
 	// CustomMultiplier The multiplier to convert from base unit to display scale. Required when unit is 'custom'.
 	CustomMultiplier *int `json:"custom_multiplier,omitempty"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Filter The filter to apply on events that'll be used to calculate the meter.
 	Filter *Filter `json:"filter,omitempty"`
@@ -8256,6 +9529,11 @@ type MeterUpdate struct {
 
 	// Unit The unit of the meter.
 	Unit *MeterUnit `json:"unit,omitempty"`
+}
+
+// MeterUpdate_Aggregation The aggregation to apply on the filtered events to calculate the meter.
+type MeterUpdate_Aggregation struct {
+	union json.RawMessage
 }
 
 // MeterUpdateMetadata0 defines model for MeterUpdate.Metadata.0.
@@ -9980,6 +11258,10 @@ type Order struct {
 	// Examples: 720
 	TaxAmount int `json:"tax_amount"`
 
+	// TaxBehavior Tax behavior of the order. `inclusive` means the price includes tax, `exclusive` means tax is added on top. `null` if tax was not calculated.
+	TaxBehavior *TaxBehavior   `json:"tax_behavior"`
+	TaxId       *[]interface{} `json:"tax_id"`
+
 	// TotalAmount Amount in cents, after discounts and taxes.
 	//
 	// Examples: 9720
@@ -10083,6 +11365,239 @@ type OrderCreateMetadata3 = bool
 
 // OrderCreate_Metadata_AdditionalProperties defines model for OrderCreate.metadata.AdditionalProperties.
 type OrderCreate_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// OrderCreateExternal Schema to create a draft order for an off-session charge,
+// referencing the customer and product by their external IDs.
+type OrderCreateExternal struct {
+	// Amount A custom amount to charge, in the smallest currency unit. Overrides the product's price; defaults to the product's configured price (0 for free products). A positive amount must be at least the currency's minimum. Can't be combined with `units`.
+	Amount *int `json:"amount,omitempty"`
+
+	// Currency The currency to charge in (ISO 4217, lowercase, e.g. `usd`). Defaults to the organization's default currency; specify it to force a different one, or when the product isn't priced in the organization's default currency.
+	Currency *string `json:"currency,omitempty"`
+
+	// CustomFieldData Key-value object storing custom field values.
+	CustomFieldData *map[string]*OrderCreateExternal_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+
+	// Description A custom description for the order's line item, shown on the invoice and receipt (e.g. `5,000 tokens`). Defaults to the product name.
+	Description *string `json:"description,omitempty"`
+
+	// ExternalCustomerId The ID of the customer in your system the order is for. Must belong to the order's organization.
+	//
+	// Examples: usr_1337
+	ExternalCustomerId string `json:"external_customer_id"`
+
+	// ExternalProductId The ID of the one-time product in your system to charge for. Resolves to the current version of the product. Must belong to the order's organization. Only fixed-price, free and unit-based products are supported.
+	//
+	// Examples: ext_1337
+	ExternalProductId string `json:"external_product_id"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]OrderCreateExternal_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// OrganizationId The ID of the organization the order belongs to. **Required unless you use an organization token.** The customer and product must belong to this organization.
+	OrganizationId *string `json:"organization_id,omitempty"`
+
+	// Units The number of units to charge for. Required when the product has unit-based pricing, and rejected otherwise. The amount comes from the price's tiers. Can't be combined with `amount`.
+	Units *int `json:"units,omitempty"`
+}
+
+// OrderCreateExternalCustomFieldData0 defines model for OrderCreateExternal.CustomFieldData.0.
+type OrderCreateExternalCustomFieldData0 = string
+
+// OrderCreateExternalCustomFieldData1 defines model for OrderCreateExternal.CustomFieldData.1.
+type OrderCreateExternalCustomFieldData1 = int
+
+// OrderCreateExternalCustomFieldData2 defines model for OrderCreateExternal.CustomFieldData.2.
+type OrderCreateExternalCustomFieldData2 = bool
+
+// OrderCreateExternalCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
+type OrderCreateExternalCustomFieldData3 = time.Time
+
+// OrderCreateExternal_CustomFieldData_AdditionalProperties defines model for OrderCreateExternal.custom_field_data.AdditionalProperties.
+type OrderCreateExternal_CustomFieldData_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// OrderCreateExternalMetadata0 defines model for OrderCreateExternal.Metadata.0.
+type OrderCreateExternalMetadata0 = string
+
+// OrderCreateExternalMetadata1 defines model for OrderCreateExternal.Metadata.1.
+type OrderCreateExternalMetadata1 = int
+
+// OrderCreateExternalMetadata2 defines model for OrderCreateExternal.Metadata.2.
+type OrderCreateExternalMetadata2 = float64
+
+// OrderCreateExternalMetadata3 defines model for OrderCreateExternal.Metadata.3.
+type OrderCreateExternalMetadata3 = bool
+
+// OrderCreateExternal_Metadata_AdditionalProperties defines model for OrderCreateExternal.metadata.AdditionalProperties.
+type OrderCreateExternal_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// OrderCreateExternalCustomer Schema to create a draft order for an off-session charge,
+// referencing the customer by its external ID.
+type OrderCreateExternalCustomer struct {
+	// Amount A custom amount to charge, in the smallest currency unit. Overrides the product's price; defaults to the product's configured price (0 for free products). A positive amount must be at least the currency's minimum. Can't be combined with `units`.
+	Amount *int `json:"amount,omitempty"`
+
+	// Currency The currency to charge in (ISO 4217, lowercase, e.g. `usd`). Defaults to the organization's default currency; specify it to force a different one, or when the product isn't priced in the organization's default currency.
+	Currency *string `json:"currency,omitempty"`
+
+	// CustomFieldData Key-value object storing custom field values.
+	CustomFieldData *map[string]*OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+
+	// Description A custom description for the order's line item, shown on the invoice and receipt (e.g. `5,000 tokens`). Defaults to the product name.
+	Description *string `json:"description,omitempty"`
+
+	// ExternalCustomerId The ID of the customer in your system the order is for. Must belong to the order's organization.
+	//
+	// Examples: usr_1337
+	ExternalCustomerId string `json:"external_customer_id"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]OrderCreateExternalCustomer_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// OrganizationId The ID of the organization the order belongs to. **Required unless you use an organization token.** The customer and product must belong to this organization.
+	OrganizationId *string `json:"organization_id,omitempty"`
+
+	// ProductId The ID of the one-time product to charge for. Must belong to the order's organization. Only fixed-price, free and unit-based products are supported.
+	ProductId string `json:"product_id"`
+
+	// Units The number of units to charge for. Required when the product has unit-based pricing, and rejected otherwise. The amount comes from the price's tiers. Can't be combined with `amount`.
+	Units *int `json:"units,omitempty"`
+}
+
+// OrderCreateExternalCustomerCustomFieldData0 defines model for OrderCreateExternalCustomer.CustomFieldData.0.
+type OrderCreateExternalCustomerCustomFieldData0 = string
+
+// OrderCreateExternalCustomerCustomFieldData1 defines model for OrderCreateExternalCustomer.CustomFieldData.1.
+type OrderCreateExternalCustomerCustomFieldData1 = int
+
+// OrderCreateExternalCustomerCustomFieldData2 defines model for OrderCreateExternalCustomer.CustomFieldData.2.
+type OrderCreateExternalCustomerCustomFieldData2 = bool
+
+// OrderCreateExternalCustomerCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
+type OrderCreateExternalCustomerCustomFieldData3 = time.Time
+
+// OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties defines model for OrderCreateExternalCustomer.custom_field_data.AdditionalProperties.
+type OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// OrderCreateExternalCustomerMetadata0 defines model for OrderCreateExternalCustomer.Metadata.0.
+type OrderCreateExternalCustomerMetadata0 = string
+
+// OrderCreateExternalCustomerMetadata1 defines model for OrderCreateExternalCustomer.Metadata.1.
+type OrderCreateExternalCustomerMetadata1 = int
+
+// OrderCreateExternalCustomerMetadata2 defines model for OrderCreateExternalCustomer.Metadata.2.
+type OrderCreateExternalCustomerMetadata2 = float64
+
+// OrderCreateExternalCustomerMetadata3 defines model for OrderCreateExternalCustomer.Metadata.3.
+type OrderCreateExternalCustomerMetadata3 = bool
+
+// OrderCreateExternalCustomer_Metadata_AdditionalProperties defines model for OrderCreateExternalCustomer.metadata.AdditionalProperties.
+type OrderCreateExternalCustomer_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// OrderCreateExternalProduct Schema to create a draft order for an off-session charge,
+// referencing the product by its external ID.
+type OrderCreateExternalProduct struct {
+	// Amount A custom amount to charge, in the smallest currency unit. Overrides the product's price; defaults to the product's configured price (0 for free products). A positive amount must be at least the currency's minimum. Can't be combined with `units`.
+	Amount *int `json:"amount,omitempty"`
+
+	// Currency The currency to charge in (ISO 4217, lowercase, e.g. `usd`). Defaults to the organization's default currency; specify it to force a different one, or when the product isn't priced in the organization's default currency.
+	Currency *string `json:"currency,omitempty"`
+
+	// CustomFieldData Key-value object storing custom field values.
+	CustomFieldData *map[string]*OrderCreateExternalProduct_CustomFieldData_AdditionalProperties `json:"custom_field_data,omitempty"`
+
+	// CustomerId The ID of the customer the order is for. Must belong to the order's organization.
+	CustomerId string `json:"customer_id"`
+
+	// Description A custom description for the order's line item, shown on the invoice and receipt (e.g. `5,000 tokens`). Defaults to the product name.
+	Description *string `json:"description,omitempty"`
+
+	// ExternalProductId The ID of the one-time product in your system to charge for. Resolves to the current version of the product. Must belong to the order's organization. Only fixed-price, free and unit-based products are supported.
+	//
+	// Examples: ext_1337
+	ExternalProductId string `json:"external_product_id"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]OrderCreateExternalProduct_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// OrganizationId The ID of the organization the order belongs to. **Required unless you use an organization token.** The customer and product must belong to this organization.
+	OrganizationId *string `json:"organization_id,omitempty"`
+
+	// Units The number of units to charge for. Required when the product has unit-based pricing, and rejected otherwise. The amount comes from the price's tiers. Can't be combined with `amount`.
+	Units *int `json:"units,omitempty"`
+}
+
+// OrderCreateExternalProductCustomFieldData0 defines model for OrderCreateExternalProduct.CustomFieldData.0.
+type OrderCreateExternalProductCustomFieldData0 = string
+
+// OrderCreateExternalProductCustomFieldData1 defines model for OrderCreateExternalProduct.CustomFieldData.1.
+type OrderCreateExternalProductCustomFieldData1 = int
+
+// OrderCreateExternalProductCustomFieldData2 defines model for OrderCreateExternalProduct.CustomFieldData.2.
+type OrderCreateExternalProductCustomFieldData2 = bool
+
+// OrderCreateExternalProductCustomFieldData3 Examples: 2026-01-01T00:00:00.000000Z
+type OrderCreateExternalProductCustomFieldData3 = time.Time
+
+// OrderCreateExternalProduct_CustomFieldData_AdditionalProperties defines model for OrderCreateExternalProduct.custom_field_data.AdditionalProperties.
+type OrderCreateExternalProduct_CustomFieldData_AdditionalProperties struct {
+	union json.RawMessage
+}
+
+// OrderCreateExternalProductMetadata0 defines model for OrderCreateExternalProduct.Metadata.0.
+type OrderCreateExternalProductMetadata0 = string
+
+// OrderCreateExternalProductMetadata1 defines model for OrderCreateExternalProduct.Metadata.1.
+type OrderCreateExternalProductMetadata1 = int
+
+// OrderCreateExternalProductMetadata2 defines model for OrderCreateExternalProduct.Metadata.2.
+type OrderCreateExternalProductMetadata2 = float64
+
+// OrderCreateExternalProductMetadata3 defines model for OrderCreateExternalProduct.Metadata.3.
+type OrderCreateExternalProductMetadata3 = bool
+
+// OrderCreateExternalProduct_Metadata_AdditionalProperties defines model for OrderCreateExternalProduct.metadata.AdditionalProperties.
+type OrderCreateExternalProduct_Metadata_AdditionalProperties struct {
 	union json.RawMessage
 }
 
@@ -10233,6 +11748,17 @@ type OrderNotEligibleForInvoice struct {
 // OrderNotEligibleForInvoiceError Examples: OrderNotEligibleForInvoice
 type OrderNotEligibleForInvoiceError string
 
+// OrderNotEligibleForRetry defines model for OrderNotEligibleForRetry.
+type OrderNotEligibleForRetry struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: OrderNotEligibleForRetry
+	Error OrderNotEligibleForRetryError `json:"error"`
+}
+
+// OrderNotEligibleForRetryError Examples: OrderNotEligibleForRetry
+type OrderNotEligibleForRetryError string
+
 // OrderPaidEvent An event created by Polar when an order is paid.
 type OrderPaidEvent struct {
 	// ChildCount Number of direct child events linked to this event.
@@ -10306,6 +11832,9 @@ type OrderPaidMetadata struct {
 
 // OrderProduct defines model for OrderProduct.
 type OrderProduct struct {
+	// CatalogId ID of the catalog that introduced this version of the product. None for products not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -10319,6 +11848,9 @@ type OrderProduct struct {
 
 	// IsArchived Whether the product is archived and no longer available.
 	IsArchived bool `json:"is_archived"`
+
+	// IsCurrent Whether this is the current version of the product.
+	IsCurrent bool `json:"is_current"`
 
 	// IsRecurring Whether the product is a subscription.
 	IsRecurring bool               `json:"is_recurring"`
@@ -10515,7 +12047,9 @@ type OrderSubscription struct {
 	Seats *int `json:"seats,omitempty"`
 
 	// StartedAt The timestamp when the subscription started.
-	StartedAt *time.Time `json:"started_at"`
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	StartedAt time.Time `json:"started_at"`
 
 	// Status The status of the subscription.
 	//
@@ -10599,15 +12133,12 @@ type OrderUpdate struct {
 
 	// BillingName The name of the customer that should appear on the invoice.
 	BillingName *string `json:"billing_name,omitempty"`
-}
 
-// OrderUser defines model for OrderUser.
-type OrderUser struct {
-	AvatarUrl      *string `json:"avatar_url,omitempty"`
-	Email          *string `json:"email,omitempty"`
-	GithubUsername *string `json:"github_username,omitempty"`
-	Id             string  `json:"id"`
-	PublicName     string  `json:"public_name"`
+	// DiscountCode Discount code to apply to the draft order. Set to null to remove it.
+	DiscountCode *string `json:"discount_code,omitempty"`
+
+	// TaxId Tax ID for the billing address on a draft order. Set to null to remove it.
+	TaxId *string `json:"tax_id,omitempty"`
 }
 
 // OrderVoidedEvent An event created by Polar when an order is voided.
@@ -10707,14 +12238,17 @@ type Organization struct {
 	// DetailsSubmittedAt When the business details were submitted for review.
 	DetailsSubmittedAt *time.Time `json:"details_submitted_at"`
 
+	// DisplayName Organization name for display, falling back to the slug and then the ID.
+	DisplayName string `json:"display_name"`
+
 	// DisputeSettings Settings related to disputes
 	DisputeSettings OrganizationDisputeSettings `json:"dispute_settings"`
 
 	// Email Public support email.
 	Email *string `json:"email"`
 
-	// EmbedHosts Hosts allowed to embed this organization's checkout. An entry is a host and an optional port, without a scheme: HTTPS is always allowed, and HTTP too for local hosts , `localhost`, any `.localhost` or `.local` name, and loopback or private addresses. `*.example.com` matches any subdomain, but not `example.com` itself. An app origin such as `chrome-extension://abcdef` carries its scheme, having no host to match on.
-	EmbedHosts []string `json:"embed_hosts"`
+	// ExternalId ID of the organization in its platform's system.
+	ExternalId *string `json:"external_id"`
 
 	// FeatureSettings Organization feature settings
 	FeatureSettings *OrganizationFeatureSettings `json:"feature_settings"`
@@ -10726,7 +12260,7 @@ type Organization struct {
 	ModifiedAt *time.Time `json:"modified_at"`
 
 	// Name Organization name shown in checkout, customer portal, emails etc.
-	Name string `json:"name"`
+	Name *string `json:"name"`
 
 	// OnboardingResubmissionRequestedAt When Polar requested that the organization review and resubmit its onboarding information, if applicable.
 	OnboardingResubmissionRequestedAt *time.Time `json:"onboarding_resubmission_requested_at"`
@@ -10734,15 +12268,14 @@ type Organization struct {
 	// PayoutAccountId ID of the payout account.
 	PayoutAccountId *string `json:"payout_account_id"`
 
+	// PlatformId ID of the platform that manages the organization.
+	PlatformId *string `json:"platform_id"`
+
 	// ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
-	ProrationBehavior SubscriptionProrationBehavior `json:"proration_behavior"`
+	ProrationBehavior Organization_ProrationBehavior `json:"proration_behavior"`
 
-	// Slug Unique organization slug in checkout, customer portal and credit card statements.
-	Slug string `json:"slug"`
-
-	// Socials Links to social profiles.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Socials []OrganizationSocialLink `json:"socials"`
+	// Slug Organization slug used in checkout, the customer portal and card statements.
+	Slug *string `json:"slug"`
 
 	// SsoEnforced Whether members must access this organization through its SSO connection.
 	SsoEnforced bool `json:"sso_enforced"`
@@ -10751,7 +12284,7 @@ type Organization struct {
 	Status OrganizationStatus `json:"status"`
 
 	// SubscriptionSettings Settings related to subscriptions management
-	SubscriptionSettings OrganizationSubscriptionSettings `json:"subscription_settings"`
+	SubscriptionSettings OrganizationSubscriptionSettingsOutput `json:"subscription_settings"`
 
 	// Website Official website of the organization.
 	Website *string `json:"website"`
@@ -10759,6 +12292,14 @@ type Organization struct {
 
 // OrganizationCountry defines model for Organization.Country.
 type OrganizationCountry string
+
+// OrganizationProrationBehavior1 defines model for Organization.ProrationBehavior.1.
+type OrganizationProrationBehavior1 string
+
+// Organization_ProrationBehavior Proration behavior applied when customer updates their subscription from the portal.
+type Organization_ProrationBehavior struct {
+	union json.RawMessage
+}
 
 // OrganizationAvatarFileCreate Schema to create a file to be used as an organization avatar.
 type OrganizationAvatarFileCreate struct {
@@ -10842,8 +12383,11 @@ type OrganizationCreate struct {
 	AvatarUrl *string `json:"avatar_url,omitempty"`
 
 	// Country Two-letter country code (ISO 3166-1 alpha-2).
-	Country                *OrganizationCreateCountry          `json:"country,omitempty"`
-	CustomerEmailSettings  *OrganizationCustomerEmailSettings  `json:"customer_email_settings,omitempty"`
+	Country               *OrganizationCreateCountry         `json:"country,omitempty"`
+	CustomerEmailSettings *OrganizationCustomerEmailSettings `json:"customer_email_settings,omitempty"`
+
+	// CustomerInvoicePrefix Prefix of customer invoice numbers. Defaults to the slug, or to the start of the organization ID. Only a platform can set it.
+	CustomerInvoicePrefix  *string                             `json:"customer_invoice_prefix,omitempty"`
 	CustomerPortalSettings *OrganizationCustomerPortalSettings `json:"customer_portal_settings,omitempty"`
 
 	// DefaultPresentmentCurrency Default presentment currency for the organization
@@ -10853,21 +12397,22 @@ type OrganizationCreate struct {
 	DefaultTaxBehavior *TaxBehaviorOption `json:"default_tax_behavior,omitempty"`
 
 	// Details Additional, private, business details Polar needs about active organizations for compliance (KYC).
-	Details *OrganizationDetails `json:"details,omitempty"`
+	Details *OrganizationDetailsInput `json:"details,omitempty"`
 
 	// Email Public support email.
-	Email           *openapi_types.Email               `json:"email,omitempty"`
+	Email *openapi_types.Email `json:"email,omitempty"`
+
+	// ExternalId ID of the organization in the platform's system. Only a platform can set it.
+	ExternalId      *string                            `json:"external_id,omitempty"`
 	FeatureSettings *OrganizationFeatureSettingsUpdate `json:"feature_settings,omitempty"`
 	LegalEntity     *struct {
 		union json.RawMessage
 	} `json:"legal_entity,omitempty"`
 	Name string `json:"name"`
-	Slug string `json:"slug"`
 
-	// Socials Link to social profiles.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Socials              *[]OrganizationSocialLink         `json:"socials,omitempty"`
-	SubscriptionSettings *OrganizationSubscriptionSettings `json:"subscription_settings,omitempty"`
+	// Slug Required, except for an organization created by a platform.
+	Slug                 *string                                `json:"slug,omitempty"`
+	SubscriptionSettings *OrganizationSubscriptionSettingsInput `json:"subscription_settings,omitempty"`
 
 	// Website Official website of the organization.
 	Website *string `json:"website,omitempty"`
@@ -10901,28 +12446,8 @@ type OrganizationCustomerPortalSettings struct {
 	Usage        CustomerPortalUsageSettings        `json:"usage"`
 }
 
-// OrganizationDetails defines model for OrganizationDetails.
-type OrganizationDetails struct {
-	// About Brief information about you and your business.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	About *string `json:"about,omitempty"`
-
-	// CustomerAcquisition Main customer acquisition channels.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	CustomerAcquisition *[]string `json:"customer_acquisition,omitempty"`
-
-	// FutureAnnualRevenue Estimated revenue in the next 12 months
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	FutureAnnualRevenue *int `json:"future_annual_revenue,omitempty"`
-
-	// IntendedUse How the organization will integrate and use Polar.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	IntendedUse *string `json:"intended_use,omitempty"`
-
-	// PreviousAnnualRevenue Revenue from last year if applicable.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	PreviousAnnualRevenue *int `json:"previous_annual_revenue,omitempty"`
-
+// OrganizationDetailsInput defines model for OrganizationDetailsInput.
+type OrganizationDetailsInput struct {
 	// PricingModels Pricing models used by the organization.
 	PricingModels *[]string `json:"pricing_models,omitempty"`
 
@@ -10936,11 +12461,11 @@ type OrganizationDetails struct {
 	Switching *bool `json:"switching,omitempty"`
 
 	// SwitchingFrom Which platform the organization is migrating from.
-	SwitchingFrom *OrganizationDetailsSwitchingFrom `json:"switching_from,omitempty"`
+	SwitchingFrom *OrganizationDetailsInputSwitchingFrom `json:"switching_from,omitempty"`
 }
 
-// OrganizationDetailsSwitchingFrom defines model for OrganizationDetails.SwitchingFrom.
-type OrganizationDetailsSwitchingFrom string
+// OrganizationDetailsInputSwitchingFrom defines model for OrganizationDetailsInput.SwitchingFrom.
+type OrganizationDetailsInputSwitchingFrom string
 
 // OrganizationDisputeSettings `auto_accept_below_amount` is in Polar's settlement currency (USD).
 type OrganizationDisputeSettings struct {
@@ -10953,31 +12478,117 @@ type OrganizationDisputeSettingsUpdate struct {
 	AutoAcceptBelowAmount *int `json:"auto_accept_below_amount,omitempty"`
 }
 
+// OrganizationDomain defines model for OrganizationDomain.
+type OrganizationDomain struct {
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Domain Domain name.
+	Domain string `json:"domain"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// VerificationRecordName Name of the DNS TXT record that proves ownership.
+	VerificationRecordName string `json:"verification_record_name"`
+
+	// VerificationRecordValue Value of the DNS TXT record that proves ownership.
+	VerificationRecordValue *string `json:"verification_record_value"`
+
+	// VerifiedAt When Polar verified the domain. `null` while pending.
+	VerifiedAt *time.Time `json:"verified_at"`
+}
+
+// OrganizationDomainAlreadyExists defines model for OrganizationDomainAlreadyExists.
+type OrganizationDomainAlreadyExists struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: OrganizationDomainAlreadyExists
+	Error OrganizationDomainAlreadyExistsError `json:"error"`
+}
+
+// OrganizationDomainAlreadyExistsError Examples: OrganizationDomainAlreadyExists
+type OrganizationDomainAlreadyExistsError string
+
+// OrganizationDomainCreate defines model for OrganizationDomainCreate.
+type OrganizationDomainCreate struct {
+	// Domain Domain name, without scheme or path.
+	//
+	// Examples: example.com
+	Domain string `json:"domain"`
+}
+
+// OrganizationDomainRequiredBySSO defines model for OrganizationDomainRequiredBySSO.
+type OrganizationDomainRequiredBySSO struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: OrganizationDomainRequiredBySSO
+	Error OrganizationDomainRequiredBySSOError `json:"error"`
+}
+
+// OrganizationDomainRequiredBySSOError Examples: OrganizationDomainRequiredBySSO
+type OrganizationDomainRequiredBySSOError string
+
+// OrganizationDomainVerificationFailed defines model for OrganizationDomainVerificationFailed.
+type OrganizationDomainVerificationFailed struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: OrganizationDomainVerificationFailed
+	Error OrganizationDomainVerificationFailedError `json:"error"`
+}
+
+// OrganizationDomainVerificationFailedError Examples: OrganizationDomainVerificationFailed
+type OrganizationDomainVerificationFailedError string
+
+// OrganizationDomainVerifiedElsewhere defines model for OrganizationDomainVerifiedElsewhere.
+type OrganizationDomainVerifiedElsewhere struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: OrganizationDomainVerifiedElsewhere
+	Error OrganizationDomainVerifiedElsewhereError `json:"error"`
+}
+
+// OrganizationDomainVerifiedElsewhereError Examples: OrganizationDomainVerifiedElsewhere
+type OrganizationDomainVerifiedElsewhereError string
+
+// OrganizationEmbedHosts defines model for OrganizationEmbedHosts.
+type OrganizationEmbedHosts struct {
+	// Hosts Hosts allowed to embed this organization's checkout. An entry is a host and an optional port, without a scheme: HTTPS is always allowed, and HTTP too for local hosts , `localhost`, any `.localhost` or `.local` name, and loopback or private addresses. `*.example.com` matches any subdomain, but not `example.com` itself. An app origin such as `chrome-extension://abcdef` carries its scheme, having no host to match on.
+	Hosts []string `json:"hosts"`
+}
+
+// OrganizationEmbedHostsAdd defines model for OrganizationEmbedHostsAdd.
+type OrganizationEmbedHostsAdd struct {
+	// Hosts Hosts allowed to embed this organization's checkout. An entry is a host and an optional port, without a scheme: HTTPS is always allowed, and HTTP too for local hosts , `localhost`, any `.localhost` or `.local` name, and loopback or private addresses. `*.example.com` matches any subdomain, but not `example.com` itself. An app origin such as `chrome-extension://abcdef` carries its scheme, having no host to match on.
+	//
+	// Examples: ["example.com","*.example.com","localhost:3000"]
+	Hosts []string `json:"hosts"`
+}
+
 // OrganizationFeatureSettings defines model for OrganizationFeatureSettings.
 type OrganizationFeatureSettings struct {
+	// CatalogVersioningEnabled If changes to this organization's products, benefits and meters create new versions, published as catalogs. Config as code implies it.
+	CatalogVersioningEnabled *bool `json:"catalog_versioning_enabled,omitempty"`
+
 	// CheckoutLocalizationEnabled If this organization has checkout localization enabled
 	CheckoutLocalizationEnabled *bool `json:"checkout_localization_enabled,omitempty"`
 
-	// CompassEnabled If this organization has the split product navigation (Billing / Compass / Customers) enabled in the dashboard
-	CompassEnabled *bool `json:"compass_enabled,omitempty"`
+	// ConfigAsCodeEnabled If this organization can manage its configuration from a declarative config document.
+	ConfigAsCodeEnabled *bool `json:"config_as_code_enabled,omitempty"`
 
-	// DisputeAutoAcceptEnabled If this organization can set a threshold below which Polar concedes disputes on its behalf. Requires `disputes_enabled`.
+	// DisputeAutoAcceptEnabled If this organization can set a threshold below which Polar concedes disputes on its behalf.
 	DisputeAutoAcceptEnabled *bool `json:"dispute_auto_accept_enabled,omitempty"`
-
-	// DisputesEnabled If this organization has the disputes dashboard enabled
-	DisputesEnabled *bool `json:"disputes_enabled,omitempty"`
 
 	// IssueFundingEnabled If this organization has issue funding enabled
 	IssueFundingEnabled *bool `json:"issue_funding_enabled,omitempty"`
 
-	// MemberModelEnabled If this organization has the Member model enabled
-	MemberModelEnabled *bool `json:"member_model_enabled,omitempty"`
-
 	// MerchantMigrationEnabled If this organization can migrate its billing from another provider (e.g. Stripe) to Polar.
 	MerchantMigrationEnabled *bool `json:"merchant_migration_enabled,omitempty"`
-
-	// MeterCyclingEnabled If this organization can set a separate meter cycle on recurring products (a meter interval independent of the billing interval).
-	MeterCyclingEnabled *bool `json:"meter_cycling_enabled,omitempty"`
 
 	// OffSessionChargesEnabled If this organization can create and finalize draft orders via the API (off-session charges against a saved payment method).
 	OffSessionChargesEnabled *bool `json:"off_session_charges_enabled,omitempty"`
@@ -10988,6 +12599,9 @@ type OrganizationFeatureSettings struct {
 	// PreviewAccessEnabled If this organization has preview access to new features enabled
 	PreviewAccessEnabled *bool `json:"preview_access_enabled,omitempty"`
 
+	// ReducerUniqueMetersEnabled If this organization can use unique aggregation meters with reducer billing.
+	ReducerUniqueMetersEnabled *bool `json:"reducer_unique_meters_enabled,omitempty"`
+
 	// ResetProrationBehaviorEnabled If this organization has access to reset proration behavior.
 	ResetProrationBehaviorEnabled *bool `json:"reset_proration_behavior_enabled,omitempty"`
 
@@ -10996,9 +12610,6 @@ type OrganizationFeatureSettings struct {
 
 	// SsoEnabled If this organization has single sign-on configuration enabled
 	SsoEnabled *bool `json:"sso_enabled,omitempty"`
-
-	// WalletsEnabled If this organization has Wallets enabled
-	WalletsEnabled *bool `json:"wallets_enabled,omitempty"`
 }
 
 // OrganizationFeatureSettingsUpdate Feature settings that organizations can update themselves.
@@ -11008,9 +12619,6 @@ type OrganizationFeatureSettings struct {
 type OrganizationFeatureSettingsUpdate struct {
 	// CheckoutLocalizationEnabled If this organization has checkout localization enabled
 	CheckoutLocalizationEnabled *bool `json:"checkout_localization_enabled,omitempty"`
-
-	// MemberModelEnabled If this organization has the Member model enabled
-	MemberModelEnabled *bool `json:"member_model_enabled,omitempty"`
 
 	// OverviewMetrics Ordered list of metric slugs shown on the dashboard overview.
 	OverviewMetrics *[]string `json:"overview_metrics,omitempty"`
@@ -11037,23 +12645,17 @@ type OrganizationNotReadyForPaymentsError string
 
 // OrganizationNotificationSettings defines model for OrganizationNotificationSettings.
 type OrganizationNotificationSettings struct {
-	ChargebackPrevention bool `json:"chargeback_prevention"`
-	NewOrder             bool `json:"new_order"`
-	NewSubscription      bool `json:"new_subscription"`
-	SubscriptionRenewal  bool `json:"subscription_renewal"`
+	ChargebackPrevention     bool  `json:"chargeback_prevention"`
+	ExcludeFreeProducts      *bool `json:"exclude_free_products,omitempty"`
+	NewOrder                 bool  `json:"new_order"`
+	NewSubscription          bool  `json:"new_subscription"`
+	NewTrial                 *bool `json:"new_trial,omitempty"`
+	SubscriptionCancellation *bool `json:"subscription_cancellation,omitempty"`
+	SubscriptionRenewal      bool  `json:"subscription_renewal"`
 }
 
-// OrganizationSocialLink defines model for OrganizationSocialLink.
-type OrganizationSocialLink struct {
-	// Platform The social platform of the URL
-	Platform OrganizationSocialPlatforms `json:"platform"`
-
-	// Url The URL to the organization profile
-	Url string `json:"url"`
-}
-
-// OrganizationSocialPlatforms defines model for OrganizationSocialPlatforms.
-type OrganizationSocialPlatforms string
+// OrganizationPaymentUnavailableReason defines model for OrganizationPaymentUnavailableReason.
+type OrganizationPaymentUnavailableReason string
 
 // OrganizationSortProperty defines model for OrganizationSortProperty.
 type OrganizationSortProperty string
@@ -11061,17 +12663,47 @@ type OrganizationSortProperty string
 // OrganizationStatus defines model for OrganizationStatus.
 type OrganizationStatus string
 
-// OrganizationSubscriptionSettings defines model for OrganizationSubscriptionSettings.
-type OrganizationSubscriptionSettings struct {
-	AllowCustomerUpdates         bool                                              `json:"allow_customer_updates"`
-	AllowMultipleSubscriptions   bool                                              `json:"allow_multiple_subscriptions"`
-	BenefitRevocationGracePeriod int                                               `json:"benefit_revocation_grace_period"`
-	PreventTrialAbuse            bool                                              `json:"prevent_trial_abuse"`
-	ProrationBehavior            OrganizationSubscriptionSettingsProrationBehavior `json:"proration_behavior"`
+// OrganizationSubscriptionSettingsInput defines model for OrganizationSubscriptionSettings-Input.
+type OrganizationSubscriptionSettingsInput struct {
+	AllowCustomerUpdates         bool                                                    `json:"allow_customer_updates"`
+	AllowMultipleSubscriptions   bool                                                    `json:"allow_multiple_subscriptions"`
+	BenefitRevocationGracePeriod int                                                     `json:"benefit_revocation_grace_period"`
+	PreventTrialAbuse            bool                                                    `json:"prevent_trial_abuse"`
+	ProrationBehavior            OrganizationSubscriptionSettingsInput_ProrationBehavior `json:"proration_behavior"`
+	TrialEndedReactivationPeriod *int                                                    `json:"trial_ended_reactivation_period,omitempty"`
 }
 
-// OrganizationSubscriptionSettingsProrationBehavior defines model for OrganizationSubscriptionSettings.ProrationBehavior.
-type OrganizationSubscriptionSettingsProrationBehavior string
+// OrganizationSubscriptionSettingsInputProrationBehavior0 defines model for OrganizationSubscriptionSettingsInput.ProrationBehavior.0.
+type OrganizationSubscriptionSettingsInputProrationBehavior0 string
+
+// OrganizationSubscriptionSettingsInputProrationBehavior1 defines model for OrganizationSubscriptionSettingsInput.ProrationBehavior.1.
+type OrganizationSubscriptionSettingsInputProrationBehavior1 string
+
+// OrganizationSubscriptionSettingsInput_ProrationBehavior defines model for OrganizationSubscriptionSettingsInput.ProrationBehavior.
+type OrganizationSubscriptionSettingsInput_ProrationBehavior struct {
+	union json.RawMessage
+}
+
+// OrganizationSubscriptionSettingsOutput defines model for OrganizationSubscriptionSettings-Output.
+type OrganizationSubscriptionSettingsOutput struct {
+	AllowCustomerUpdates         bool                                                     `json:"allow_customer_updates"`
+	AllowMultipleSubscriptions   bool                                                     `json:"allow_multiple_subscriptions"`
+	BenefitRevocationGracePeriod int                                                      `json:"benefit_revocation_grace_period"`
+	PreventTrialAbuse            bool                                                     `json:"prevent_trial_abuse"`
+	ProrationBehavior            OrganizationSubscriptionSettingsOutput_ProrationBehavior `json:"proration_behavior"`
+	TrialEndedReactivationPeriod int                                                      `json:"trial_ended_reactivation_period"`
+}
+
+// OrganizationSubscriptionSettingsOutputProrationBehavior0 defines model for OrganizationSubscriptionSettingsOutput.ProrationBehavior.0.
+type OrganizationSubscriptionSettingsOutputProrationBehavior0 string
+
+// OrganizationSubscriptionSettingsOutputProrationBehavior1 defines model for OrganizationSubscriptionSettingsOutput.ProrationBehavior.1.
+type OrganizationSubscriptionSettingsOutputProrationBehavior1 string
+
+// OrganizationSubscriptionSettingsOutput_ProrationBehavior defines model for OrganizationSubscriptionSettingsOutput.ProrationBehavior.
+type OrganizationSubscriptionSettingsOutput_ProrationBehavior struct {
+	union json.RawMessage
+}
 
 // OrganizationUpdate defines model for OrganizationUpdate.
 type OrganizationUpdate struct {
@@ -11089,22 +12721,22 @@ type OrganizationUpdate struct {
 	DefaultTaxBehavior *TaxBehaviorOption `json:"default_tax_behavior,omitempty"`
 
 	// Details Additional, private, business details Polar needs about active organizations for compliance (KYC).
-	Details         *OrganizationDetails               `json:"details,omitempty"`
+	Details         *OrganizationDetailsInput          `json:"details,omitempty"`
 	DisputeSettings *OrganizationDisputeSettingsUpdate `json:"dispute_settings,omitempty"`
 
 	// Email Public support email.
-	Email           *openapi_types.Email               `json:"email,omitempty"`
-	EmbedHosts      *[]string                          `json:"embed_hosts,omitempty"`
+	Email *openapi_types.Email `json:"email,omitempty"`
+
+	// FeatureSettings Feature settings that organizations can update themselves.
+	//
+	// Other feature settings are managed by Polar staff: they're ignored if
+	// provided and keep their current value.
 	FeatureSettings *OrganizationFeatureSettingsUpdate `json:"feature_settings,omitempty"`
 	Name            *string                            `json:"name,omitempty"`
 
-	// Socials Links to social profiles.
-	// Deprecated: this property has been marked as deprecated upstream, but no `x-deprecated-reason` was set
-	Socials *[]OrganizationSocialLink `json:"socials,omitempty"`
-
 	// SsoEnforced Whether members must access this organization through its SSO connection. Turning this on requires an active SSO session for this organization and at least one enabled SSO connection.
-	SsoEnforced          *bool                             `json:"sso_enforced,omitempty"`
-	SubscriptionSettings *OrganizationSubscriptionSettings `json:"subscription_settings,omitempty"`
+	SsoEnforced          *bool                                  `json:"sso_enforced,omitempty"`
+	SubscriptionSettings *OrganizationSubscriptionSettingsInput `json:"subscription_settings,omitempty"`
 
 	// Website Official website of the organization.
 	Website *string `json:"website,omitempty"`
@@ -11145,6 +12777,17 @@ type PaymentActionRequired struct {
 
 // PaymentActionRequiredError Examples: PaymentActionRequired
 type PaymentActionRequiredError string
+
+// PaymentAlreadyInProgress defines model for PaymentAlreadyInProgress.
+type PaymentAlreadyInProgress struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: PaymentAlreadyInProgress
+	Error PaymentAlreadyInProgressError `json:"error"`
+}
+
+// PaymentAlreadyInProgressError Examples: PaymentAlreadyInProgress
+type PaymentAlreadyInProgressError string
 
 // PaymentError defines model for PaymentError.
 type PaymentError struct {
@@ -11294,6 +12937,18 @@ type PaymentNotReadyError string
 // PaymentProcessor defines model for PaymentProcessor.
 type PaymentProcessor string
 
+// PaymentRecoveryOrder Unpaid order details available with a payment recovery token.
+type PaymentRecoveryOrder struct {
+	Currency                 string                   `json:"currency"`
+	DueAmount                int                      `json:"due_amount"`
+	PaymentProcessorMetadata map[string]string        `json:"payment_processor_metadata"`
+	Status                   OrderStatus              `json:"status"`
+	Type                     PaymentRecoveryOrderType `json:"type"`
+}
+
+// PaymentRecoveryOrderType defines model for PaymentRecoveryOrder.Type.
+type PaymentRecoveryOrderType string
+
 // PaymentSortProperty defines model for PaymentSortProperty.
 type PaymentSortProperty string
 
@@ -11310,10 +12965,19 @@ type PendingSubscriptionUpdate struct {
 	// Examples: 2026-01-01T00:00:00.000000Z
 	AppliesAt time.Time `json:"applies_at"`
 
+	// CatalogMigrationId ID of the catalog migration that scheduled this update. `null` if the update wasn't scheduled by a catalog migration.
+	CatalogMigrationId *string `json:"catalog_migration_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
 	CreatedAt time.Time `json:"created_at"`
+
+	// DiscountId ID of the new discount to apply to the subscription. If `null`, the subscription keeps its current discount.
+	DiscountId *string `json:"discount_id"`
+
+	// DiscountUnset Whether the subscription's current discount will be removed.
+	DiscountUnset bool `json:"discount_unset"`
 
 	// Id The ID of the object.
 	Id string `json:"id"`
@@ -11330,6 +12994,114 @@ type PendingSubscriptionUpdate struct {
 	// Units Number of units to apply to the subscription. If `null`, the number of units won't be changed.
 	Units *int `json:"units"`
 }
+
+// PlatformWebhookEndpoint defines model for PlatformWebhookEndpoint.
+type PlatformWebhookEndpoint struct {
+	// ApiVersion The API version used for event payloads.
+	ApiVersion string `json:"api_version"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Enabled Whether the endpoint receives events.
+	Enabled bool `json:"enabled"`
+
+	// Events The events that will trigger the webhook.
+	Events []WebhookEventType            `json:"events"`
+	Format PlatformWebhookEndpointFormat `json:"format"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// Name The name of the endpoint.
+	Name *string `json:"name"`
+
+	// PlatformId The platform that owns the endpoint.
+	PlatformId string `json:"platform_id"`
+
+	// Url The URL where the webhook events will be sent.
+	Url string `json:"url"`
+}
+
+// PlatformWebhookEndpointFormat defines model for PlatformWebhookEndpoint.Format.
+type PlatformWebhookEndpointFormat string
+
+// PlatformWebhookEndpointCreate defines model for PlatformWebhookEndpointCreate.
+type PlatformWebhookEndpointCreate struct {
+	// Events The events that will trigger the webhook.
+	Events []WebhookEventType                   `json:"events"`
+	Format *PlatformWebhookEndpointCreateFormat `json:"format,omitempty"`
+
+	// Name A name for the endpoint.
+	Name *string `json:"name,omitempty"`
+
+	// Url The URL where the webhook events will be sent.
+	Url string `json:"url"`
+}
+
+// PlatformWebhookEndpointCreateFormat defines model for PlatformWebhookEndpointCreate.Format.
+type PlatformWebhookEndpointCreateFormat string
+
+// PlatformWebhookEndpointUpdate defines model for PlatformWebhookEndpointUpdate.
+type PlatformWebhookEndpointUpdate struct {
+	// Enabled Whether the endpoint receives events.
+	Enabled *bool `json:"enabled,omitempty"`
+
+	// Events The events that will trigger the webhook.
+	Events *[]WebhookEventType `json:"events,omitempty"`
+
+	// Name Set to null to clear the name.
+	Name *string `json:"name,omitempty"`
+
+	// Url The URL where the webhook events will be sent.
+	Url *string `json:"url,omitempty"`
+}
+
+// PlatformWebhookEndpointWithSecret defines model for PlatformWebhookEndpointWithSecret.
+type PlatformWebhookEndpointWithSecret struct {
+	// ApiVersion The API version used for event payloads.
+	ApiVersion string `json:"api_version"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Enabled Whether the endpoint receives events.
+	Enabled bool `json:"enabled"`
+
+	// Events The events that will trigger the webhook.
+	Events []WebhookEventType                      `json:"events"`
+	Format PlatformWebhookEndpointWithSecretFormat `json:"format"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// Name The name of the endpoint.
+	Name *string `json:"name"`
+
+	// PlatformId The platform that owns the endpoint.
+	PlatformId string `json:"platform_id"`
+
+	// Secret The secret used to sign the webhook events.
+	//
+	// Examples: whsec_ovyN6cPrTv56AApvzCaJno08SSmGJmgbWilb33N2JuK
+	Secret string `json:"secret"`
+
+	// Url The URL where the webhook events will be sent.
+	Url string `json:"url"`
+}
+
+// PlatformWebhookEndpointWithSecretFormat defines model for PlatformWebhookEndpointWithSecret.Format.
+type PlatformWebhookEndpointWithSecretFormat string
 
 // PortalAuthenticatedUser Information about the authenticated portal user.
 type PortalAuthenticatedUser struct {
@@ -11363,6 +13135,9 @@ type Product struct {
 	// Benefits List of benefits granted by the product.
 	Benefits []Benefit `json:"benefits"`
 
+	// CatalogId ID of the catalog that introduced this version of the product. None for products not managed by declarative config.
+	CatalogId *string `json:"catalog_id"`
+
 	// CreatedAt Creation timestamp of the object.
 	//
 	// Examples: 2026-01-01T00:00:00.000000Z
@@ -11371,11 +13146,19 @@ type Product struct {
 	// Description The description of the product.
 	Description *string `json:"description"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Id The ID of the object.
 	Id string `json:"id"`
 
 	// IsArchived Whether the product is archived and no longer available.
 	IsArchived bool `json:"is_archived"`
+
+	// IsCurrent Whether this is the current version of the product.
+	IsCurrent bool `json:"is_current"`
 
 	// IsDeletable Whether the product can be permanently deleted. Products referenced by an order, subscription, trial or discount cannot be deleted.
 	IsDeletable bool `json:"is_deletable"`
@@ -11417,6 +13200,9 @@ type Product struct {
 	// TrialIntervalCount The number of interval units for the trial period.
 	TrialIntervalCount *int `json:"trial_interval_count"`
 
+	// TrialPaymentSetupRequired Whether customers must provide a payment method to start a trial. If `false`, customers can start a trial without entering payment details.
+	TrialPaymentSetupRequired bool `json:"trial_payment_setup_required"`
+
 	// Visibility The visibility of the product.
 	Visibility ProductVisibility `json:"visibility"`
 }
@@ -11447,6 +13233,11 @@ type ProductCreateOneTime struct {
 
 	// Description The description of the product.
 	Description *string `json:"description,omitempty"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// Medias List of file IDs. Each one must be on the same organization as the product, of type `product_media` and correctly uploaded.
 	Medias *[]string `json:"medias,omitempty"`
@@ -11513,6 +13304,11 @@ type ProductCreateRecurring struct {
 	// Description The description of the product.
 	Description *string `json:"description,omitempty"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
+
 	// Medias List of file IDs. Each one must be on the same organization as the product, of type `product_media` and correctly uploaded.
 	Medias *[]string `json:"medias,omitempty"`
 
@@ -11555,6 +13351,9 @@ type ProductCreateRecurring struct {
 
 	// TrialIntervalCount The number of interval units for the trial period.
 	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
+
+	// TrialPaymentSetupRequired Whether customers must provide a payment method to start a trial. If `false`, customers can start a trial without entering payment details.
+	TrialPaymentSetupRequired *bool `json:"trial_payment_setup_required,omitempty"`
 
 	// Visibility The visibility of the product.
 	Visibility *ProductVisibility `json:"visibility,omitempty"`
@@ -12345,6 +14144,12 @@ type ProductPriceSeatBased struct {
 	// IsArchived Whether the price is archived and no longer available.
 	IsArchived bool `json:"is_archived"`
 
+	// MaximumUnits The maximum purchasable seat quantity, from the last tier's bound. `null` for unlimited.
+	MaximumUnits *int `json:"maximum_units,omitempty"`
+
+	// MinimumUnits The minimum purchasable seat quantity (inclusive).
+	MinimumUnits *int `json:"minimum_units"`
+
 	// ModifiedAt Last modification timestamp of the object.
 	ModifiedAt *time.Time `json:"modified_at"`
 
@@ -12354,14 +14159,14 @@ type ProductPriceSeatBased struct {
 	// ProductId The ID of the product owning the price.
 	ProductId string `json:"product_id"`
 
-	// SeatTiers Tiered pricing based on seat quantity
-	SeatTiers ProductPriceSeatTiersOutput `json:"seat_tiers"`
-
 	// Source The source of the price . `catalog` is a predefined price, while `ad_hoc` is a price created dynamically on a Checkout session.
 	Source ProductPriceSource `json:"source"`
 
 	// TaxBehavior The tax behavior of the price. If null, it defaults to the organization's default tax behavior.
 	TaxBehavior *TaxBehaviorOption `json:"tax_behavior"`
+
+	// Tiers Tiered pricing based on the purchased seat quantity.
+	Tiers Tiers `json:"tiers"`
 }
 
 // ProductPriceSeatBasedAmountType defines model for ProductPriceSeatBased.AmountType.
@@ -12371,68 +14176,24 @@ type ProductPriceSeatBasedAmountType string
 type ProductPriceSeatBasedCreate struct {
 	AmountType ProductPriceSeatBasedCreateAmountType `json:"amount_type"`
 
+	// MinimumUnits The minimum purchasable seat quantity (inclusive). Defaults to 1 when not set.
+	MinimumUnits *int `json:"minimum_units,omitempty"`
+
 	// PriceCurrency The currency in which the customer will be charged.
 	PriceCurrency *PresentmentCurrency `json:"price_currency,omitempty"`
 
-	// SeatTiers Tiered pricing based on seat quantity
-	SeatTiers ProductPriceSeatTiersInput `json:"seat_tiers"`
-
 	// TaxBehavior The tax behavior of the price. If not set, it will default to the organization's default tax behavior.
 	TaxBehavior *TaxBehaviorOption `json:"tax_behavior,omitempty"`
+
+	// Tiers Tiered pricing based on the purchased seat quantity.
+	Tiers TiersInput `json:"tiers"`
 }
 
 // ProductPriceSeatBasedCreateAmountType defines model for ProductPriceSeatBasedCreate.AmountType.
 type ProductPriceSeatBasedCreateAmountType string
 
-// ProductPriceSeatTier A pricing tier for seat-based pricing.
-type ProductPriceSeatTier struct {
-	// MaxSeats Maximum number of seats (inclusive). None for unlimited.
-	MaxSeats *int `json:"max_seats,omitempty"`
-
-	// MinSeats Minimum number of seats (inclusive)
-	MinSeats int `json:"min_seats"`
-
-	// PricePerSeat Price per seat in cents for this tier
-	PricePerSeat int `json:"price_per_seat"`
-}
-
-// ProductPriceSeatTiersInput List of pricing tiers for seat-based pricing.
-//
-// The minimum and maximum seat limits are derived from the tiers:
-// - minimum_seats = first tier's min_seats
-// - maximum_seats = last tier's max_seats (None for unlimited)
-type ProductPriceSeatTiersInput struct {
-	// SeatTierType How tiers are applied. 'volume' prices all seats at the matching tier's rate. 'graduated' prices each tier's range independently.
-	SeatTierType *SeatTierType `json:"seat_tier_type,omitempty"`
-
-	// Tiers List of pricing tiers
-	Tiers []ProductPriceSeatTier `json:"tiers"`
-}
-
-// ProductPriceSeatTiersOutput List of pricing tiers for seat-based pricing.
-//
-// The minimum and maximum seat limits are derived from the tiers:
-// - minimum_seats = first tier's min_seats
-// - maximum_seats = last tier's max_seats (None for unlimited)
-type ProductPriceSeatTiersOutput struct {
-	// MaximumSeats Maximum number of seats allowed for purchase, derived from last tier. None for unlimited.
-	MaximumSeats *int `json:"maximum_seats,omitempty"`
-
-	// MinimumSeats Minimum number of seats required for purchase, derived from first tier.
-	MinimumSeats *int `json:"minimum_seats,omitempty"`
-
-	// SeatTierType How tiers are applied. 'volume' prices all seats at the matching tier's rate. 'graduated' prices each tier's range independently.
-	SeatTierType *SeatTierType `json:"seat_tier_type,omitempty"`
-
-	// Tiers List of pricing tiers
-	Tiers []ProductPriceSeatTier `json:"tiers"`
-}
-
 // ProductPriceSource defines model for ProductPriceSource.
 type ProductPriceSource string
-
-// ProductPriceType defines model for ProductPriceType.
-type ProductPriceType string
 
 // ProductPriceUnitBased A unit-based price for a product: the buyer picks a quantity of units,
 // pays for it up-front. On subscriptions, quantity changes are prorated.
@@ -12510,10 +14271,16 @@ type ProductSortProperty string
 
 // ProductUpdate Schema to update a product.
 type ProductUpdate struct {
+	// AttachedCustomFields List of custom fields to attach.
 	AttachedCustomFields *[]AttachedCustomFieldCreate `json:"attached_custom_fields,omitempty"`
 
 	// Description The description of the product.
 	Description *string `json:"description,omitempty"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource. It must start with a letter or digit and contain only letters, digits, `_`, `-`, `.` and `:`.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id,omitempty"`
 
 	// IsArchived Whether the product is archived. If `true`, the product won't be available for purchase anymore. Existing customers will still have access to their benefits, and subscriptions will continue normally.
 	IsArchived *bool `json:"is_archived,omitempty"`
@@ -12533,22 +14300,21 @@ type ProductUpdate struct {
 	//
 	// You can store up to **50 key-value pairs**.
 	Metadata *map[string]ProductUpdate_Metadata_AdditionalProperties `json:"metadata,omitempty"`
-	Name     *string                                                 `json:"name,omitempty"`
+
+	// Name The name of the product.
+	Name *string `json:"name,omitempty"`
 
 	// Prices List of available prices for this product. If you want to keep existing prices, include them in the list as an `ExistingProductPrice` object.
 	Prices *[]ProductUpdate_Prices_Item `json:"prices,omitempty"`
-
-	// RecurringInterval The recurring interval of the product. If `None`, the product is a one-time purchase. **Can only be set on legacy recurring products. Once set, it can't be changed.**
-	RecurringInterval *RecurringInterval `json:"recurring_interval,omitempty"`
-
-	// RecurringIntervalCount Number of interval units of the subscription. If this is set to 1 the charge will happen every interval (e.g. every month), if set to 2 it will be every other month, and so on. Once set, it can't be changed.**
-	RecurringIntervalCount *int `json:"recurring_interval_count,omitempty"`
 
 	// TrialInterval The interval unit for the trial period.
 	TrialInterval *TrialInterval `json:"trial_interval,omitempty"`
 
 	// TrialIntervalCount The number of interval units for the trial period.
 	TrialIntervalCount *int `json:"trial_interval_count,omitempty"`
+
+	// TrialPaymentSetupRequired Whether customers must provide a payment method to start a trial. If `false`, customers can start a trial without entering payment details.
+	TrialPaymentSetupRequired *bool `json:"trial_payment_setup_required,omitempty"`
 
 	// Visibility The visibility of the product.
 	Visibility *ProductVisibility `json:"visibility,omitempty"`
@@ -12920,6 +14686,17 @@ type SSOEnforcementRequiresConnection struct {
 // SSOEnforcementRequiresConnectionError Examples: SSOEnforcementRequiresConnection
 type SSOEnforcementRequiresConnectionError string
 
+// SSORequiresVerifiedDomain defines model for SSORequiresVerifiedDomain.
+type SSORequiresVerifiedDomain struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: SSORequiresVerifiedDomain
+	Error SSORequiresVerifiedDomainError `json:"error"`
+}
+
+// SSORequiresVerifiedDomainError Examples: SSORequiresVerifiedDomain
+type SSORequiresVerifiedDomainError string
+
 // Scope defines model for Scope.
 type Scope string
 
@@ -12969,10 +14746,10 @@ type SeatClaimInfo struct {
 	CustomerEmail string `json:"customer_email"`
 
 	// OrganizationName Name of the organization
-	OrganizationName string `json:"organization_name"`
+	OrganizationName *string `json:"organization_name"`
 
 	// OrganizationSlug Slug of the organization
-	OrganizationSlug string `json:"organization_slug"`
+	OrganizationSlug *string `json:"organization_slug"`
 
 	// ProductId ID of the product
 	ProductId openapi_types.UUID `json:"product_id"`
@@ -12983,9 +14760,6 @@ type SeatClaimInfo struct {
 
 // SeatStatus defines model for SeatStatus.
 type SeatStatus string
-
-// SeatTierType defines model for SeatTierType.
-type SeatTierType string
 
 // SeatsList defines model for SeatsList.
 type SeatsList struct {
@@ -12998,6 +14772,17 @@ type SeatsList struct {
 	// TotalSeats Total number of seats for the subscription
 	TotalSeats int `json:"total_seats"`
 }
+
+// SharedPaymentTokenError defines model for SharedPaymentTokenError.
+type SharedPaymentTokenError struct {
+	Detail string `json:"detail"`
+
+	// Error Examples: SharedPaymentTokenError
+	Error SharedPaymentTokenErrorError `json:"error"`
+}
+
+// SharedPaymentTokenErrorError Examples: SharedPaymentTokenError
+type SharedPaymentTokenErrorError string
 
 // SubType defines model for SubType.
 type SubType string
@@ -13109,7 +14894,9 @@ type Subscription struct {
 	Seats *int `json:"seats,omitempty"`
 
 	// StartedAt The timestamp when the subscription started.
-	StartedAt *time.Time `json:"started_at"`
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	StartedAt time.Time `json:"started_at"`
 
 	// Status The status of the subscription.
 	//
@@ -13316,7 +15103,10 @@ type SubscriptionCanceledMetadata struct {
 
 // SubscriptionCreateCustomer Create a subscription for an existing customer.
 type SubscriptionCreateCustomer struct {
-	// CustomerId The ID of the customer to create the subscription for.
+	// Currency The currency of the subscription. The product must have a free price in this currency or have a trial with no upfront payment setup required. If not set, the organization's default currency is used.
+	Currency *PresentmentCurrency `json:"currency,omitempty"`
+
+	// CustomerId The ID of the customer to create the subscription for. Can't be combined with `external_customer_id`.
 	//
 	// Examples: 992fae2a-2a17-4b7a-8d9e-e287cf90131b
 	CustomerId string `json:"customer_id"`
@@ -13334,7 +15124,7 @@ type SubscriptionCreateCustomer struct {
 	// You can store up to **50 key-value pairs**.
 	Metadata *map[string]SubscriptionCreateCustomer_Metadata_AdditionalProperties `json:"metadata,omitempty"`
 
-	// ProductId The ID of the recurring product to subscribe to. Must be a free product, otherwise the customer should go through a checkout flow.
+	// ProductId The ID of the recurring product to subscribe to. Must be a free product or have a trial with no upfront payment setup required. Otherwise, the customer should go through a checkout flow.
 	//
 	// Examples: d8dd2de1-21b7-4a41-8bc3-ce909c0cfe23
 	ProductId string `json:"product_id"`
@@ -13357,9 +15147,61 @@ type SubscriptionCreateCustomer_Metadata_AdditionalProperties struct {
 	union json.RawMessage
 }
 
+// SubscriptionCreateExternal Create a subscription using external IDs for the customer and the product.
+type SubscriptionCreateExternal struct {
+	// Currency The currency of the subscription. The product must have a free price in this currency or have a trial with no upfront payment setup required. If not set, the organization's default currency is used.
+	Currency *PresentmentCurrency `json:"currency,omitempty"`
+
+	// ExternalCustomerId The ID of the customer in your system to create the subscription for. It must already exist in Polar. Can't be combined with `customer_id`.
+	//
+	// Examples: usr_1337
+	ExternalCustomerId string `json:"external_customer_id"`
+
+	// ExternalProductId The ID of the recurring product in your system to subscribe to. Resolves to the current version of the product. Must be a free product or have a trial with no upfront payment setup required. Otherwise, the customer should go through a checkout flow.
+	//
+	// Examples: ext_1337
+	ExternalProductId string `json:"external_product_id"`
+
+	// Metadata Key-value object allowing you to store additional information.
+	//
+	// The key must be a string with a maximum length of **40 characters**.
+	// The value must be either:
+	//
+	// * A string with a maximum length of **500 characters**
+	// * An integer
+	// * A floating-point number
+	// * A boolean
+	//
+	// You can store up to **50 key-value pairs**.
+	Metadata *map[string]SubscriptionCreateExternal_Metadata_AdditionalProperties `json:"metadata,omitempty"`
+
+	// OrganizationId The ID of the organization owning the customer and product. **Required unless your credential identifies one organization.** Omit this field when using an organization token.
+	OrganizationId *string `json:"organization_id,omitempty"`
+}
+
+// SubscriptionCreateExternalMetadata0 defines model for SubscriptionCreateExternal.Metadata.0.
+type SubscriptionCreateExternalMetadata0 = string
+
+// SubscriptionCreateExternalMetadata1 defines model for SubscriptionCreateExternal.Metadata.1.
+type SubscriptionCreateExternalMetadata1 = int
+
+// SubscriptionCreateExternalMetadata2 defines model for SubscriptionCreateExternal.Metadata.2.
+type SubscriptionCreateExternalMetadata2 = float64
+
+// SubscriptionCreateExternalMetadata3 defines model for SubscriptionCreateExternal.Metadata.3.
+type SubscriptionCreateExternalMetadata3 = bool
+
+// SubscriptionCreateExternal_Metadata_AdditionalProperties defines model for SubscriptionCreateExternal.metadata.AdditionalProperties.
+type SubscriptionCreateExternal_Metadata_AdditionalProperties struct {
+	union json.RawMessage
+}
+
 // SubscriptionCreateExternalCustomer Create a subscription for an existing customer identified by an external ID.
 type SubscriptionCreateExternalCustomer struct {
-	// ExternalCustomerId The ID of the customer in your system to create the subscription for. It must already exist in Polar.
+	// Currency The currency of the subscription. The product must have a free price in this currency or have a trial with no upfront payment setup required. If not set, the organization's default currency is used.
+	Currency *PresentmentCurrency `json:"currency,omitempty"`
+
+	// ExternalCustomerId The ID of the customer in your system to create the subscription for. It must already exist in Polar. Can't be combined with `customer_id`.
 	ExternalCustomerId string `json:"external_customer_id"`
 
 	// Metadata Key-value object allowing you to store additional information.
@@ -13375,7 +15217,7 @@ type SubscriptionCreateExternalCustomer struct {
 	// You can store up to **50 key-value pairs**.
 	Metadata *map[string]SubscriptionCreateExternalCustomer_Metadata_AdditionalProperties `json:"metadata,omitempty"`
 
-	// ProductId The ID of the recurring product to subscribe to. Must be a free product, otherwise the customer should go through a checkout flow.
+	// ProductId The ID of the recurring product to subscribe to. Must be a free product or have a trial with no upfront payment setup required. Otherwise, the customer should go through a checkout flow.
 	//
 	// Examples: d8dd2de1-21b7-4a41-8bc3-ce909c0cfe23
 	ProductId string `json:"product_id"`
@@ -13623,7 +15465,7 @@ type SubscriptionMeter struct {
 	// CreditedUnits The number of credited units so far in this billing period.
 	//
 	// Examples: 100
-	CreditedUnits int `json:"credited_units"`
+	CreditedUnits float64 `json:"credited_units"`
 
 	// Id The ID of the object.
 	Id string `json:"id"`
@@ -13855,6 +15697,9 @@ type SubscriptionPausedMetadata struct {
 	ResumesAt              *string `json:"resumes_at,omitempty"`
 	SubscriptionId         string  `json:"subscription_id"`
 }
+
+// SubscriptionPendingUpdateScope defines model for SubscriptionPendingUpdateScope.
+type SubscriptionPendingUpdateScope string
 
 // SubscriptionProductUpdatedEvent An event created by Polar when a subscription changes the product.
 type SubscriptionProductUpdatedEvent struct {
@@ -14420,6 +16265,11 @@ type SubscriptionUpdateBase struct {
 	// DiscountId Update the subscription to apply a new discount. If set to `null`, the discount will be removed. The change will be applied on the next billing cycle.
 	DiscountId *string `json:"discount_id,omitempty"`
 
+	// ExternalProductId Update subscription to another product, referenced by its ID in your system. Resolves to the current version of the product. Can't be combined with `product_id`.
+	//
+	// Examples: ext_1337
+	ExternalProductId *string `json:"external_product_id,omitempty"`
+
 	// Metadata Key-value object allowing you to store additional information.
 	//
 	// The key must be a string with a maximum length of **40 characters**.
@@ -14439,12 +16289,10 @@ type SubscriptionUpdateBase struct {
 	ProductId *string `json:"product_id,omitempty"`
 
 	// ProrationBehavior Determine how to handle the proration billing. If not provided, will use the default organization setting.
-	ProrationBehavior *SubscriptionProrationBehavior `json:"proration_behavior,omitempty"`
+	ProrationBehavior *SubscriptionUpdateBase_ProrationBehavior `json:"proration_behavior,omitempty"`
 
 	// TrialEnd Set or extend the trial period of the subscription. If set to `now`, the trial will end immediately and the first billing cycle will be charged synchronously. The subscription remains trialing if the payment fails.
-	TrialEnd *struct {
-		union json.RawMessage
-	} `json:"trial_end,omitempty"`
+	TrialEnd *SubscriptionUpdateBase_TrialEnd `json:"trial_end,omitempty"`
 }
 
 // SubscriptionUpdateBaseMetadata0 defines model for SubscriptionUpdateBase.Metadata.0.
@@ -14464,11 +16312,24 @@ type SubscriptionUpdateBase_Metadata_AdditionalProperties struct {
 	union json.RawMessage
 }
 
+// SubscriptionUpdateBaseProrationBehavior1 defines model for SubscriptionUpdateBase.ProrationBehavior.1.
+type SubscriptionUpdateBaseProrationBehavior1 string
+
+// SubscriptionUpdateBase_ProrationBehavior Determine how to handle the proration billing. If not provided, will use the default organization setting.
+type SubscriptionUpdateBase_ProrationBehavior struct {
+	union json.RawMessage
+}
+
 // SubscriptionUpdateBaseTrialEnd0 Examples: 2026-01-01T00:00:00.000000Z
 type SubscriptionUpdateBaseTrialEnd0 = time.Time
 
 // SubscriptionUpdateBaseTrialEnd1 defines model for SubscriptionUpdateBase.TrialEnd.1.
 type SubscriptionUpdateBaseTrialEnd1 string
+
+// SubscriptionUpdateBase_TrialEnd Set or extend the trial period of the subscription. If set to `now`, the trial will end immediately and the first billing cycle will be charged synchronously. The subscription remains trialing if the payment fails.
+type SubscriptionUpdateBase_TrialEnd struct {
+	union json.RawMessage
+}
 
 // SubscriptionUpdateBillingPeriod defines model for SubscriptionUpdateBillingPeriod.
 type SubscriptionUpdateBillingPeriod struct {
@@ -14486,6 +16347,13 @@ type SubscriptionUpdateBillingPeriod struct {
 type SubscriptionUpdateClear struct {
 	// PendingUpdate Clear the pending subscription update. Set to null to remove scheduled changes.
 	PendingUpdate any `json:"pending_update"`
+
+	// Scope Which part of the pending update to clear.
+	//
+	// * `all`: Clear the whole pending update.
+	// * `migration`: Clear only the product change a catalog migration scheduled. Seat, unit and discount changes stay scheduled.
+	// * `changes`: Clear the seat, unit and discount changes, and keep the product change a catalog migration scheduled.
+	Scope *SubscriptionPendingUpdateScope `json:"scope,omitempty"`
 }
 
 // SubscriptionUpdateClearedEvent An event created by Polar when a pending subscription update is cleared without being applied.
@@ -14549,19 +16417,35 @@ type SubscriptionUpdateClearedMetadata struct {
 // SubscriptionUpdateSeats defines model for SubscriptionUpdateSeats.
 type SubscriptionUpdateSeats struct {
 	// ProrationBehavior Determine how to handle the proration billing. If not provided, will use the default organization setting.
-	ProrationBehavior *SubscriptionProrationBehavior `json:"proration_behavior,omitempty"`
+	ProrationBehavior *SubscriptionUpdateSeats_ProrationBehavior `json:"proration_behavior,omitempty"`
 
 	// Seats Update the number of seats for this subscription.
 	Seats int `json:"seats"`
 }
 
+// SubscriptionUpdateSeatsProrationBehavior1 defines model for SubscriptionUpdateSeats.ProrationBehavior.1.
+type SubscriptionUpdateSeatsProrationBehavior1 string
+
+// SubscriptionUpdateSeats_ProrationBehavior Determine how to handle the proration billing. If not provided, will use the default organization setting.
+type SubscriptionUpdateSeats_ProrationBehavior struct {
+	union json.RawMessage
+}
+
 // SubscriptionUpdateUnits defines model for SubscriptionUpdateUnits.
 type SubscriptionUpdateUnits struct {
 	// ProrationBehavior Determine how to handle the proration billing. If not provided, will use the default organization setting.
-	ProrationBehavior *SubscriptionProrationBehavior `json:"proration_behavior,omitempty"`
+	ProrationBehavior *SubscriptionUpdateUnits_ProrationBehavior `json:"proration_behavior,omitempty"`
 
 	// Units Update the number of units for this subscription.
 	Units int `json:"units"`
+}
+
+// SubscriptionUpdateUnitsProrationBehavior1 defines model for SubscriptionUpdateUnits.ProrationBehavior.1.
+type SubscriptionUpdateUnitsProrationBehavior1 string
+
+// SubscriptionUpdateUnits_ProrationBehavior Determine how to handle the proration billing. If not provided, will use the default organization setting.
+type SubscriptionUpdateUnits_ProrationBehavior struct {
+	union json.RawMessage
 }
 
 // SubscriptionUpdatedEvent An event created by Polar when a subscription is updated.
@@ -14627,15 +16511,6 @@ type SubscriptionUpdatedMetadata struct {
 	SubscriptionId    string                         `json:"subscription_id"`
 	TrialEnd          *string                        `json:"trial_end,omitempty"`
 	Units             *int                           `json:"units,omitempty"`
-}
-
-// SubscriptionUser defines model for SubscriptionUser.
-type SubscriptionUser struct {
-	AvatarUrl      *string `json:"avatar_url,omitempty"`
-	Email          *string `json:"email,omitempty"`
-	GithubUsername *string `json:"github_username,omitempty"`
-	Id             string  `json:"id"`
-	PublicName     string  `json:"public_name"`
 }
 
 // SupportCaseAttachmentFileCreate Schema to create a file attached to a support case.
@@ -14779,6 +16654,63 @@ type TrialAlreadyRedeemedError string
 
 // TrialInterval defines model for TrialInterval.
 type TrialInterval string
+
+// UCP Universal Commerce Protocol metadata.
+type UCP struct {
+	// PaymentHandlers Payment handlers an agent can pay with, keyed by handler name.
+	PaymentHandlers map[string][]UCPPaymentHandler `json:"payment_handlers"`
+
+	// Version Version of the Universal Commerce Protocol.
+	Version string `json:"version"`
+}
+
+// UCPCardInstrument defines model for UCPCardInstrument.
+type UCPCardInstrument struct {
+	Type *UCPCardInstrumentType `json:"type,omitempty"`
+}
+
+// UCPCardInstrumentType defines model for UCPCardInstrument.Type.
+type UCPCardInstrumentType string
+
+// UCPLinkInstrument defines model for UCPLinkInstrument.
+type UCPLinkInstrument struct {
+	Config UCPStripeBusinessProfile `json:"config"`
+	Type   *UCPLinkInstrumentType   `json:"type,omitempty"`
+}
+
+// UCPLinkInstrumentType defines model for UCPLinkInstrument.Type.
+type UCPLinkInstrumentType string
+
+// UCPPaymentHandler A payment handler, as defined by the Universal Commerce Protocol.
+type UCPPaymentHandler struct {
+	AvailableInstruments []UCPPaymentHandler_AvailableInstruments_Item `json:"available_instruments"`
+	Config               UCPStripePaymentHandlerConfig                 `json:"config"`
+	Id                   string                                        `json:"id"`
+	Schema               string                                        `json:"schema"`
+	Spec                 string                                        `json:"spec"`
+	Version              string                                        `json:"version"`
+}
+
+// UCPPaymentHandler_AvailableInstruments_Item defines model for UCPPaymentHandler.available_instruments.Item.
+type UCPPaymentHandler_AvailableInstruments_Item struct {
+	union json.RawMessage
+}
+
+// UCPStripeBusinessProfile defines model for UCPStripeBusinessProfile.
+type UCPStripeBusinessProfile struct {
+	// BusinessProfile ID of the Stripe business profile.
+	BusinessProfile string `json:"business_profile"`
+}
+
+// UCPStripePaymentHandlerConfig defines model for UCPStripePaymentHandlerConfig.
+type UCPStripePaymentHandlerConfig struct {
+	// BusinessProfile ID of the Stripe business profile.
+	BusinessProfile string                                   `json:"business_profile"`
+	Environment     UCPStripePaymentHandlerConfigEnvironment `json:"environment"`
+}
+
+// UCPStripePaymentHandlerConfigEnvironment defines model for UCPStripePaymentHandlerConfig.Environment.
+type UCPStripePaymentHandlerConfigEnvironment string
 
 // Unauthorized defines model for Unauthorized.
 type Unauthorized struct {
@@ -14927,11 +16859,23 @@ type ValidatedLicenseKey struct {
 	MemberId *string `json:"member_id"`
 
 	// ModifiedAt Last modification timestamp of the object.
-	ModifiedAt     *time.Time                `json:"modified_at"`
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// Order The one-time order granting the license key, if any.
+	Order *LicenseKeyOrder `json:"order"`
+
+	// OrderId The ID of the one-time order granting the license key.
+	OrderId        *string                   `json:"order_id"`
 	OrganizationId string                    `json:"organization_id"`
 	Status         ValidatedLicenseKeyStatus `json:"status"`
-	Usage          int                       `json:"usage"`
-	Validations    int                       `json:"validations"`
+
+	// Subscription The subscription granting the license key, if any.
+	Subscription *LicenseKeySubscription `json:"subscription"`
+
+	// SubscriptionId The ID of the subscription granting the license key.
+	SubscriptionId *string `json:"subscription_id"`
+	Usage          int     `json:"usage"`
+	Validations    int     `json:"validations"`
 }
 
 // ValidatedLicenseKeyStatus defines model for ValidatedLicenseKey.Status.
@@ -14984,6 +16928,15 @@ type WebhookBenefitCreatedPayload struct {
 	ApiVersion string  `json:"api_version"`
 	Data       Benefit `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15000,6 +16953,15 @@ type WebhookBenefitCreatedPayloadType string
 type WebhookBenefitGrantCreatedPayload struct {
 	ApiVersion string              `json:"api_version"`
 	Data       BenefitGrantWebhook `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15019,6 +16981,15 @@ type WebhookBenefitGrantCycledPayload struct {
 	ApiVersion string              `json:"api_version"`
 	Data       BenefitGrantWebhook `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15035,6 +17006,15 @@ type WebhookBenefitGrantCycledPayloadType string
 type WebhookBenefitGrantRevokedPayload struct {
 	ApiVersion string              `json:"api_version"`
 	Data       BenefitGrantWebhook `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15053,6 +17033,15 @@ type WebhookBenefitGrantUpdatedPayload struct {
 	ApiVersion string              `json:"api_version"`
 	Data       BenefitGrantWebhook `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15069,6 +17058,15 @@ type WebhookBenefitGrantUpdatedPayloadType string
 type WebhookBenefitUpdatedPayload struct {
 	ApiVersion string  `json:"api_version"`
 	Data       Benefit `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15088,6 +17086,15 @@ type WebhookCheckoutCreatedPayload struct {
 
 	// Data Checkout session data retrieved using an access token.
 	Data Checkout `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15111,6 +17118,15 @@ type WebhookCheckoutExpiredPayload struct {
 	// Data Checkout session data retrieved using an access token.
 	Data Checkout `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15129,6 +17145,15 @@ type WebhookCheckoutUpdatedPayload struct {
 
 	// Data Checkout session data retrieved using an access token.
 	Data Checkout `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15152,6 +17177,15 @@ type WebhookCustomerCreatedPayload struct {
 	ApiVersion string   `json:"api_version"`
 	Data       Customer `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15168,6 +17202,15 @@ type WebhookCustomerCreatedPayloadType string
 type WebhookCustomerDeletedPayload struct {
 	ApiVersion string   `json:"api_version"`
 	Data       Customer `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15187,6 +17230,15 @@ type WebhookCustomerSeatAssignedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       CustomerSeat `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15204,6 +17256,15 @@ type WebhookCustomerSeatClaimedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       CustomerSeat `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15220,6 +17281,15 @@ type WebhookCustomerSeatClaimedPayloadType string
 type WebhookCustomerSeatRevokedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       CustomerSeat `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15244,6 +17314,15 @@ type WebhookCustomerStateChangedPayload struct {
 	ApiVersion string        `json:"api_version"`
 	Data       CustomerState `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15264,6 +17343,15 @@ type WebhookCustomerStateChangedPayloadType string
 type WebhookCustomerUpdatedPayload struct {
 	ApiVersion string   `json:"api_version"`
 	Data       Customer `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15308,6 +17396,15 @@ type WebhookDiscountCreatedPayload struct {
 	ApiVersion string   `json:"api_version"`
 	Data       Discount `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15325,6 +17422,15 @@ type WebhookDiscountDeletedPayload struct {
 	ApiVersion string   `json:"api_version"`
 	Data       Discount `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15341,6 +17447,15 @@ type WebhookDiscountDeletedPayloadType string
 type WebhookDiscountUpdatedPayload struct {
 	ApiVersion string   `json:"api_version"`
 	Data       Discount `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15363,6 +17478,15 @@ type WebhookDisputeCreatedPayload struct {
 	// A dispute is a challenge raised by a customer or their bank regarding a payment.
 	Data Dispute `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15383,6 +17507,15 @@ type WebhookDisputeUpdatedPayload struct {
 	//
 	// A dispute is a challenge raised by a customer or their bank regarding a payment.
 	Data Dispute `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15410,6 +17543,11 @@ type WebhookEndpoint struct {
 	// Events The events that will trigger the webhook.
 	Events []WebhookEventType `json:"events"`
 
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
 	// Format The format of the webhook payload.
 	Format WebhookFormat `json:"format"`
 
@@ -15424,11 +17562,6 @@ type WebhookEndpoint struct {
 
 	// OrganizationId The organization ID associated with the webhook endpoint.
 	OrganizationId string `json:"organization_id"`
-
-	// Secret The secret used to sign the webhook events.
-	//
-	// Examples: whsec_ovyN6cPrTv56AApvzCaJno08SSmGJmgbWilb33N2JuK
-	Secret string `json:"secret"`
 
 	// Url The URL where the webhook events will be sent.
 	//
@@ -15474,20 +17607,78 @@ type WebhookEndpointUpdate struct {
 	ApiVersion *WebhookEndpointUpdateApiVersion `json:"api_version,omitempty"`
 
 	// Enabled Whether the webhook endpoint is enabled.
-	Enabled *bool                        `json:"enabled,omitempty"`
-	Events  *[]WebhookEventType          `json:"events,omitempty"`
-	Format  *WebhookEndpointUpdateFormat `json:"format,omitempty"`
+	Enabled *bool `json:"enabled,omitempty"`
+
+	// Events The events that will trigger the webhook.
+	Events *[]WebhookEventType `json:"events,omitempty"`
+
+	// Format The format of the webhook payload.
+	Format *WebhookEndpointUpdateFormat `json:"format,omitempty"`
 
 	// Name An optional name for the webhook endpoint. Set to `null` to clear it.
 	Name *string `json:"name,omitempty"`
-	Url  *string `json:"url,omitempty"`
+
+	// Url The URL where the webhook events will be sent.
+	//
+	// Examples: https://webhook.site/cb791d80-f26e-4f8c-be88-6e56054192b0
+	Url *string `json:"url,omitempty"`
 }
 
-// WebhookEndpointUpdateApiVersion defines model for WebhookEndpointUpdate.ApiVersion.
+// WebhookEndpointUpdateApiVersion The API version that'll be used in event payloads.
 type WebhookEndpointUpdateApiVersion string
 
 // WebhookEndpointUpdateFormat The format of the webhook payload.
 type WebhookEndpointUpdateFormat string
+
+// WebhookEndpointWithSecret A webhook endpoint with its newly issued signing secret.
+type WebhookEndpointWithSecret struct {
+	// ApiVersion The API version that'll be used in event payloads.
+	ApiVersion string `json:"api_version"`
+
+	// CreatedAt Creation timestamp of the object.
+	//
+	// Examples: 2026-01-01T00:00:00.000000Z
+	CreatedAt time.Time `json:"created_at"`
+
+	// Enabled Whether the webhook endpoint is enabled and will receive events.
+	Enabled bool `json:"enabled"`
+
+	// Events The events that will trigger the webhook.
+	Events []WebhookEventType `json:"events"`
+
+	// ExternalId An ID from your own system to reference this resource. It must be unique within the organization for this type of resource.
+	//
+	// Examples: ext_1337
+	ExternalId *string `json:"external_id"`
+
+	// Format The format of the webhook payload.
+	Format WebhookFormat `json:"format"`
+
+	// Id The ID of the object.
+	Id string `json:"id"`
+
+	// ModifiedAt Last modification timestamp of the object.
+	ModifiedAt *time.Time `json:"modified_at"`
+
+	// Name An optional name for the webhook endpoint to help organize and identify it.
+	Name *string `json:"name,omitempty"`
+
+	// OrganizationId The organization ID associated with the webhook endpoint.
+	OrganizationId string `json:"organization_id"`
+
+	// Secret The secret used to sign the webhook events.
+	//
+	// Examples: whsec_ovyN6cPrTv56AApvzCaJno08SSmGJmgbWilb33N2JuK
+	Secret string `json:"secret"`
+
+	// Url The URL where the webhook events will be sent.
+	//
+	// Examples: https://webhook.site/cb791d80-f26e-4f8c-be88-6e56054192b0
+	Url string `json:"url"`
+
+	// UsesStandardWebhookSignature Whether Polar signs deliveries to this endpoint with Standard Webhooks. False means Polar's original HMAC over the UTF-8 bytes of the full secret.
+	UsesStandardWebhookSignature *bool `json:"uses_standard_webhook_signature,omitempty"`
+}
 
 // WebhookEvent A webhook event.
 //
@@ -15550,6 +17741,15 @@ type WebhookMemberCreatedPayload struct {
 	// Data A member of a customer.
 	Data Member `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15572,6 +17772,15 @@ type WebhookMemberDeletedPayload struct {
 	// Data A member of a customer.
 	Data Member `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15593,6 +17802,15 @@ type WebhookMemberUpdatedPayload struct {
 
 	// Data A member of a customer.
 	Data Member `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15621,6 +17839,15 @@ type WebhookOrderCreatedPayload struct {
 	ApiVersion string `json:"api_version"`
 	Data       Order  `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15640,6 +17867,15 @@ type WebhookOrderPaidPayload struct {
 	ApiVersion string `json:"api_version"`
 	Data       Order  `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15656,6 +17892,15 @@ type WebhookOrderPaidPayloadType string
 type WebhookOrderRefundedPayload struct {
 	ApiVersion string `json:"api_version"`
 	Data       Order  `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15679,6 +17924,15 @@ type WebhookOrderUpdatedPayload struct {
 	ApiVersion string `json:"api_version"`
 	Data       Order  `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15695,6 +17949,15 @@ type WebhookOrderUpdatedPayloadType string
 type WebhookOrganizationUpdatedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Organization `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15715,6 +17978,15 @@ type WebhookProductCreatedPayload struct {
 	// Data A product.
 	Data Product `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15734,6 +18006,15 @@ type WebhookProductUpdatedPayload struct {
 	// Data A product.
 	Data Product `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15751,6 +18032,15 @@ type WebhookRefundCreatedPayload struct {
 	ApiVersion string `json:"api_version"`
 	Data       Refund `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15767,6 +18057,15 @@ type WebhookRefundCreatedPayloadType string
 type WebhookRefundUpdatedPayload struct {
 	ApiVersion string `json:"api_version"`
 	Data       Refund `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15786,6 +18085,15 @@ type WebhookSubscriptionActivePayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15803,6 +18111,15 @@ type WebhookSubscriptionActivePayloadType string
 type WebhookSubscriptionCanceledPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15822,6 +18139,15 @@ type WebhookSubscriptionCanceledPayloadType string
 type WebhookSubscriptionCreatedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15848,6 +18174,15 @@ type WebhookSubscriptionCycledPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15868,6 +18203,15 @@ type WebhookSubscriptionCycledPayloadType string
 type WebhookSubscriptionMigratedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Provider The billing provider the subscription was migrated from.
 	//
@@ -15901,6 +18245,15 @@ type WebhookSubscriptionPastDuePayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15921,6 +18274,15 @@ type WebhookSubscriptionPausedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -15939,6 +18301,15 @@ type WebhookSubscriptionPausedPayloadType string
 type WebhookSubscriptionResumedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15959,6 +18330,15 @@ type WebhookSubscriptionResumedPayloadType string
 type WebhookSubscriptionRevokedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -15981,6 +18361,15 @@ type WebhookSubscriptionUncanceledPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
 
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
+
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
 
@@ -16001,6 +18390,15 @@ type WebhookSubscriptionUncanceledPayloadType string
 type WebhookSubscriptionUpdatedPayload struct {
 	ApiVersion string       `json:"api_version"`
 	Data       Subscription `json:"data"`
+
+	// EventId The ID of the event. Use it to discard duplicate deliveries.
+	EventId *openapi_types.UUID `json:"event_id,omitempty"`
+
+	// ExternalOrganizationId The external ID the platform set when it created the organization. It cannot be changed. If the platform omitted it, this field is null.
+	ExternalOrganizationId *string `json:"external_organization_id"`
+
+	// OrganizationId The ID of the organization that triggered the event.
+	OrganizationId openapi_types.UUID `json:"organization_id"`
 
 	// Timestamp Examples: 2026-01-01T00:00:00.000000Z
 	Timestamp time.Time `json:"timestamp"`
@@ -16023,6 +18421,18 @@ type BenefitGrantsListParams struct {
 	// ExternalCustomerId Filter by customer external ID.
 	ExternalCustomerId *[]string `form:"external_customer_id,omitempty" json:"external_customer_id,omitempty"`
 
+	// BenefitId Filter by benefit ID.
+	BenefitId *[]string `form:"benefit_id,omitempty" json:"benefit_id,omitempty"`
+
+	// ExternalBenefitId Filter by benefit external ID.
+	ExternalBenefitId *[]string `form:"external_benefit_id,omitempty" json:"external_benefit_id,omitempty"`
+
+	// MemberId Filter by member ID.
+	MemberId *[]string `form:"member_id,omitempty" json:"member_id,omitempty"`
+
+	// ExternalMemberId Filter by member external ID.
+	ExternalMemberId *[]string `form:"external_member_id,omitempty" json:"external_member_id,omitempty"`
+
 	// IsGranted Filter by granted status. If `true`, only granted benefits will be returned. If `false`, only revoked benefits will be returned.
 	IsGranted *bool `form:"is_granted,omitempty" json:"is_granted,omitempty"`
 
@@ -16036,6 +18446,11 @@ type BenefitGrantsListParams struct {
 	Sorting *[]BenefitGrantSortProperty `form:"sorting,omitempty" json:"sorting,omitempty"`
 }
 
+// BenefitGrantsCreateJSONBody defines parameters for BenefitGrantsCreate.
+type BenefitGrantsCreateJSONBody struct {
+	union json.RawMessage
+}
+
 // BenefitsListParams defines parameters for BenefitsList.
 type BenefitsListParams struct {
 	// OrganizationId Filter by organization ID.
@@ -16047,8 +18462,17 @@ type BenefitsListParams struct {
 	// Id Filter by benefit IDs.
 	Id *[]string `form:"id,omitempty" json:"id,omitempty"`
 
+	// ExternalId Filter by benefit external ID.
+	ExternalId *[]string `form:"external_id,omitempty" json:"external_id,omitempty"`
+
 	// ExcludeId Exclude benefits with these IDs.
 	ExcludeId *[]string `form:"exclude_id,omitempty" json:"exclude_id,omitempty"`
+
+	// CatalogId Filter by catalog ID.
+	CatalogId *[]string `form:"catalog_id,omitempty" json:"catalog_id,omitempty"`
+
+	// CatalogStatus Filter by catalog status.
+	CatalogStatus *[]CatalogStatus `form:"catalog_status,omitempty" json:"catalog_status,omitempty"`
 
 	// Query Filter by description.
 	Query *string `form:"query,omitempty" json:"query,omitempty"`
@@ -16124,6 +18548,9 @@ type CheckoutsListParams struct {
 	// ProductId Filter by product ID.
 	ProductId *[]string `form:"product_id,omitempty" json:"product_id,omitempty"`
 
+	// ExternalProductId Filter by product external ID.
+	ExternalProductId *[]string `form:"external_product_id,omitempty" json:"external_product_id,omitempty"`
+
 	// CustomerId Filter by customer ID.
 	CustomerId *[]string `form:"customer_id,omitempty" json:"customer_id,omitempty"`
 
@@ -16135,6 +18562,12 @@ type CheckoutsListParams struct {
 
 	// Query Filter by customer email.
 	Query *string `form:"query,omitempty" json:"query,omitempty"`
+
+	// CreatedAfter Only include checkout sessions created after this date.
+	CreatedAfter *time.Time `form:"created_after,omitempty" json:"created_after,omitempty"`
+
+	// CreatedBefore Only include checkout sessions created before this date.
+	CreatedBefore *time.Time `form:"created_before,omitempty" json:"created_before,omitempty"`
 
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
@@ -16156,6 +18589,12 @@ type CustomFieldsListParams struct {
 
 	// Type Filter by custom field type.
 	Type *[]CustomFieldType `form:"type,omitempty" json:"type,omitempty"`
+
+	// CatalogId Filter by catalog ID.
+	CatalogId *[]string `form:"catalog_id,omitempty" json:"catalog_id,omitempty"`
+
+	// CatalogStatus Filter by catalog status.
+	CatalogStatus *[]CatalogStatus `form:"catalog_status,omitempty" json:"catalog_status,omitempty"`
 
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
@@ -16181,6 +18620,9 @@ type CustomerMetersListParams struct {
 	// MeterId Filter by meter ID.
 	MeterId *[]string `form:"meter_id,omitempty" json:"meter_id,omitempty"`
 
+	// ExternalMeterId Filter by meter external ID.
+	ExternalMeterId *[]string `form:"external_meter_id,omitempty" json:"external_meter_id,omitempty"`
+
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
@@ -16189,6 +18631,16 @@ type CustomerMetersListParams struct {
 
 	// Sorting Sorting criterion. Several criteria can be used simultaneously and will be applied in order. Add a minus sign `-` before the criteria name to sort by descending order.
 	Sorting *[]CustomerMeterSortProperty `form:"sorting,omitempty" json:"sorting,omitempty"`
+}
+
+// CustomerMetersCreditsJSONBody defines parameters for CustomerMetersCredits.
+type CustomerMetersCreditsJSONBody struct {
+	union json.RawMessage
+}
+
+// CustomerMetersCredits409JSONResponseBody defines parameters for CustomerMetersCredits.
+type CustomerMetersCredits409JSONResponseBody struct {
+	union json.RawMessage
 }
 
 // CustomerPortalBenefitGrantsListParams defines parameters for CustomerPortalBenefitGrantsList.
@@ -16303,6 +18755,9 @@ type CustomerPortalOrdersListParams struct {
 	// Query Search by product or organization name.
 	Query *string `form:"query,omitempty" json:"query,omitempty"`
 
+	// Status Filter by order status.
+	Status *[]OrderStatus `form:"status,omitempty" json:"status,omitempty"`
+
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
@@ -16311,6 +18766,21 @@ type CustomerPortalOrdersListParams struct {
 
 	// Sorting Sorting criterion. Several criteria can be used simultaneously and will be applied in order. Add a minus sign `-` before the criteria name to sort by descending order.
 	Sorting *[]CustomerOrderSortProperty `form:"sorting,omitempty" json:"sorting,omitempty"`
+}
+
+// CustomerPortalOrdersGet200JSONResponseBody defines parameters for CustomerPortalOrdersGet.
+type CustomerPortalOrdersGet200JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// CustomerPortalOrdersPay202JSONResponseBody defines parameters for CustomerPortalOrdersPay.
+type CustomerPortalOrdersPay202JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// CustomerPortalOrdersPay409JSONResponseBody defines parameters for CustomerPortalOrdersPay.
+type CustomerPortalOrdersPay409JSONResponseBody struct {
+	union json.RawMessage
 }
 
 // CustomerPortalSeatsListSeatsParams defines parameters for CustomerPortalSeatsListSeats.
@@ -16653,6 +19123,15 @@ type MetersListParams struct {
 	// OrganizationId Filter by organization ID.
 	OrganizationId *[]string `form:"organization_id,omitempty" json:"organization_id,omitempty"`
 
+	// ExternalId Filter by meter external ID.
+	ExternalId *[]string `form:"external_id,omitempty" json:"external_id,omitempty"`
+
+	// CatalogId Filter by catalog ID.
+	CatalogId *[]string `form:"catalog_id,omitempty" json:"catalog_id,omitempty"`
+
+	// CatalogStatus Filter by catalog status.
+	CatalogStatus *[]CatalogStatus `form:"catalog_status,omitempty" json:"catalog_status,omitempty"`
+
 	// Query Filter by name.
 	Query *string `form:"query,omitempty" json:"query,omitempty"`
 
@@ -16722,6 +19201,9 @@ type MetricsGetParams struct {
 	// ProductId Filter by product ID.
 	ProductId *[]string `form:"product_id,omitempty" json:"product_id,omitempty"`
 
+	// ExternalProductId Filter by product external ID.
+	ExternalProductId *[]string `form:"external_product_id,omitempty" json:"external_product_id,omitempty"`
+
 	// BillingType Filter by billing type. `recurring` will filter data corresponding to subscriptions creations or renewals. `one_time` will filter data corresponding to one-time purchases.
 	BillingType *[]ProductBillingType `form:"billing_type,omitempty" json:"billing_type,omitempty"`
 
@@ -16758,6 +19240,9 @@ type OrdersListParams struct {
 	// ProductId Filter by product ID.
 	ProductId *[]string `form:"product_id,omitempty" json:"product_id,omitempty"`
 
+	// ExternalProductId Filter by product external ID.
+	ExternalProductId *[]string `form:"external_product_id,omitempty" json:"external_product_id,omitempty"`
+
 	// ProductBillingType Filter by product billing type. `recurring` will filter data corresponding to subscriptions creations or renewals. `one_time` will filter data corresponding to one-time purchases.
 	ProductBillingType *[]ProductBillingType `form:"product_billing_type,omitempty" json:"product_billing_type,omitempty"`
 
@@ -16779,6 +19264,15 @@ type OrdersListParams struct {
 	// Status Filter by order status.
 	Status *[]OrderStatus `form:"status,omitempty" json:"status,omitempty"`
 
+	// BillingReason Filter by billing reason.
+	BillingReason *[]OrderBillingReason `form:"billing_reason,omitempty" json:"billing_reason,omitempty"`
+
+	// CustomFieldSlug Only include orders with a value for one of these custom fields.
+	CustomFieldSlug *[]string `form:"custom_field_slug,omitempty" json:"custom_field_slug,omitempty"`
+
+	// Query Filter by customer name, email or external ID, invoice number, or an order, customer, subscription or checkout ID.
+	Query *string `form:"query,omitempty" json:"query,omitempty"`
+
 	// CreatedAfter Only include orders created after this date
 	CreatedAfter *time.Time `form:"created_after,omitempty" json:"created_after,omitempty"`
 
@@ -16798,6 +19292,11 @@ type OrdersListParams struct {
 	Metadata *MetadataQuery `json:"metadata,omitempty"`
 }
 
+// OrdersCreateJSONBody defines parameters for OrdersCreate.
+type OrdersCreateJSONBody struct {
+	union json.RawMessage
+}
+
 // OrdersExportParams defines parameters for OrdersExport.
 type OrdersExportParams struct {
 	// OrganizationId Filter by organization ID.
@@ -16805,6 +19304,9 @@ type OrdersExportParams struct {
 
 	// ProductId Filter by product ID.
 	ProductId *[]string `form:"product_id,omitempty" json:"product_id,omitempty"`
+
+	// ExternalProductId Filter by product external ID.
+	ExternalProductId *[]string `form:"external_product_id,omitempty" json:"external_product_id,omitempty"`
 
 	// Status Filter by order status.
 	Status *[]OrderStatus `form:"status,omitempty" json:"status,omitempty"`
@@ -16837,6 +19339,9 @@ type OrganizationsListParams struct {
 	// Slug Filter by slug.
 	Slug *string `form:"slug,omitempty" json:"slug,omitempty"`
 
+	// ExternalId Filter by organization external ID.
+	ExternalId *[]string `form:"external_id,omitempty" json:"external_id,omitempty"`
+
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
@@ -16847,9 +19352,39 @@ type OrganizationsListParams struct {
 	Sorting *[]OrganizationSortProperty `form:"sorting,omitempty" json:"sorting,omitempty"`
 }
 
+// OrganizationsUpdateExternal403JSONResponseBody defines parameters for OrganizationsUpdateExternal.
+type OrganizationsUpdateExternal403JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// OrganizationsUpdateExternal409JSONResponseBody defines parameters for OrganizationsUpdateExternal.
+type OrganizationsUpdateExternal409JSONResponseBody struct {
+	union json.RawMessage
+}
+
 // OrganizationsUpdate403JSONResponseBody defines parameters for OrganizationsUpdate.
 type OrganizationsUpdate403JSONResponseBody struct {
 	union json.RawMessage
+}
+
+// OrganizationsUpdate409JSONResponseBody defines parameters for OrganizationsUpdate.
+type OrganizationsUpdate409JSONResponseBody struct {
+	union json.RawMessage
+}
+
+// OrganizationDomainsListParams defines parameters for OrganizationDomainsList.
+type OrganizationDomainsListParams struct {
+	// Page Page number, defaults to 1.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// Limit Size of a page, defaults to 10. Maximum is 100.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+}
+
+// OrganizationsRemoveEmbedHostParams defines parameters for OrganizationsRemoveEmbedHost.
+type OrganizationsRemoveEmbedHostParams struct {
+	// Host The host to remove, as written on the list.
+	Host string `form:"host" json:"host"`
 }
 
 // PaymentsListParams defines parameters for PaymentsList.
@@ -16885,13 +19420,64 @@ type PaymentsListParams struct {
 	Sorting *[]PaymentSortProperty `form:"sorting,omitempty" json:"sorting,omitempty"`
 }
 
+// PlatformWebhooksListDeliveriesParams defines parameters for PlatformWebhooksListDeliveries.
+type PlatformWebhooksListDeliveriesParams struct {
+	// EndpointId Filter by webhook endpoint ID.
+	EndpointId *[]string `form:"endpoint_id,omitempty" json:"endpoint_id,omitempty"`
+
+	// StartTimestamp Filter deliveries after this timestamp.
+	StartTimestamp *time.Time `form:"start_timestamp,omitempty" json:"start_timestamp,omitempty"`
+
+	// EndTimestamp Filter deliveries before this timestamp.
+	EndTimestamp *time.Time `form:"end_timestamp,omitempty" json:"end_timestamp,omitempty"`
+
+	// Succeeded Filter by delivery success status.
+	Succeeded *bool `form:"succeeded,omitempty" json:"succeeded,omitempty"`
+
+	// Query Query to filter webhook deliveries.
+	Query *string `form:"query,omitempty" json:"query,omitempty"`
+
+	// HttpCodeClass Filter by HTTP response code class (2xx, 3xx, 4xx, 5xx).
+	HttpCodeClass *PlatformWebhooksListDeliveriesParamsHttpCodeClass `form:"http_code_class,omitempty" json:"http_code_class,omitempty"`
+
+	// EventType Filter by webhook event type.
+	EventType *[]WebhookEventType `form:"event_type,omitempty" json:"event_type,omitempty"`
+
+	// Page Page number, defaults to 1.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// Limit Size of a page, defaults to 10. Maximum is 100.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+}
+
+// PlatformWebhooksListDeliveriesParamsHttpCodeClass defines parameters for PlatformWebhooksListDeliveries.
+type PlatformWebhooksListDeliveriesParamsHttpCodeClass string
+
+// PlatformWebhooksListEndpointsParams defines parameters for PlatformWebhooksListEndpoints.
+type PlatformWebhooksListEndpointsParams struct {
+	// Page Page number, defaults to 1.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// Limit Size of a page, defaults to 10. Maximum is 100.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+}
+
 // ProductsListParams defines parameters for ProductsList.
 type ProductsListParams struct {
 	// Id Filter by product ID.
 	Id *[]string `form:"id,omitempty" json:"id,omitempty"`
 
+	// ExternalId Filter by product external ID.
+	ExternalId *[]string `form:"external_id,omitempty" json:"external_id,omitempty"`
+
 	// OrganizationId Filter by organization ID.
 	OrganizationId *[]string `form:"organization_id,omitempty" json:"organization_id,omitempty"`
+
+	// CatalogId Filter by catalog ID.
+	CatalogId *[]string `form:"catalog_id,omitempty" json:"catalog_id,omitempty"`
+
+	// CatalogStatus Filter by catalog status.
+	CatalogStatus *[]CatalogStatus `form:"catalog_status,omitempty" json:"catalog_status,omitempty"`
 
 	// Query Filter by product name.
 	Query *string `form:"query,omitempty" json:"query,omitempty"`
@@ -16907,6 +19493,12 @@ type ProductsListParams struct {
 
 	// Visibility Filter by visibility.
 	Visibility *[]ProductVisibility `form:"visibility,omitempty" json:"visibility,omitempty"`
+
+	// MeterId Filter products with a metered price on one of these meters.
+	MeterId *[]string `form:"meter_id,omitempty" json:"meter_id,omitempty"`
+
+	// CustomFieldSlug Filter products with one of these custom fields attached.
+	CustomFieldSlug *[]string `form:"custom_field_slug,omitempty" json:"custom_field_slug,omitempty"`
 
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
@@ -16962,6 +19554,9 @@ type SubscriptionsListParams struct {
 	// ProductId Filter by product ID.
 	ProductId *[]string `form:"product_id,omitempty" json:"product_id,omitempty"`
 
+	// ExternalProductId Filter by product external ID.
+	ExternalProductId *[]string `form:"external_product_id,omitempty" json:"external_product_id,omitempty"`
+
 	// CustomerId Filter by customer ID.
 	CustomerId *[]string `form:"customer_id,omitempty" json:"customer_id,omitempty"`
 
@@ -16996,6 +19591,12 @@ type SubscriptionsListParams struct {
 	// StartedBefore Only include subscriptions started before this date.
 	StartedBefore *time.Time `form:"started_before,omitempty" json:"started_before,omitempty"`
 
+	// Query Filter by customer name, email or external ID, or a subscription or customer ID.
+	Query *string `form:"query,omitempty" json:"query,omitempty"`
+
+	// CatalogMigrationId Filter by the catalog migration that scheduled the subscription's product change, whether the change is pending or already applied.
+	CatalogMigrationId *[]string `form:"catalog_migration_id,omitempty" json:"catalog_migration_id,omitempty"`
+
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
@@ -17011,6 +19612,11 @@ type SubscriptionsListParams struct {
 
 // SubscriptionsCreateJSONBody defines parameters for SubscriptionsCreate.
 type SubscriptionsCreateJSONBody struct {
+	union json.RawMessage
+}
+
+// SubscriptionsCreate409JSONResponseBody defines parameters for SubscriptionsCreate.
+type SubscriptionsCreate409JSONResponseBody struct {
 	union json.RawMessage
 }
 
@@ -17067,12 +19673,21 @@ type WebhooksListWebhookEndpointsParams struct {
 	// OrganizationId Filter by organization ID.
 	OrganizationId *[]string `form:"organization_id,omitempty" json:"organization_id,omitempty"`
 
+	// Format Filter by webhook payload format.
+	Format *[]WebhookFormat `form:"format,omitempty" json:"format,omitempty"`
+
 	// Page Page number, defaults to 1.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
 	// Limit Size of a page, defaults to 10. Maximum is 100.
 	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
 }
+
+// BenefitGrantsCreateJSONRequestBody defines body for BenefitGrantsCreate for application/json ContentType.
+type BenefitGrantsCreateJSONRequestBody BenefitGrantsCreateJSONBody
+
+// BenefitGrantsUpdateJSONRequestBody defines body for BenefitGrantsUpdate for application/json ContentType.
+type BenefitGrantsUpdateJSONRequestBody = BenefitGrantUpdate
 
 // BenefitsCreateJSONRequestBody defines body for BenefitsCreate for application/json ContentType.
 type BenefitsCreateJSONRequestBody = BenefitCreate
@@ -17081,7 +19696,7 @@ type BenefitsCreateJSONRequestBody = BenefitCreate
 type BenefitsUpdateJSONRequestBody BenefitsUpdateJSONBody
 
 // CheckoutLinksCreateJSONRequestBody defines body for CheckoutLinksCreate for application/json ContentType.
-type CheckoutLinksCreateJSONRequestBody = CheckoutLinkCreate
+type CheckoutLinksCreateJSONRequestBody = CheckoutLinkCreateProducts
 
 // CheckoutLinksUpdateJSONRequestBody defines body for CheckoutLinksUpdate for application/json ContentType.
 type CheckoutLinksUpdateJSONRequestBody = CheckoutLinkUpdate
@@ -17093,7 +19708,7 @@ type CheckoutsCreateJSONRequestBody = CheckoutCreate
 type CheckoutsClientUpdateJSONRequestBody = CheckoutUpdatePublic
 
 // CheckoutsClientConfirmJSONRequestBody defines body for CheckoutsClientConfirm for application/json ContentType.
-type CheckoutsClientConfirmJSONRequestBody = CheckoutConfirmStripe
+type CheckoutsClientConfirmJSONRequestBody = CheckoutConfirm
 
 // CheckoutsUpdateJSONRequestBody defines body for CheckoutsUpdate for application/json ContentType.
 type CheckoutsUpdateJSONRequestBody = CheckoutUpdate
@@ -17103,6 +19718,9 @@ type CustomFieldsCreateJSONRequestBody = CustomFieldCreate
 
 // CustomFieldsUpdateJSONRequestBody defines body for CustomFieldsUpdate for application/json ContentType.
 type CustomFieldsUpdateJSONRequestBody = CustomFieldUpdate
+
+// CustomerMetersCreditsJSONRequestBody defines body for CustomerMetersCredits for application/json ContentType.
+type CustomerMetersCreditsJSONRequestBody CustomerMetersCreditsJSONBody
 
 // CustomerPortalBenefitGrantsUpdateJSONRequestBody defines body for CustomerPortalBenefitGrantsUpdate for application/json ContentType.
 type CustomerPortalBenefitGrantsUpdateJSONRequestBody = CustomerBenefitGrantUpdate
@@ -17137,8 +19755,14 @@ type CustomerPortalMembersAddMemberJSONRequestBody = CustomerPortalMemberCreate
 // CustomerPortalMembersUpdateMemberJSONRequestBody defines body for CustomerPortalMembersUpdateMember for application/json ContentType.
 type CustomerPortalMembersUpdateMemberJSONRequestBody = CustomerPortalMemberUpdate
 
+// CustomerPortalOrdersCreateJSONRequestBody defines body for CustomerPortalOrdersCreate for application/json ContentType.
+type CustomerPortalOrdersCreateJSONRequestBody = CustomerOrderCreate
+
 // CustomerPortalOrdersUpdateJSONRequestBody defines body for CustomerPortalOrdersUpdate for application/json ContentType.
 type CustomerPortalOrdersUpdateJSONRequestBody = CustomerOrderUpdate
+
+// CustomerPortalOrdersPayJSONRequestBody defines body for CustomerPortalOrdersPay for application/json ContentType.
+type CustomerPortalOrdersPayJSONRequestBody = CustomerOrderPay
 
 // CustomerPortalSeatsAssignSeatJSONRequestBody defines body for CustomerPortalSeatsAssignSeat for application/json ContentType.
 type CustomerPortalSeatsAssignSeatJSONRequestBody = CustomerSeatAssign
@@ -17231,7 +19855,7 @@ type Oauth2RevokeTokenFormdataRequestBody = RevokeTokenRequest
 type Oauth2RequestTokenFormdataRequestBody Oauth2RequestTokenFormdataBody
 
 // OrdersCreateJSONRequestBody defines body for OrdersCreate for application/json ContentType.
-type OrdersCreateJSONRequestBody = OrderCreate
+type OrdersCreateJSONRequestBody OrdersCreateJSONBody
 
 // OrdersUpdateJSONRequestBody defines body for OrdersUpdate for application/json ContentType.
 type OrdersUpdateJSONRequestBody = OrderUpdate
@@ -17242,8 +19866,23 @@ type OrdersFinalizeJSONRequestBody = OrderFinalize
 // OrganizationsCreateJSONRequestBody defines body for OrganizationsCreate for application/json ContentType.
 type OrganizationsCreateJSONRequestBody = OrganizationCreate
 
+// OrganizationsUpdateExternalJSONRequestBody defines body for OrganizationsUpdateExternal for application/json ContentType.
+type OrganizationsUpdateExternalJSONRequestBody = OrganizationUpdate
+
 // OrganizationsUpdateJSONRequestBody defines body for OrganizationsUpdate for application/json ContentType.
 type OrganizationsUpdateJSONRequestBody = OrganizationUpdate
+
+// OrganizationDomainsCreateJSONRequestBody defines body for OrganizationDomainsCreate for application/json ContentType.
+type OrganizationDomainsCreateJSONRequestBody = OrganizationDomainCreate
+
+// OrganizationsAddEmbedHostsJSONRequestBody defines body for OrganizationsAddEmbedHosts for application/json ContentType.
+type OrganizationsAddEmbedHostsJSONRequestBody = OrganizationEmbedHostsAdd
+
+// PlatformWebhooksCreateEndpointJSONRequestBody defines body for PlatformWebhooksCreateEndpoint for application/json ContentType.
+type PlatformWebhooksCreateEndpointJSONRequestBody = PlatformWebhookEndpointCreate
+
+// PlatformWebhooksUpdateEndpointJSONRequestBody defines body for PlatformWebhooksUpdateEndpoint for application/json ContentType.
+type PlatformWebhooksUpdateEndpointJSONRequestBody = PlatformWebhookEndpointUpdate
 
 // ProductsCreateJSONRequestBody defines body for ProductsCreate for application/json ContentType.
 type ProductsCreateJSONRequestBody = ProductCreate
@@ -17370,2651 +20009,3 @@ type EndpointrefundUpdatedPostJSONRequestBody = WebhookRefundUpdatedPayload
 
 // EndpointsubscriptionActivePostJSONRequestBody defines body for EndpointsubscriptionActivePost for application/json ContentType.
 type EndpointsubscriptionActivePostJSONRequestBody = WebhookSubscriptionActivePayload
-
-// EndpointsubscriptionCanceledPostJSONRequestBody defines body for EndpointsubscriptionCanceledPost for application/json ContentType.
-type EndpointsubscriptionCanceledPostJSONRequestBody = WebhookSubscriptionCanceledPayload
-
-// EndpointsubscriptionCreatedPostJSONRequestBody defines body for EndpointsubscriptionCreatedPost for application/json ContentType.
-type EndpointsubscriptionCreatedPostJSONRequestBody = WebhookSubscriptionCreatedPayload
-
-// EndpointsubscriptionCycledPostJSONRequestBody defines body for EndpointsubscriptionCycledPost for application/json ContentType.
-type EndpointsubscriptionCycledPostJSONRequestBody = WebhookSubscriptionCycledPayload
-
-// EndpointsubscriptionMigratedPostJSONRequestBody defines body for EndpointsubscriptionMigratedPost for application/json ContentType.
-type EndpointsubscriptionMigratedPostJSONRequestBody = WebhookSubscriptionMigratedPayload
-
-// EndpointsubscriptionPastDuePostJSONRequestBody defines body for EndpointsubscriptionPastDuePost for application/json ContentType.
-type EndpointsubscriptionPastDuePostJSONRequestBody = WebhookSubscriptionPastDuePayload
-
-// EndpointsubscriptionPausedPostJSONRequestBody defines body for EndpointsubscriptionPausedPost for application/json ContentType.
-type EndpointsubscriptionPausedPostJSONRequestBody = WebhookSubscriptionPausedPayload
-
-// EndpointsubscriptionResumedPostJSONRequestBody defines body for EndpointsubscriptionResumedPost for application/json ContentType.
-type EndpointsubscriptionResumedPostJSONRequestBody = WebhookSubscriptionResumedPayload
-
-// EndpointsubscriptionRevokedPostJSONRequestBody defines body for EndpointsubscriptionRevokedPost for application/json ContentType.
-type EndpointsubscriptionRevokedPostJSONRequestBody = WebhookSubscriptionRevokedPayload
-
-// EndpointsubscriptionUncanceledPostJSONRequestBody defines body for EndpointsubscriptionUncanceledPost for application/json ContentType.
-type EndpointsubscriptionUncanceledPostJSONRequestBody = WebhookSubscriptionUncanceledPayload
-
-// EndpointsubscriptionUpdatedPostJSONRequestBody defines body for EndpointsubscriptionUpdatedPost for application/json ContentType.
-type EndpointsubscriptionUpdatedPostJSONRequestBody = WebhookSubscriptionUpdatedPayload
-
-// Getter for additional properties for EventMetadataInput. Returns the specified
-// element and whether it was found
-func (a EventMetadataInput) Get(fieldName string) (value EventMetadataInput_AdditionalProperties, found bool) {
-	if a.AdditionalProperties != nil {
-		value, found = a.AdditionalProperties[fieldName]
-	}
-	return
-}
-
-// Setter for additional properties for EventMetadataInput
-func (a *EventMetadataInput) Set(fieldName string, value EventMetadataInput_AdditionalProperties) {
-	if a.AdditionalProperties == nil {
-		a.AdditionalProperties = make(map[string]EventMetadataInput_AdditionalProperties)
-	}
-	a.AdditionalProperties[fieldName] = value
-}
-
-// Override default JSON handling for EventMetadataInput to handle AdditionalProperties
-func (a *EventMetadataInput) UnmarshalJSON(b []byte) error {
-	object := make(map[string]json.RawMessage)
-	err := json.Unmarshal(b, &object)
-	if err != nil {
-		return err
-	}
-
-	if raw, found := object["_cost"]; found {
-		err = json.Unmarshal(raw, &a.UnderscoreCost)
-		if err != nil {
-			return fmt.Errorf("error reading '_cost': %w", err)
-		}
-		delete(object, "_cost")
-	}
-
-	if raw, found := object["_llm"]; found {
-		err = json.Unmarshal(raw, &a.UnderscoreLlm)
-		if err != nil {
-			return fmt.Errorf("error reading '_llm': %w", err)
-		}
-		delete(object, "_llm")
-	}
-
-	if len(object) != 0 {
-		a.AdditionalProperties = make(map[string]EventMetadataInput_AdditionalProperties)
-		for fieldName, fieldBuf := range object {
-			var fieldVal EventMetadataInput_AdditionalProperties
-			err := json.Unmarshal(fieldBuf, &fieldVal)
-			if err != nil {
-				return fmt.Errorf("error unmarshaling field %s: %w", fieldName, err)
-			}
-			a.AdditionalProperties[fieldName] = fieldVal
-		}
-	}
-	return nil
-}
-
-// Override default JSON handling for EventMetadataInput to handle AdditionalProperties
-func (a EventMetadataInput) MarshalJSON() ([]byte, error) {
-	var err error
-	object := make(map[string]json.RawMessage)
-
-	if a.UnderscoreCost != nil {
-		object["_cost"], err = json.Marshal(a.UnderscoreCost)
-		if err != nil {
-			return nil, fmt.Errorf("error marshaling '_cost': %w", err)
-		}
-	}
-
-	if a.UnderscoreLlm != nil {
-		object["_llm"], err = json.Marshal(a.UnderscoreLlm)
-		if err != nil {
-			return nil, fmt.Errorf("error marshaling '_llm': %w", err)
-		}
-	}
-
-	for fieldName, field := range a.AdditionalProperties {
-		object[fieldName], err = json.Marshal(field)
-		if err != nil {
-			return nil, fmt.Errorf("error marshaling '%s': %w", fieldName, err)
-		}
-	}
-	return json.Marshal(object)
-}
-
-// Getter for additional properties for EventMetadataOutput. Returns the specified
-// element and whether it was found
-func (a EventMetadataOutput) Get(fieldName string) (value EventMetadataOutput_AdditionalProperties, found bool) {
-	if a.AdditionalProperties != nil {
-		value, found = a.AdditionalProperties[fieldName]
-	}
-	return
-}
-
-// Setter for additional properties for EventMetadataOutput
-func (a *EventMetadataOutput) Set(fieldName string, value EventMetadataOutput_AdditionalProperties) {
-	if a.AdditionalProperties == nil {
-		a.AdditionalProperties = make(map[string]EventMetadataOutput_AdditionalProperties)
-	}
-	a.AdditionalProperties[fieldName] = value
-}
-
-// Override default JSON handling for EventMetadataOutput to handle AdditionalProperties
-func (a *EventMetadataOutput) UnmarshalJSON(b []byte) error {
-	object := make(map[string]json.RawMessage)
-	err := json.Unmarshal(b, &object)
-	if err != nil {
-		return err
-	}
-
-	if raw, found := object["_cost"]; found {
-		err = json.Unmarshal(raw, &a.UnderscoreCost)
-		if err != nil {
-			return fmt.Errorf("error reading '_cost': %w", err)
-		}
-		delete(object, "_cost")
-	}
-
-	if raw, found := object["_llm"]; found {
-		err = json.Unmarshal(raw, &a.UnderscoreLlm)
-		if err != nil {
-			return fmt.Errorf("error reading '_llm': %w", err)
-		}
-		delete(object, "_llm")
-	}
-
-	if len(object) != 0 {
-		a.AdditionalProperties = make(map[string]EventMetadataOutput_AdditionalProperties)
-		for fieldName, fieldBuf := range object {
-			var fieldVal EventMetadataOutput_AdditionalProperties
-			err := json.Unmarshal(fieldBuf, &fieldVal)
-			if err != nil {
-				return fmt.Errorf("error unmarshaling field %s: %w", fieldName, err)
-			}
-			a.AdditionalProperties[fieldName] = fieldVal
-		}
-	}
-	return nil
-}
-
-// Override default JSON handling for EventMetadataOutput to handle AdditionalProperties
-func (a EventMetadataOutput) MarshalJSON() ([]byte, error) {
-	var err error
-	object := make(map[string]json.RawMessage)
-
-	if a.UnderscoreCost != nil {
-		object["_cost"], err = json.Marshal(a.UnderscoreCost)
-		if err != nil {
-			return nil, fmt.Errorf("error marshaling '_cost': %w", err)
-		}
-	}
-
-	if a.UnderscoreLlm != nil {
-		object["_llm"], err = json.Marshal(a.UnderscoreLlm)
-		if err != nil {
-			return nil, fmt.Errorf("error marshaling '_llm': %w", err)
-		}
-	}
-
-	for fieldName, field := range a.AdditionalProperties {
-		object[fieldName], err = json.Marshal(field)
-		if err != nil {
-			return nil, fmt.Errorf("error marshaling '%s': %w", fieldName, err)
-		}
-	}
-	return json.Marshal(object)
-}
-
-// AsBenefitCustom returns the union data inside the Benefit as a BenefitCustom
-func (t Benefit) AsBenefitCustom() (BenefitCustom, error) {
-	var body BenefitCustom
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustom overwrites any union data inside the Benefit as the provided BenefitCustom
-func (t *Benefit) FromBenefitCustom(v BenefitCustom) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"custom"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustom performs a merge with any union data inside the Benefit, using the provided BenefitCustom
-func (t *Benefit) MergeBenefitCustom(v BenefitCustom) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"custom"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscord returns the union data inside the Benefit as a BenefitDiscord
-func (t Benefit) AsBenefitDiscord() (BenefitDiscord, error) {
-	var body BenefitDiscord
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscord overwrites any union data inside the Benefit as the provided BenefitDiscord
-func (t *Benefit) FromBenefitDiscord(v BenefitDiscord) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"discord"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscord performs a merge with any union data inside the Benefit, using the provided BenefitDiscord
-func (t *Benefit) MergeBenefitDiscord(v BenefitDiscord) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"discord"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepository returns the union data inside the Benefit as a BenefitGitHubRepository
-func (t Benefit) AsBenefitGitHubRepository() (BenefitGitHubRepository, error) {
-	var body BenefitGitHubRepository
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepository overwrites any union data inside the Benefit as the provided BenefitGitHubRepository
-func (t *Benefit) FromBenefitGitHubRepository(v BenefitGitHubRepository) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"github_repository"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepository performs a merge with any union data inside the Benefit, using the provided BenefitGitHubRepository
-func (t *Benefit) MergeBenefitGitHubRepository(v BenefitGitHubRepository) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"github_repository"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadables returns the union data inside the Benefit as a BenefitDownloadables
-func (t Benefit) AsBenefitDownloadables() (BenefitDownloadables, error) {
-	var body BenefitDownloadables
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadables overwrites any union data inside the Benefit as the provided BenefitDownloadables
-func (t *Benefit) FromBenefitDownloadables(v BenefitDownloadables) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"downloadables"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadables performs a merge with any union data inside the Benefit, using the provided BenefitDownloadables
-func (t *Benefit) MergeBenefitDownloadables(v BenefitDownloadables) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"downloadables"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeys returns the union data inside the Benefit as a BenefitLicenseKeys
-func (t Benefit) AsBenefitLicenseKeys() (BenefitLicenseKeys, error) {
-	var body BenefitLicenseKeys
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeys overwrites any union data inside the Benefit as the provided BenefitLicenseKeys
-func (t *Benefit) FromBenefitLicenseKeys(v BenefitLicenseKeys) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"license_keys"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeys performs a merge with any union data inside the Benefit, using the provided BenefitLicenseKeys
-func (t *Benefit) MergeBenefitLicenseKeys(v BenefitLicenseKeys) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"license_keys"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCredit returns the union data inside the Benefit as a BenefitMeterCredit
-func (t Benefit) AsBenefitMeterCredit() (BenefitMeterCredit, error) {
-	var body BenefitMeterCredit
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCredit overwrites any union data inside the Benefit as the provided BenefitMeterCredit
-func (t *Benefit) FromBenefitMeterCredit(v BenefitMeterCredit) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"meter_credit"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCredit performs a merge with any union data inside the Benefit, using the provided BenefitMeterCredit
-func (t *Benefit) MergeBenefitMeterCredit(v BenefitMeterCredit) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"meter_credit"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlag returns the union data inside the Benefit as a BenefitFeatureFlag
-func (t Benefit) AsBenefitFeatureFlag() (BenefitFeatureFlag, error) {
-	var body BenefitFeatureFlag
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlag overwrites any union data inside the Benefit as the provided BenefitFeatureFlag
-func (t *Benefit) FromBenefitFeatureFlag(v BenefitFeatureFlag) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"feature_flag"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlag performs a merge with any union data inside the Benefit, using the provided BenefitFeatureFlag
-func (t *Benefit) MergeBenefitFeatureFlag(v BenefitFeatureFlag) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"feature_flag"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitSlackSharedChannel returns the union data inside the Benefit as a BenefitSlackSharedChannel
-func (t Benefit) AsBenefitSlackSharedChannel() (BenefitSlackSharedChannel, error) {
-	var body BenefitSlackSharedChannel
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitSlackSharedChannel overwrites any union data inside the Benefit as the provided BenefitSlackSharedChannel
-func (t *Benefit) FromBenefitSlackSharedChannel(v BenefitSlackSharedChannel) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"slack_shared_channel"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitSlackSharedChannel performs a merge with any union data inside the Benefit, using the provided BenefitSlackSharedChannel
-func (t *Benefit) MergeBenefitSlackSharedChannel(v BenefitSlackSharedChannel) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"slack_shared_channel"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t Benefit) Discriminator() (string, error) {
-	var discriminator struct {
-		Discriminator string `json:"type"`
-	}
-	err := json.Unmarshal(t.union, &discriminator)
-	return discriminator.Discriminator, err
-}
-
-func (t Benefit) ValueByDiscriminator() (interface{}, error) {
-	discriminator, err := t.Discriminator()
-	if err != nil {
-		return nil, err
-	}
-	switch discriminator {
-	case "custom":
-		return t.AsBenefitCustom()
-	case "discord":
-		return t.AsBenefitDiscord()
-	case "downloadables":
-		return t.AsBenefitDownloadables()
-	case "feature_flag":
-		return t.AsBenefitFeatureFlag()
-	case "github_repository":
-		return t.AsBenefitGitHubRepository()
-	case "license_keys":
-		return t.AsBenefitLicenseKeys()
-	case "meter_credit":
-		return t.AsBenefitMeterCredit()
-	case "slack_shared_channel":
-		return t.AsBenefitSlackSharedChannel()
-	default:
-		return nil, errors.New("unknown discriminator value: " + discriminator)
-	}
-}
-
-func (t Benefit) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *Benefit) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitCustomCreate returns the union data inside the BenefitCreate as a BenefitCustomCreate
-func (t BenefitCreate) AsBenefitCustomCreate() (BenefitCustomCreate, error) {
-	var body BenefitCustomCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomCreate overwrites any union data inside the BenefitCreate as the provided BenefitCustomCreate
-func (t *BenefitCreate) FromBenefitCustomCreate(v BenefitCustomCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"custom"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitCustomCreate
-func (t *BenefitCreate) MergeBenefitCustomCreate(v BenefitCustomCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"custom"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscordCreate returns the union data inside the BenefitCreate as a BenefitDiscordCreate
-func (t BenefitCreate) AsBenefitDiscordCreate() (BenefitDiscordCreate, error) {
-	var body BenefitDiscordCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordCreate overwrites any union data inside the BenefitCreate as the provided BenefitDiscordCreate
-func (t *BenefitCreate) FromBenefitDiscordCreate(v BenefitDiscordCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"discord"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitDiscordCreate
-func (t *BenefitCreate) MergeBenefitDiscordCreate(v BenefitDiscordCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"discord"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepositoryCreate returns the union data inside the BenefitCreate as a BenefitGitHubRepositoryCreate
-func (t BenefitCreate) AsBenefitGitHubRepositoryCreate() (BenefitGitHubRepositoryCreate, error) {
-	var body BenefitGitHubRepositoryCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryCreate overwrites any union data inside the BenefitCreate as the provided BenefitGitHubRepositoryCreate
-func (t *BenefitCreate) FromBenefitGitHubRepositoryCreate(v BenefitGitHubRepositoryCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"github_repository"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitGitHubRepositoryCreate
-func (t *BenefitCreate) MergeBenefitGitHubRepositoryCreate(v BenefitGitHubRepositoryCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"github_repository"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadablesCreate returns the union data inside the BenefitCreate as a BenefitDownloadablesCreate
-func (t BenefitCreate) AsBenefitDownloadablesCreate() (BenefitDownloadablesCreate, error) {
-	var body BenefitDownloadablesCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesCreate overwrites any union data inside the BenefitCreate as the provided BenefitDownloadablesCreate
-func (t *BenefitCreate) FromBenefitDownloadablesCreate(v BenefitDownloadablesCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"downloadables"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitDownloadablesCreate
-func (t *BenefitCreate) MergeBenefitDownloadablesCreate(v BenefitDownloadablesCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"downloadables"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeysCreate returns the union data inside the BenefitCreate as a BenefitLicenseKeysCreate
-func (t BenefitCreate) AsBenefitLicenseKeysCreate() (BenefitLicenseKeysCreate, error) {
-	var body BenefitLicenseKeysCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysCreate overwrites any union data inside the BenefitCreate as the provided BenefitLicenseKeysCreate
-func (t *BenefitCreate) FromBenefitLicenseKeysCreate(v BenefitLicenseKeysCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"license_keys"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitLicenseKeysCreate
-func (t *BenefitCreate) MergeBenefitLicenseKeysCreate(v BenefitLicenseKeysCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"license_keys"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCreditCreate returns the union data inside the BenefitCreate as a BenefitMeterCreditCreate
-func (t BenefitCreate) AsBenefitMeterCreditCreate() (BenefitMeterCreditCreate, error) {
-	var body BenefitMeterCreditCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditCreate overwrites any union data inside the BenefitCreate as the provided BenefitMeterCreditCreate
-func (t *BenefitCreate) FromBenefitMeterCreditCreate(v BenefitMeterCreditCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"meter_credit"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitMeterCreditCreate
-func (t *BenefitCreate) MergeBenefitMeterCreditCreate(v BenefitMeterCreditCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"meter_credit"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlagCreate returns the union data inside the BenefitCreate as a BenefitFeatureFlagCreate
-func (t BenefitCreate) AsBenefitFeatureFlagCreate() (BenefitFeatureFlagCreate, error) {
-	var body BenefitFeatureFlagCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagCreate overwrites any union data inside the BenefitCreate as the provided BenefitFeatureFlagCreate
-func (t *BenefitCreate) FromBenefitFeatureFlagCreate(v BenefitFeatureFlagCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"feature_flag"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitFeatureFlagCreate
-func (t *BenefitCreate) MergeBenefitFeatureFlagCreate(v BenefitFeatureFlagCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"feature_flag"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitSlackSharedChannelCreate returns the union data inside the BenefitCreate as a BenefitSlackSharedChannelCreate
-func (t BenefitCreate) AsBenefitSlackSharedChannelCreate() (BenefitSlackSharedChannelCreate, error) {
-	var body BenefitSlackSharedChannelCreate
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitSlackSharedChannelCreate overwrites any union data inside the BenefitCreate as the provided BenefitSlackSharedChannelCreate
-func (t *BenefitCreate) FromBenefitSlackSharedChannelCreate(v BenefitSlackSharedChannelCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"slack_shared_channel"}`))
-	t.union = b
-	return err
-}
-
-// MergeBenefitSlackSharedChannelCreate performs a merge with any union data inside the BenefitCreate, using the provided BenefitSlackSharedChannelCreate
-func (t *BenefitCreate) MergeBenefitSlackSharedChannelCreate(v BenefitSlackSharedChannelCreate) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-	b, err = runtime.JSONMerge(b, []byte(`{"type":"slack_shared_channel"}`))
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitCreate) Discriminator() (string, error) {
-	var discriminator struct {
-		Discriminator string `json:"type"`
-	}
-	err := json.Unmarshal(t.union, &discriminator)
-	return discriminator.Discriminator, err
-}
-
-func (t BenefitCreate) ValueByDiscriminator() (interface{}, error) {
-	discriminator, err := t.Discriminator()
-	if err != nil {
-		return nil, err
-	}
-	switch discriminator {
-	case "custom":
-		return t.AsBenefitCustomCreate()
-	case "discord":
-		return t.AsBenefitDiscordCreate()
-	case "downloadables":
-		return t.AsBenefitDownloadablesCreate()
-	case "feature_flag":
-		return t.AsBenefitFeatureFlagCreate()
-	case "github_repository":
-		return t.AsBenefitGitHubRepositoryCreate()
-	case "license_keys":
-		return t.AsBenefitLicenseKeysCreate()
-	case "meter_credit":
-		return t.AsBenefitMeterCreditCreate()
-	case "slack_shared_channel":
-		return t.AsBenefitSlackSharedChannelCreate()
-	default:
-		return nil, errors.New("unknown discriminator value: " + discriminator)
-	}
-}
-
-func (t BenefitCreate) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitCreate) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitCustomCreateMetadata0 returns the union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as a BenefitCustomCreateMetadata0
-func (t BenefitCustomCreate_Metadata_AdditionalProperties) AsBenefitCustomCreateMetadata0() (BenefitCustomCreateMetadata0, error) {
-	var body BenefitCustomCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomCreateMetadata0 overwrites any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as the provided BenefitCustomCreateMetadata0
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) FromBenefitCustomCreateMetadata0(v BenefitCustomCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomCreateMetadata0 performs a merge with any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties, using the provided BenefitCustomCreateMetadata0
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) MergeBenefitCustomCreateMetadata0(v BenefitCustomCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitCustomCreateMetadata1 returns the union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as a BenefitCustomCreateMetadata1
-func (t BenefitCustomCreate_Metadata_AdditionalProperties) AsBenefitCustomCreateMetadata1() (BenefitCustomCreateMetadata1, error) {
-	var body BenefitCustomCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomCreateMetadata1 overwrites any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as the provided BenefitCustomCreateMetadata1
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) FromBenefitCustomCreateMetadata1(v BenefitCustomCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomCreateMetadata1 performs a merge with any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties, using the provided BenefitCustomCreateMetadata1
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) MergeBenefitCustomCreateMetadata1(v BenefitCustomCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitCustomCreateMetadata2 returns the union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as a BenefitCustomCreateMetadata2
-func (t BenefitCustomCreate_Metadata_AdditionalProperties) AsBenefitCustomCreateMetadata2() (BenefitCustomCreateMetadata2, error) {
-	var body BenefitCustomCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomCreateMetadata2 overwrites any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as the provided BenefitCustomCreateMetadata2
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) FromBenefitCustomCreateMetadata2(v BenefitCustomCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomCreateMetadata2 performs a merge with any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties, using the provided BenefitCustomCreateMetadata2
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) MergeBenefitCustomCreateMetadata2(v BenefitCustomCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitCustomCreateMetadata3 returns the union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as a BenefitCustomCreateMetadata3
-func (t BenefitCustomCreate_Metadata_AdditionalProperties) AsBenefitCustomCreateMetadata3() (BenefitCustomCreateMetadata3, error) {
-	var body BenefitCustomCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomCreateMetadata3 overwrites any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties as the provided BenefitCustomCreateMetadata3
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) FromBenefitCustomCreateMetadata3(v BenefitCustomCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomCreateMetadata3 performs a merge with any union data inside the BenefitCustomCreate_Metadata_AdditionalProperties, using the provided BenefitCustomCreateMetadata3
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) MergeBenefitCustomCreateMetadata3(v BenefitCustomCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitCustomCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitCustomCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitCustomUpdateMetadata0 returns the union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as a BenefitCustomUpdateMetadata0
-func (t BenefitCustomUpdate_Metadata_AdditionalProperties) AsBenefitCustomUpdateMetadata0() (BenefitCustomUpdateMetadata0, error) {
-	var body BenefitCustomUpdateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomUpdateMetadata0 overwrites any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as the provided BenefitCustomUpdateMetadata0
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) FromBenefitCustomUpdateMetadata0(v BenefitCustomUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomUpdateMetadata0 performs a merge with any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties, using the provided BenefitCustomUpdateMetadata0
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) MergeBenefitCustomUpdateMetadata0(v BenefitCustomUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitCustomUpdateMetadata1 returns the union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as a BenefitCustomUpdateMetadata1
-func (t BenefitCustomUpdate_Metadata_AdditionalProperties) AsBenefitCustomUpdateMetadata1() (BenefitCustomUpdateMetadata1, error) {
-	var body BenefitCustomUpdateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomUpdateMetadata1 overwrites any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as the provided BenefitCustomUpdateMetadata1
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) FromBenefitCustomUpdateMetadata1(v BenefitCustomUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomUpdateMetadata1 performs a merge with any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties, using the provided BenefitCustomUpdateMetadata1
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) MergeBenefitCustomUpdateMetadata1(v BenefitCustomUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitCustomUpdateMetadata2 returns the union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as a BenefitCustomUpdateMetadata2
-func (t BenefitCustomUpdate_Metadata_AdditionalProperties) AsBenefitCustomUpdateMetadata2() (BenefitCustomUpdateMetadata2, error) {
-	var body BenefitCustomUpdateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomUpdateMetadata2 overwrites any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as the provided BenefitCustomUpdateMetadata2
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) FromBenefitCustomUpdateMetadata2(v BenefitCustomUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomUpdateMetadata2 performs a merge with any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties, using the provided BenefitCustomUpdateMetadata2
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) MergeBenefitCustomUpdateMetadata2(v BenefitCustomUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitCustomUpdateMetadata3 returns the union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as a BenefitCustomUpdateMetadata3
-func (t BenefitCustomUpdate_Metadata_AdditionalProperties) AsBenefitCustomUpdateMetadata3() (BenefitCustomUpdateMetadata3, error) {
-	var body BenefitCustomUpdateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitCustomUpdateMetadata3 overwrites any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties as the provided BenefitCustomUpdateMetadata3
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) FromBenefitCustomUpdateMetadata3(v BenefitCustomUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitCustomUpdateMetadata3 performs a merge with any union data inside the BenefitCustomUpdate_Metadata_AdditionalProperties, using the provided BenefitCustomUpdateMetadata3
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) MergeBenefitCustomUpdateMetadata3(v BenefitCustomUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitCustomUpdate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitCustomUpdate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitDiscordCreateMetadata0 returns the union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as a BenefitDiscordCreateMetadata0
-func (t BenefitDiscordCreate_Metadata_AdditionalProperties) AsBenefitDiscordCreateMetadata0() (BenefitDiscordCreateMetadata0, error) {
-	var body BenefitDiscordCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordCreateMetadata0 overwrites any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as the provided BenefitDiscordCreateMetadata0
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) FromBenefitDiscordCreateMetadata0(v BenefitDiscordCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordCreateMetadata0 performs a merge with any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties, using the provided BenefitDiscordCreateMetadata0
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) MergeBenefitDiscordCreateMetadata0(v BenefitDiscordCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscordCreateMetadata1 returns the union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as a BenefitDiscordCreateMetadata1
-func (t BenefitDiscordCreate_Metadata_AdditionalProperties) AsBenefitDiscordCreateMetadata1() (BenefitDiscordCreateMetadata1, error) {
-	var body BenefitDiscordCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordCreateMetadata1 overwrites any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as the provided BenefitDiscordCreateMetadata1
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) FromBenefitDiscordCreateMetadata1(v BenefitDiscordCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordCreateMetadata1 performs a merge with any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties, using the provided BenefitDiscordCreateMetadata1
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) MergeBenefitDiscordCreateMetadata1(v BenefitDiscordCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscordCreateMetadata2 returns the union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as a BenefitDiscordCreateMetadata2
-func (t BenefitDiscordCreate_Metadata_AdditionalProperties) AsBenefitDiscordCreateMetadata2() (BenefitDiscordCreateMetadata2, error) {
-	var body BenefitDiscordCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordCreateMetadata2 overwrites any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as the provided BenefitDiscordCreateMetadata2
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) FromBenefitDiscordCreateMetadata2(v BenefitDiscordCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordCreateMetadata2 performs a merge with any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties, using the provided BenefitDiscordCreateMetadata2
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) MergeBenefitDiscordCreateMetadata2(v BenefitDiscordCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscordCreateMetadata3 returns the union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as a BenefitDiscordCreateMetadata3
-func (t BenefitDiscordCreate_Metadata_AdditionalProperties) AsBenefitDiscordCreateMetadata3() (BenefitDiscordCreateMetadata3, error) {
-	var body BenefitDiscordCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordCreateMetadata3 overwrites any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties as the provided BenefitDiscordCreateMetadata3
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) FromBenefitDiscordCreateMetadata3(v BenefitDiscordCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordCreateMetadata3 performs a merge with any union data inside the BenefitDiscordCreate_Metadata_AdditionalProperties, using the provided BenefitDiscordCreateMetadata3
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) MergeBenefitDiscordCreateMetadata3(v BenefitDiscordCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitDiscordCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitDiscordCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitDiscordUpdateMetadata0 returns the union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as a BenefitDiscordUpdateMetadata0
-func (t BenefitDiscordUpdate_Metadata_AdditionalProperties) AsBenefitDiscordUpdateMetadata0() (BenefitDiscordUpdateMetadata0, error) {
-	var body BenefitDiscordUpdateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordUpdateMetadata0 overwrites any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as the provided BenefitDiscordUpdateMetadata0
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) FromBenefitDiscordUpdateMetadata0(v BenefitDiscordUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordUpdateMetadata0 performs a merge with any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties, using the provided BenefitDiscordUpdateMetadata0
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) MergeBenefitDiscordUpdateMetadata0(v BenefitDiscordUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscordUpdateMetadata1 returns the union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as a BenefitDiscordUpdateMetadata1
-func (t BenefitDiscordUpdate_Metadata_AdditionalProperties) AsBenefitDiscordUpdateMetadata1() (BenefitDiscordUpdateMetadata1, error) {
-	var body BenefitDiscordUpdateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordUpdateMetadata1 overwrites any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as the provided BenefitDiscordUpdateMetadata1
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) FromBenefitDiscordUpdateMetadata1(v BenefitDiscordUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordUpdateMetadata1 performs a merge with any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties, using the provided BenefitDiscordUpdateMetadata1
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) MergeBenefitDiscordUpdateMetadata1(v BenefitDiscordUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscordUpdateMetadata2 returns the union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as a BenefitDiscordUpdateMetadata2
-func (t BenefitDiscordUpdate_Metadata_AdditionalProperties) AsBenefitDiscordUpdateMetadata2() (BenefitDiscordUpdateMetadata2, error) {
-	var body BenefitDiscordUpdateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordUpdateMetadata2 overwrites any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as the provided BenefitDiscordUpdateMetadata2
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) FromBenefitDiscordUpdateMetadata2(v BenefitDiscordUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordUpdateMetadata2 performs a merge with any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties, using the provided BenefitDiscordUpdateMetadata2
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) MergeBenefitDiscordUpdateMetadata2(v BenefitDiscordUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDiscordUpdateMetadata3 returns the union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as a BenefitDiscordUpdateMetadata3
-func (t BenefitDiscordUpdate_Metadata_AdditionalProperties) AsBenefitDiscordUpdateMetadata3() (BenefitDiscordUpdateMetadata3, error) {
-	var body BenefitDiscordUpdateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDiscordUpdateMetadata3 overwrites any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties as the provided BenefitDiscordUpdateMetadata3
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) FromBenefitDiscordUpdateMetadata3(v BenefitDiscordUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDiscordUpdateMetadata3 performs a merge with any union data inside the BenefitDiscordUpdate_Metadata_AdditionalProperties, using the provided BenefitDiscordUpdateMetadata3
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) MergeBenefitDiscordUpdateMetadata3(v BenefitDiscordUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitDiscordUpdate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitDiscordUpdate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitDownloadablesCreateMetadata0 returns the union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as a BenefitDownloadablesCreateMetadata0
-func (t BenefitDownloadablesCreate_Metadata_AdditionalProperties) AsBenefitDownloadablesCreateMetadata0() (BenefitDownloadablesCreateMetadata0, error) {
-	var body BenefitDownloadablesCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesCreateMetadata0 overwrites any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as the provided BenefitDownloadablesCreateMetadata0
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) FromBenefitDownloadablesCreateMetadata0(v BenefitDownloadablesCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesCreateMetadata0 performs a merge with any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesCreateMetadata0
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) MergeBenefitDownloadablesCreateMetadata0(v BenefitDownloadablesCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadablesCreateMetadata1 returns the union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as a BenefitDownloadablesCreateMetadata1
-func (t BenefitDownloadablesCreate_Metadata_AdditionalProperties) AsBenefitDownloadablesCreateMetadata1() (BenefitDownloadablesCreateMetadata1, error) {
-	var body BenefitDownloadablesCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesCreateMetadata1 overwrites any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as the provided BenefitDownloadablesCreateMetadata1
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) FromBenefitDownloadablesCreateMetadata1(v BenefitDownloadablesCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesCreateMetadata1 performs a merge with any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesCreateMetadata1
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) MergeBenefitDownloadablesCreateMetadata1(v BenefitDownloadablesCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadablesCreateMetadata2 returns the union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as a BenefitDownloadablesCreateMetadata2
-func (t BenefitDownloadablesCreate_Metadata_AdditionalProperties) AsBenefitDownloadablesCreateMetadata2() (BenefitDownloadablesCreateMetadata2, error) {
-	var body BenefitDownloadablesCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesCreateMetadata2 overwrites any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as the provided BenefitDownloadablesCreateMetadata2
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) FromBenefitDownloadablesCreateMetadata2(v BenefitDownloadablesCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesCreateMetadata2 performs a merge with any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesCreateMetadata2
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) MergeBenefitDownloadablesCreateMetadata2(v BenefitDownloadablesCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadablesCreateMetadata3 returns the union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as a BenefitDownloadablesCreateMetadata3
-func (t BenefitDownloadablesCreate_Metadata_AdditionalProperties) AsBenefitDownloadablesCreateMetadata3() (BenefitDownloadablesCreateMetadata3, error) {
-	var body BenefitDownloadablesCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesCreateMetadata3 overwrites any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties as the provided BenefitDownloadablesCreateMetadata3
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) FromBenefitDownloadablesCreateMetadata3(v BenefitDownloadablesCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesCreateMetadata3 performs a merge with any union data inside the BenefitDownloadablesCreate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesCreateMetadata3
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) MergeBenefitDownloadablesCreateMetadata3(v BenefitDownloadablesCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitDownloadablesCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitDownloadablesCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitDownloadablesUpdateMetadata0 returns the union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as a BenefitDownloadablesUpdateMetadata0
-func (t BenefitDownloadablesUpdate_Metadata_AdditionalProperties) AsBenefitDownloadablesUpdateMetadata0() (BenefitDownloadablesUpdateMetadata0, error) {
-	var body BenefitDownloadablesUpdateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesUpdateMetadata0 overwrites any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as the provided BenefitDownloadablesUpdateMetadata0
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) FromBenefitDownloadablesUpdateMetadata0(v BenefitDownloadablesUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesUpdateMetadata0 performs a merge with any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesUpdateMetadata0
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) MergeBenefitDownloadablesUpdateMetadata0(v BenefitDownloadablesUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadablesUpdateMetadata1 returns the union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as a BenefitDownloadablesUpdateMetadata1
-func (t BenefitDownloadablesUpdate_Metadata_AdditionalProperties) AsBenefitDownloadablesUpdateMetadata1() (BenefitDownloadablesUpdateMetadata1, error) {
-	var body BenefitDownloadablesUpdateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesUpdateMetadata1 overwrites any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as the provided BenefitDownloadablesUpdateMetadata1
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) FromBenefitDownloadablesUpdateMetadata1(v BenefitDownloadablesUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesUpdateMetadata1 performs a merge with any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesUpdateMetadata1
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) MergeBenefitDownloadablesUpdateMetadata1(v BenefitDownloadablesUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadablesUpdateMetadata2 returns the union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as a BenefitDownloadablesUpdateMetadata2
-func (t BenefitDownloadablesUpdate_Metadata_AdditionalProperties) AsBenefitDownloadablesUpdateMetadata2() (BenefitDownloadablesUpdateMetadata2, error) {
-	var body BenefitDownloadablesUpdateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesUpdateMetadata2 overwrites any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as the provided BenefitDownloadablesUpdateMetadata2
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) FromBenefitDownloadablesUpdateMetadata2(v BenefitDownloadablesUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesUpdateMetadata2 performs a merge with any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesUpdateMetadata2
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) MergeBenefitDownloadablesUpdateMetadata2(v BenefitDownloadablesUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitDownloadablesUpdateMetadata3 returns the union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as a BenefitDownloadablesUpdateMetadata3
-func (t BenefitDownloadablesUpdate_Metadata_AdditionalProperties) AsBenefitDownloadablesUpdateMetadata3() (BenefitDownloadablesUpdateMetadata3, error) {
-	var body BenefitDownloadablesUpdateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitDownloadablesUpdateMetadata3 overwrites any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties as the provided BenefitDownloadablesUpdateMetadata3
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) FromBenefitDownloadablesUpdateMetadata3(v BenefitDownloadablesUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitDownloadablesUpdateMetadata3 performs a merge with any union data inside the BenefitDownloadablesUpdate_Metadata_AdditionalProperties, using the provided BenefitDownloadablesUpdateMetadata3
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) MergeBenefitDownloadablesUpdateMetadata3(v BenefitDownloadablesUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitDownloadablesUpdate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitDownloadablesUpdate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitFeatureFlagCreateMetadata0 returns the union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as a BenefitFeatureFlagCreateMetadata0
-func (t BenefitFeatureFlagCreate_Metadata_AdditionalProperties) AsBenefitFeatureFlagCreateMetadata0() (BenefitFeatureFlagCreateMetadata0, error) {
-	var body BenefitFeatureFlagCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagCreateMetadata0 overwrites any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagCreateMetadata0
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) FromBenefitFeatureFlagCreateMetadata0(v BenefitFeatureFlagCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagCreateMetadata0 performs a merge with any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagCreateMetadata0
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagCreateMetadata0(v BenefitFeatureFlagCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlagCreateMetadata1 returns the union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as a BenefitFeatureFlagCreateMetadata1
-func (t BenefitFeatureFlagCreate_Metadata_AdditionalProperties) AsBenefitFeatureFlagCreateMetadata1() (BenefitFeatureFlagCreateMetadata1, error) {
-	var body BenefitFeatureFlagCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagCreateMetadata1 overwrites any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagCreateMetadata1
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) FromBenefitFeatureFlagCreateMetadata1(v BenefitFeatureFlagCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagCreateMetadata1 performs a merge with any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagCreateMetadata1
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagCreateMetadata1(v BenefitFeatureFlagCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlagCreateMetadata2 returns the union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as a BenefitFeatureFlagCreateMetadata2
-func (t BenefitFeatureFlagCreate_Metadata_AdditionalProperties) AsBenefitFeatureFlagCreateMetadata2() (BenefitFeatureFlagCreateMetadata2, error) {
-	var body BenefitFeatureFlagCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagCreateMetadata2 overwrites any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagCreateMetadata2
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) FromBenefitFeatureFlagCreateMetadata2(v BenefitFeatureFlagCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagCreateMetadata2 performs a merge with any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagCreateMetadata2
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagCreateMetadata2(v BenefitFeatureFlagCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlagCreateMetadata3 returns the union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as a BenefitFeatureFlagCreateMetadata3
-func (t BenefitFeatureFlagCreate_Metadata_AdditionalProperties) AsBenefitFeatureFlagCreateMetadata3() (BenefitFeatureFlagCreateMetadata3, error) {
-	var body BenefitFeatureFlagCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagCreateMetadata3 overwrites any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagCreateMetadata3
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) FromBenefitFeatureFlagCreateMetadata3(v BenefitFeatureFlagCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagCreateMetadata3 performs a merge with any union data inside the BenefitFeatureFlagCreate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagCreateMetadata3
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagCreateMetadata3(v BenefitFeatureFlagCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitFeatureFlagCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitFeatureFlagCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitFeatureFlagUpdateMetadata0 returns the union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as a BenefitFeatureFlagUpdateMetadata0
-func (t BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) AsBenefitFeatureFlagUpdateMetadata0() (BenefitFeatureFlagUpdateMetadata0, error) {
-	var body BenefitFeatureFlagUpdateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagUpdateMetadata0 overwrites any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagUpdateMetadata0
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) FromBenefitFeatureFlagUpdateMetadata0(v BenefitFeatureFlagUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagUpdateMetadata0 performs a merge with any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagUpdateMetadata0
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagUpdateMetadata0(v BenefitFeatureFlagUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlagUpdateMetadata1 returns the union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as a BenefitFeatureFlagUpdateMetadata1
-func (t BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) AsBenefitFeatureFlagUpdateMetadata1() (BenefitFeatureFlagUpdateMetadata1, error) {
-	var body BenefitFeatureFlagUpdateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagUpdateMetadata1 overwrites any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagUpdateMetadata1
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) FromBenefitFeatureFlagUpdateMetadata1(v BenefitFeatureFlagUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagUpdateMetadata1 performs a merge with any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagUpdateMetadata1
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagUpdateMetadata1(v BenefitFeatureFlagUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlagUpdateMetadata2 returns the union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as a BenefitFeatureFlagUpdateMetadata2
-func (t BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) AsBenefitFeatureFlagUpdateMetadata2() (BenefitFeatureFlagUpdateMetadata2, error) {
-	var body BenefitFeatureFlagUpdateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagUpdateMetadata2 overwrites any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagUpdateMetadata2
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) FromBenefitFeatureFlagUpdateMetadata2(v BenefitFeatureFlagUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagUpdateMetadata2 performs a merge with any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagUpdateMetadata2
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagUpdateMetadata2(v BenefitFeatureFlagUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitFeatureFlagUpdateMetadata3 returns the union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as a BenefitFeatureFlagUpdateMetadata3
-func (t BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) AsBenefitFeatureFlagUpdateMetadata3() (BenefitFeatureFlagUpdateMetadata3, error) {
-	var body BenefitFeatureFlagUpdateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitFeatureFlagUpdateMetadata3 overwrites any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties as the provided BenefitFeatureFlagUpdateMetadata3
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) FromBenefitFeatureFlagUpdateMetadata3(v BenefitFeatureFlagUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitFeatureFlagUpdateMetadata3 performs a merge with any union data inside the BenefitFeatureFlagUpdate_Metadata_AdditionalProperties, using the provided BenefitFeatureFlagUpdateMetadata3
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) MergeBenefitFeatureFlagUpdateMetadata3(v BenefitFeatureFlagUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitFeatureFlagUpdate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitGitHubRepositoryCreateMetadata0 returns the union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryCreateMetadata0
-func (t BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryCreateMetadata0() (BenefitGitHubRepositoryCreateMetadata0, error) {
-	var body BenefitGitHubRepositoryCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryCreateMetadata0 overwrites any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryCreateMetadata0
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryCreateMetadata0(v BenefitGitHubRepositoryCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryCreateMetadata0 performs a merge with any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryCreateMetadata0
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryCreateMetadata0(v BenefitGitHubRepositoryCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepositoryCreateMetadata1 returns the union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryCreateMetadata1
-func (t BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryCreateMetadata1() (BenefitGitHubRepositoryCreateMetadata1, error) {
-	var body BenefitGitHubRepositoryCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryCreateMetadata1 overwrites any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryCreateMetadata1
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryCreateMetadata1(v BenefitGitHubRepositoryCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryCreateMetadata1 performs a merge with any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryCreateMetadata1
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryCreateMetadata1(v BenefitGitHubRepositoryCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepositoryCreateMetadata2 returns the union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryCreateMetadata2
-func (t BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryCreateMetadata2() (BenefitGitHubRepositoryCreateMetadata2, error) {
-	var body BenefitGitHubRepositoryCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryCreateMetadata2 overwrites any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryCreateMetadata2
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryCreateMetadata2(v BenefitGitHubRepositoryCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryCreateMetadata2 performs a merge with any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryCreateMetadata2
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryCreateMetadata2(v BenefitGitHubRepositoryCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepositoryCreateMetadata3 returns the union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryCreateMetadata3
-func (t BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryCreateMetadata3() (BenefitGitHubRepositoryCreateMetadata3, error) {
-	var body BenefitGitHubRepositoryCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryCreateMetadata3 overwrites any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryCreateMetadata3
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryCreateMetadata3(v BenefitGitHubRepositoryCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryCreateMetadata3 performs a merge with any union data inside the BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryCreateMetadata3
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryCreateMetadata3(v BenefitGitHubRepositoryCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitGitHubRepositoryCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitGitHubRepositoryUpdateMetadata0 returns the union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryUpdateMetadata0
-func (t BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryUpdateMetadata0() (BenefitGitHubRepositoryUpdateMetadata0, error) {
-	var body BenefitGitHubRepositoryUpdateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryUpdateMetadata0 overwrites any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryUpdateMetadata0
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryUpdateMetadata0(v BenefitGitHubRepositoryUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryUpdateMetadata0 performs a merge with any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryUpdateMetadata0
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryUpdateMetadata0(v BenefitGitHubRepositoryUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepositoryUpdateMetadata1 returns the union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryUpdateMetadata1
-func (t BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryUpdateMetadata1() (BenefitGitHubRepositoryUpdateMetadata1, error) {
-	var body BenefitGitHubRepositoryUpdateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryUpdateMetadata1 overwrites any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryUpdateMetadata1
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryUpdateMetadata1(v BenefitGitHubRepositoryUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryUpdateMetadata1 performs a merge with any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryUpdateMetadata1
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryUpdateMetadata1(v BenefitGitHubRepositoryUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepositoryUpdateMetadata2 returns the union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryUpdateMetadata2
-func (t BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryUpdateMetadata2() (BenefitGitHubRepositoryUpdateMetadata2, error) {
-	var body BenefitGitHubRepositoryUpdateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryUpdateMetadata2 overwrites any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryUpdateMetadata2
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryUpdateMetadata2(v BenefitGitHubRepositoryUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryUpdateMetadata2 performs a merge with any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryUpdateMetadata2
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryUpdateMetadata2(v BenefitGitHubRepositoryUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGitHubRepositoryUpdateMetadata3 returns the union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as a BenefitGitHubRepositoryUpdateMetadata3
-func (t BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) AsBenefitGitHubRepositoryUpdateMetadata3() (BenefitGitHubRepositoryUpdateMetadata3, error) {
-	var body BenefitGitHubRepositoryUpdateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGitHubRepositoryUpdateMetadata3 overwrites any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties as the provided BenefitGitHubRepositoryUpdateMetadata3
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) FromBenefitGitHubRepositoryUpdateMetadata3(v BenefitGitHubRepositoryUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGitHubRepositoryUpdateMetadata3 performs a merge with any union data inside the BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties, using the provided BenefitGitHubRepositoryUpdateMetadata3
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) MergeBenefitGitHubRepositoryUpdateMetadata3(v BenefitGitHubRepositoryUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitGitHubRepositoryUpdate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitGrantDiscordProperties returns the union data inside the BenefitGrant_Properties as a BenefitGrantDiscordProperties
-func (t BenefitGrant_Properties) AsBenefitGrantDiscordProperties() (BenefitGrantDiscordProperties, error) {
-	var body BenefitGrantDiscordProperties
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantDiscordProperties overwrites any union data inside the BenefitGrant_Properties as the provided BenefitGrantDiscordProperties
-func (t *BenefitGrant_Properties) FromBenefitGrantDiscordProperties(v BenefitGrantDiscordProperties) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantDiscordProperties performs a merge with any union data inside the BenefitGrant_Properties, using the provided BenefitGrantDiscordProperties
-func (t *BenefitGrant_Properties) MergeBenefitGrantDiscordProperties(v BenefitGrantDiscordProperties) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantGitHubRepositoryProperties returns the union data inside the BenefitGrant_Properties as a BenefitGrantGitHubRepositoryProperties
-func (t BenefitGrant_Properties) AsBenefitGrantGitHubRepositoryProperties() (BenefitGrantGitHubRepositoryProperties, error) {
-	var body BenefitGrantGitHubRepositoryProperties
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantGitHubRepositoryProperties overwrites any union data inside the BenefitGrant_Properties as the provided BenefitGrantGitHubRepositoryProperties
-func (t *BenefitGrant_Properties) FromBenefitGrantGitHubRepositoryProperties(v BenefitGrantGitHubRepositoryProperties) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantGitHubRepositoryProperties performs a merge with any union data inside the BenefitGrant_Properties, using the provided BenefitGrantGitHubRepositoryProperties
-func (t *BenefitGrant_Properties) MergeBenefitGrantGitHubRepositoryProperties(v BenefitGrantGitHubRepositoryProperties) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantDownloadablesProperties returns the union data inside the BenefitGrant_Properties as a BenefitGrantDownloadablesProperties
-func (t BenefitGrant_Properties) AsBenefitGrantDownloadablesProperties() (BenefitGrantDownloadablesProperties, error) {
-	var body BenefitGrantDownloadablesProperties
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantDownloadablesProperties overwrites any union data inside the BenefitGrant_Properties as the provided BenefitGrantDownloadablesProperties
-func (t *BenefitGrant_Properties) FromBenefitGrantDownloadablesProperties(v BenefitGrantDownloadablesProperties) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantDownloadablesProperties performs a merge with any union data inside the BenefitGrant_Properties, using the provided BenefitGrantDownloadablesProperties
-func (t *BenefitGrant_Properties) MergeBenefitGrantDownloadablesProperties(v BenefitGrantDownloadablesProperties) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantLicenseKeysProperties returns the union data inside the BenefitGrant_Properties as a BenefitGrantLicenseKeysProperties
-func (t BenefitGrant_Properties) AsBenefitGrantLicenseKeysProperties() (BenefitGrantLicenseKeysProperties, error) {
-	var body BenefitGrantLicenseKeysProperties
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantLicenseKeysProperties overwrites any union data inside the BenefitGrant_Properties as the provided BenefitGrantLicenseKeysProperties
-func (t *BenefitGrant_Properties) FromBenefitGrantLicenseKeysProperties(v BenefitGrantLicenseKeysProperties) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantLicenseKeysProperties performs a merge with any union data inside the BenefitGrant_Properties, using the provided BenefitGrantLicenseKeysProperties
-func (t *BenefitGrant_Properties) MergeBenefitGrantLicenseKeysProperties(v BenefitGrantLicenseKeysProperties) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantCustomProperties returns the union data inside the BenefitGrant_Properties as a BenefitGrantCustomProperties
-func (t BenefitGrant_Properties) AsBenefitGrantCustomProperties() (BenefitGrantCustomProperties, error) {
-	var body BenefitGrantCustomProperties
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantCustomProperties overwrites any union data inside the BenefitGrant_Properties as the provided BenefitGrantCustomProperties
-func (t *BenefitGrant_Properties) FromBenefitGrantCustomProperties(v BenefitGrantCustomProperties) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantCustomProperties performs a merge with any union data inside the BenefitGrant_Properties, using the provided BenefitGrantCustomProperties
-func (t *BenefitGrant_Properties) MergeBenefitGrantCustomProperties(v BenefitGrantCustomProperties) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantFeatureFlagProperties returns the union data inside the BenefitGrant_Properties as a BenefitGrantFeatureFlagProperties
-func (t BenefitGrant_Properties) AsBenefitGrantFeatureFlagProperties() (BenefitGrantFeatureFlagProperties, error) {
-	var body BenefitGrantFeatureFlagProperties
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantFeatureFlagProperties overwrites any union data inside the BenefitGrant_Properties as the provided BenefitGrantFeatureFlagProperties
-func (t *BenefitGrant_Properties) FromBenefitGrantFeatureFlagProperties(v BenefitGrantFeatureFlagProperties) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantFeatureFlagProperties performs a merge with any union data inside the BenefitGrant_Properties, using the provided BenefitGrantFeatureFlagProperties
-func (t *BenefitGrant_Properties) MergeBenefitGrantFeatureFlagProperties(v BenefitGrantFeatureFlagProperties) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantSlackSharedChannelProperties returns the union data inside the BenefitGrant_Properties as a BenefitGrantSlackSharedChannelProperties
-func (t BenefitGrant_Properties) AsBenefitGrantSlackSharedChannelProperties() (BenefitGrantSlackSharedChannelProperties, error) {
-	var body BenefitGrantSlackSharedChannelProperties
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantSlackSharedChannelProperties overwrites any union data inside the BenefitGrant_Properties as the provided BenefitGrantSlackSharedChannelProperties
-func (t *BenefitGrant_Properties) FromBenefitGrantSlackSharedChannelProperties(v BenefitGrantSlackSharedChannelProperties) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantSlackSharedChannelProperties performs a merge with any union data inside the BenefitGrant_Properties, using the provided BenefitGrantSlackSharedChannelProperties
-func (t *BenefitGrant_Properties) MergeBenefitGrantSlackSharedChannelProperties(v BenefitGrantSlackSharedChannelProperties) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitGrant_Properties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitGrant_Properties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitGrantDiscordWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantDiscordWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantDiscordWebhook() (BenefitGrantDiscordWebhook, error) {
-	var body BenefitGrantDiscordWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantDiscordWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantDiscordWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantDiscordWebhook(v BenefitGrantDiscordWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantDiscordWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantDiscordWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantDiscordWebhook(v BenefitGrantDiscordWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantCustomWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantCustomWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantCustomWebhook() (BenefitGrantCustomWebhook, error) {
-	var body BenefitGrantCustomWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantCustomWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantCustomWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantCustomWebhook(v BenefitGrantCustomWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantCustomWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantCustomWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantCustomWebhook(v BenefitGrantCustomWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantGitHubRepositoryWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantGitHubRepositoryWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantGitHubRepositoryWebhook() (BenefitGrantGitHubRepositoryWebhook, error) {
-	var body BenefitGrantGitHubRepositoryWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantGitHubRepositoryWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantGitHubRepositoryWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantGitHubRepositoryWebhook(v BenefitGrantGitHubRepositoryWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantGitHubRepositoryWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantGitHubRepositoryWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantGitHubRepositoryWebhook(v BenefitGrantGitHubRepositoryWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantDownloadablesWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantDownloadablesWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantDownloadablesWebhook() (BenefitGrantDownloadablesWebhook, error) {
-	var body BenefitGrantDownloadablesWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantDownloadablesWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantDownloadablesWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantDownloadablesWebhook(v BenefitGrantDownloadablesWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantDownloadablesWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantDownloadablesWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantDownloadablesWebhook(v BenefitGrantDownloadablesWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantLicenseKeysWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantLicenseKeysWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantLicenseKeysWebhook() (BenefitGrantLicenseKeysWebhook, error) {
-	var body BenefitGrantLicenseKeysWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantLicenseKeysWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantLicenseKeysWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantLicenseKeysWebhook(v BenefitGrantLicenseKeysWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantLicenseKeysWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantLicenseKeysWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantLicenseKeysWebhook(v BenefitGrantLicenseKeysWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantMeterCreditWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantMeterCreditWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantMeterCreditWebhook() (BenefitGrantMeterCreditWebhook, error) {
-	var body BenefitGrantMeterCreditWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantMeterCreditWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantMeterCreditWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantMeterCreditWebhook(v BenefitGrantMeterCreditWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantMeterCreditWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantMeterCreditWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantMeterCreditWebhook(v BenefitGrantMeterCreditWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantFeatureFlagWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantFeatureFlagWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantFeatureFlagWebhook() (BenefitGrantFeatureFlagWebhook, error) {
-	var body BenefitGrantFeatureFlagWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantFeatureFlagWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantFeatureFlagWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantFeatureFlagWebhook(v BenefitGrantFeatureFlagWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantFeatureFlagWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantFeatureFlagWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantFeatureFlagWebhook(v BenefitGrantFeatureFlagWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitGrantSlackSharedChannelWebhook returns the union data inside the BenefitGrantWebhook as a BenefitGrantSlackSharedChannelWebhook
-func (t BenefitGrantWebhook) AsBenefitGrantSlackSharedChannelWebhook() (BenefitGrantSlackSharedChannelWebhook, error) {
-	var body BenefitGrantSlackSharedChannelWebhook
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitGrantSlackSharedChannelWebhook overwrites any union data inside the BenefitGrantWebhook as the provided BenefitGrantSlackSharedChannelWebhook
-func (t *BenefitGrantWebhook) FromBenefitGrantSlackSharedChannelWebhook(v BenefitGrantSlackSharedChannelWebhook) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitGrantSlackSharedChannelWebhook performs a merge with any union data inside the BenefitGrantWebhook, using the provided BenefitGrantSlackSharedChannelWebhook
-func (t *BenefitGrantWebhook) MergeBenefitGrantSlackSharedChannelWebhook(v BenefitGrantSlackSharedChannelWebhook) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitGrantWebhook) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitGrantWebhook) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitLicenseKeysCreateMetadata0 returns the union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as a BenefitLicenseKeysCreateMetadata0
-func (t BenefitLicenseKeysCreate_Metadata_AdditionalProperties) AsBenefitLicenseKeysCreateMetadata0() (BenefitLicenseKeysCreateMetadata0, error) {
-	var body BenefitLicenseKeysCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysCreateMetadata0 overwrites any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysCreateMetadata0
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) FromBenefitLicenseKeysCreateMetadata0(v BenefitLicenseKeysCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysCreateMetadata0 performs a merge with any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysCreateMetadata0
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysCreateMetadata0(v BenefitLicenseKeysCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeysCreateMetadata1 returns the union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as a BenefitLicenseKeysCreateMetadata1
-func (t BenefitLicenseKeysCreate_Metadata_AdditionalProperties) AsBenefitLicenseKeysCreateMetadata1() (BenefitLicenseKeysCreateMetadata1, error) {
-	var body BenefitLicenseKeysCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysCreateMetadata1 overwrites any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysCreateMetadata1
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) FromBenefitLicenseKeysCreateMetadata1(v BenefitLicenseKeysCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysCreateMetadata1 performs a merge with any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysCreateMetadata1
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysCreateMetadata1(v BenefitLicenseKeysCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeysCreateMetadata2 returns the union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as a BenefitLicenseKeysCreateMetadata2
-func (t BenefitLicenseKeysCreate_Metadata_AdditionalProperties) AsBenefitLicenseKeysCreateMetadata2() (BenefitLicenseKeysCreateMetadata2, error) {
-	var body BenefitLicenseKeysCreateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysCreateMetadata2 overwrites any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysCreateMetadata2
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) FromBenefitLicenseKeysCreateMetadata2(v BenefitLicenseKeysCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysCreateMetadata2 performs a merge with any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysCreateMetadata2
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysCreateMetadata2(v BenefitLicenseKeysCreateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeysCreateMetadata3 returns the union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as a BenefitLicenseKeysCreateMetadata3
-func (t BenefitLicenseKeysCreate_Metadata_AdditionalProperties) AsBenefitLicenseKeysCreateMetadata3() (BenefitLicenseKeysCreateMetadata3, error) {
-	var body BenefitLicenseKeysCreateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysCreateMetadata3 overwrites any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysCreateMetadata3
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) FromBenefitLicenseKeysCreateMetadata3(v BenefitLicenseKeysCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysCreateMetadata3 performs a merge with any union data inside the BenefitLicenseKeysCreate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysCreateMetadata3
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysCreateMetadata3(v BenefitLicenseKeysCreateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitLicenseKeysCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitLicenseKeysCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitLicenseKeysUpdateMetadata0 returns the union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as a BenefitLicenseKeysUpdateMetadata0
-func (t BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) AsBenefitLicenseKeysUpdateMetadata0() (BenefitLicenseKeysUpdateMetadata0, error) {
-	var body BenefitLicenseKeysUpdateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysUpdateMetadata0 overwrites any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysUpdateMetadata0
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) FromBenefitLicenseKeysUpdateMetadata0(v BenefitLicenseKeysUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysUpdateMetadata0 performs a merge with any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysUpdateMetadata0
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysUpdateMetadata0(v BenefitLicenseKeysUpdateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeysUpdateMetadata1 returns the union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as a BenefitLicenseKeysUpdateMetadata1
-func (t BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) AsBenefitLicenseKeysUpdateMetadata1() (BenefitLicenseKeysUpdateMetadata1, error) {
-	var body BenefitLicenseKeysUpdateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysUpdateMetadata1 overwrites any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysUpdateMetadata1
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) FromBenefitLicenseKeysUpdateMetadata1(v BenefitLicenseKeysUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysUpdateMetadata1 performs a merge with any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysUpdateMetadata1
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysUpdateMetadata1(v BenefitLicenseKeysUpdateMetadata1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeysUpdateMetadata2 returns the union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as a BenefitLicenseKeysUpdateMetadata2
-func (t BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) AsBenefitLicenseKeysUpdateMetadata2() (BenefitLicenseKeysUpdateMetadata2, error) {
-	var body BenefitLicenseKeysUpdateMetadata2
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysUpdateMetadata2 overwrites any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysUpdateMetadata2
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) FromBenefitLicenseKeysUpdateMetadata2(v BenefitLicenseKeysUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysUpdateMetadata2 performs a merge with any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysUpdateMetadata2
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysUpdateMetadata2(v BenefitLicenseKeysUpdateMetadata2) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitLicenseKeysUpdateMetadata3 returns the union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as a BenefitLicenseKeysUpdateMetadata3
-func (t BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) AsBenefitLicenseKeysUpdateMetadata3() (BenefitLicenseKeysUpdateMetadata3, error) {
-	var body BenefitLicenseKeysUpdateMetadata3
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitLicenseKeysUpdateMetadata3 overwrites any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties as the provided BenefitLicenseKeysUpdateMetadata3
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) FromBenefitLicenseKeysUpdateMetadata3(v BenefitLicenseKeysUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitLicenseKeysUpdateMetadata3 performs a merge with any union data inside the BenefitLicenseKeysUpdate_Metadata_AdditionalProperties, using the provided BenefitLicenseKeysUpdateMetadata3
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) MergeBenefitLicenseKeysUpdateMetadata3(v BenefitLicenseKeysUpdateMetadata3) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *BenefitLicenseKeysUpdate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
-// AsBenefitMeterCreditCreateMetadata0 returns the union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as a BenefitMeterCreditCreateMetadata0
-func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) AsBenefitMeterCreditCreateMetadata0() (BenefitMeterCreditCreateMetadata0, error) {
-	var body BenefitMeterCreditCreateMetadata0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditCreateMetadata0 overwrites any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as the provided BenefitMeterCreditCreateMetadata0
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) FromBenefitMeterCreditCreateMetadata0(v BenefitMeterCreditCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeBenefitMeterCreditCreateMetadata0 performs a merge with any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties, using the provided BenefitMeterCreditCreateMetadata0
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) MergeBenefitMeterCreditCreateMetadata0(v BenefitMeterCreditCreateMetadata0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsBenefitMeterCreditCreateMetadata1 returns the union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as a BenefitMeterCreditCreateMetadata1
-func (t BenefitMeterCreditCreate_Metadata_AdditionalProperties) AsBenefitMeterCreditCreateMetadata1() (BenefitMeterCreditCreateMetadata1, error) {
-	var body BenefitMeterCreditCreateMetadata1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromBenefitMeterCreditCreateMetadata1 overwrites any union data inside the BenefitMeterCreditCreate_Metadata_AdditionalProperties as the provided BenefitMeterCreditCreateMetadata1
-func (t *BenefitMeterCreditCreate_Metadata_AdditionalProperties) FromBenefitMeterCreditCreateMetadata1(v BenefitMeterCreditCreateMetadata1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}

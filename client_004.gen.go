@@ -18,6 +18,3472 @@ import (
 	openapi_types "github.com/oapi-codegen/runtime/types"
 )
 
+// MergeMetricsTotalsRevenue0 performs a merge with any union data inside the MetricsTotals_Revenue, using the provided MetricsTotalsRevenue0
+func (t *MetricsTotals_Revenue) MergeMetricsTotalsRevenue0(v MetricsTotalsRevenue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsRevenue1 returns the union data inside the MetricsTotals_Revenue as a MetricsTotalsRevenue1
+func (t MetricsTotals_Revenue) AsMetricsTotalsRevenue1() (MetricsTotalsRevenue1, error) {
+	var body MetricsTotalsRevenue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsRevenue1 overwrites any union data inside the MetricsTotals_Revenue as the provided MetricsTotalsRevenue1
+func (t *MetricsTotals_Revenue) FromMetricsTotalsRevenue1(v MetricsTotalsRevenue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsRevenue1 performs a merge with any union data inside the MetricsTotals_Revenue, using the provided MetricsTotalsRevenue1
+func (t *MetricsTotals_Revenue) MergeMetricsTotalsRevenue1(v MetricsTotalsRevenue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_Revenue) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_Revenue) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsSeatCustomers0 returns the union data inside the MetricsTotals_SeatCustomers as a MetricsTotalsSeatCustomers0
+func (t MetricsTotals_SeatCustomers) AsMetricsTotalsSeatCustomers0() (MetricsTotalsSeatCustomers0, error) {
+	var body MetricsTotalsSeatCustomers0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatCustomers0 overwrites any union data inside the MetricsTotals_SeatCustomers as the provided MetricsTotalsSeatCustomers0
+func (t *MetricsTotals_SeatCustomers) FromMetricsTotalsSeatCustomers0(v MetricsTotalsSeatCustomers0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatCustomers0 performs a merge with any union data inside the MetricsTotals_SeatCustomers, using the provided MetricsTotalsSeatCustomers0
+func (t *MetricsTotals_SeatCustomers) MergeMetricsTotalsSeatCustomers0(v MetricsTotalsSeatCustomers0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsSeatCustomers1 returns the union data inside the MetricsTotals_SeatCustomers as a MetricsTotalsSeatCustomers1
+func (t MetricsTotals_SeatCustomers) AsMetricsTotalsSeatCustomers1() (MetricsTotalsSeatCustomers1, error) {
+	var body MetricsTotalsSeatCustomers1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatCustomers1 overwrites any union data inside the MetricsTotals_SeatCustomers as the provided MetricsTotalsSeatCustomers1
+func (t *MetricsTotals_SeatCustomers) FromMetricsTotalsSeatCustomers1(v MetricsTotalsSeatCustomers1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatCustomers1 performs a merge with any union data inside the MetricsTotals_SeatCustomers, using the provided MetricsTotalsSeatCustomers1
+func (t *MetricsTotals_SeatCustomers) MergeMetricsTotalsSeatCustomers1(v MetricsTotalsSeatCustomers1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_SeatCustomers) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_SeatCustomers) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsSeatUtilizationRate0 returns the union data inside the MetricsTotals_SeatUtilizationRate as a MetricsTotalsSeatUtilizationRate0
+func (t MetricsTotals_SeatUtilizationRate) AsMetricsTotalsSeatUtilizationRate0() (MetricsTotalsSeatUtilizationRate0, error) {
+	var body MetricsTotalsSeatUtilizationRate0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatUtilizationRate0 overwrites any union data inside the MetricsTotals_SeatUtilizationRate as the provided MetricsTotalsSeatUtilizationRate0
+func (t *MetricsTotals_SeatUtilizationRate) FromMetricsTotalsSeatUtilizationRate0(v MetricsTotalsSeatUtilizationRate0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatUtilizationRate0 performs a merge with any union data inside the MetricsTotals_SeatUtilizationRate, using the provided MetricsTotalsSeatUtilizationRate0
+func (t *MetricsTotals_SeatUtilizationRate) MergeMetricsTotalsSeatUtilizationRate0(v MetricsTotalsSeatUtilizationRate0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsSeatUtilizationRate1 returns the union data inside the MetricsTotals_SeatUtilizationRate as a MetricsTotalsSeatUtilizationRate1
+func (t MetricsTotals_SeatUtilizationRate) AsMetricsTotalsSeatUtilizationRate1() (MetricsTotalsSeatUtilizationRate1, error) {
+	var body MetricsTotalsSeatUtilizationRate1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatUtilizationRate1 overwrites any union data inside the MetricsTotals_SeatUtilizationRate as the provided MetricsTotalsSeatUtilizationRate1
+func (t *MetricsTotals_SeatUtilizationRate) FromMetricsTotalsSeatUtilizationRate1(v MetricsTotalsSeatUtilizationRate1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatUtilizationRate1 performs a merge with any union data inside the MetricsTotals_SeatUtilizationRate, using the provided MetricsTotalsSeatUtilizationRate1
+func (t *MetricsTotals_SeatUtilizationRate) MergeMetricsTotalsSeatUtilizationRate1(v MetricsTotalsSeatUtilizationRate1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_SeatUtilizationRate) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_SeatUtilizationRate) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsSeatsClaimed0 returns the union data inside the MetricsTotals_SeatsClaimed as a MetricsTotalsSeatsClaimed0
+func (t MetricsTotals_SeatsClaimed) AsMetricsTotalsSeatsClaimed0() (MetricsTotalsSeatsClaimed0, error) {
+	var body MetricsTotalsSeatsClaimed0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatsClaimed0 overwrites any union data inside the MetricsTotals_SeatsClaimed as the provided MetricsTotalsSeatsClaimed0
+func (t *MetricsTotals_SeatsClaimed) FromMetricsTotalsSeatsClaimed0(v MetricsTotalsSeatsClaimed0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatsClaimed0 performs a merge with any union data inside the MetricsTotals_SeatsClaimed, using the provided MetricsTotalsSeatsClaimed0
+func (t *MetricsTotals_SeatsClaimed) MergeMetricsTotalsSeatsClaimed0(v MetricsTotalsSeatsClaimed0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsSeatsClaimed1 returns the union data inside the MetricsTotals_SeatsClaimed as a MetricsTotalsSeatsClaimed1
+func (t MetricsTotals_SeatsClaimed) AsMetricsTotalsSeatsClaimed1() (MetricsTotalsSeatsClaimed1, error) {
+	var body MetricsTotalsSeatsClaimed1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatsClaimed1 overwrites any union data inside the MetricsTotals_SeatsClaimed as the provided MetricsTotalsSeatsClaimed1
+func (t *MetricsTotals_SeatsClaimed) FromMetricsTotalsSeatsClaimed1(v MetricsTotalsSeatsClaimed1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatsClaimed1 performs a merge with any union data inside the MetricsTotals_SeatsClaimed, using the provided MetricsTotalsSeatsClaimed1
+func (t *MetricsTotals_SeatsClaimed) MergeMetricsTotalsSeatsClaimed1(v MetricsTotalsSeatsClaimed1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_SeatsClaimed) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_SeatsClaimed) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsSeatsPending0 returns the union data inside the MetricsTotals_SeatsPending as a MetricsTotalsSeatsPending0
+func (t MetricsTotals_SeatsPending) AsMetricsTotalsSeatsPending0() (MetricsTotalsSeatsPending0, error) {
+	var body MetricsTotalsSeatsPending0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatsPending0 overwrites any union data inside the MetricsTotals_SeatsPending as the provided MetricsTotalsSeatsPending0
+func (t *MetricsTotals_SeatsPending) FromMetricsTotalsSeatsPending0(v MetricsTotalsSeatsPending0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatsPending0 performs a merge with any union data inside the MetricsTotals_SeatsPending, using the provided MetricsTotalsSeatsPending0
+func (t *MetricsTotals_SeatsPending) MergeMetricsTotalsSeatsPending0(v MetricsTotalsSeatsPending0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsSeatsPending1 returns the union data inside the MetricsTotals_SeatsPending as a MetricsTotalsSeatsPending1
+func (t MetricsTotals_SeatsPending) AsMetricsTotalsSeatsPending1() (MetricsTotalsSeatsPending1, error) {
+	var body MetricsTotalsSeatsPending1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatsPending1 overwrites any union data inside the MetricsTotals_SeatsPending as the provided MetricsTotalsSeatsPending1
+func (t *MetricsTotals_SeatsPending) FromMetricsTotalsSeatsPending1(v MetricsTotalsSeatsPending1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatsPending1 performs a merge with any union data inside the MetricsTotals_SeatsPending, using the provided MetricsTotalsSeatsPending1
+func (t *MetricsTotals_SeatsPending) MergeMetricsTotalsSeatsPending1(v MetricsTotalsSeatsPending1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_SeatsPending) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_SeatsPending) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsSeatsTotal0 returns the union data inside the MetricsTotals_SeatsTotal as a MetricsTotalsSeatsTotal0
+func (t MetricsTotals_SeatsTotal) AsMetricsTotalsSeatsTotal0() (MetricsTotalsSeatsTotal0, error) {
+	var body MetricsTotalsSeatsTotal0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatsTotal0 overwrites any union data inside the MetricsTotals_SeatsTotal as the provided MetricsTotalsSeatsTotal0
+func (t *MetricsTotals_SeatsTotal) FromMetricsTotalsSeatsTotal0(v MetricsTotalsSeatsTotal0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatsTotal0 performs a merge with any union data inside the MetricsTotals_SeatsTotal, using the provided MetricsTotalsSeatsTotal0
+func (t *MetricsTotals_SeatsTotal) MergeMetricsTotalsSeatsTotal0(v MetricsTotalsSeatsTotal0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsSeatsTotal1 returns the union data inside the MetricsTotals_SeatsTotal as a MetricsTotalsSeatsTotal1
+func (t MetricsTotals_SeatsTotal) AsMetricsTotalsSeatsTotal1() (MetricsTotalsSeatsTotal1, error) {
+	var body MetricsTotalsSeatsTotal1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSeatsTotal1 overwrites any union data inside the MetricsTotals_SeatsTotal as the provided MetricsTotalsSeatsTotal1
+func (t *MetricsTotals_SeatsTotal) FromMetricsTotalsSeatsTotal1(v MetricsTotalsSeatsTotal1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSeatsTotal1 performs a merge with any union data inside the MetricsTotals_SeatsTotal, using the provided MetricsTotalsSeatsTotal1
+func (t *MetricsTotals_SeatsTotal) MergeMetricsTotalsSeatsTotal1(v MetricsTotalsSeatsTotal1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_SeatsTotal) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_SeatsTotal) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsSucceededCheckouts0 returns the union data inside the MetricsTotals_SucceededCheckouts as a MetricsTotalsSucceededCheckouts0
+func (t MetricsTotals_SucceededCheckouts) AsMetricsTotalsSucceededCheckouts0() (MetricsTotalsSucceededCheckouts0, error) {
+	var body MetricsTotalsSucceededCheckouts0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSucceededCheckouts0 overwrites any union data inside the MetricsTotals_SucceededCheckouts as the provided MetricsTotalsSucceededCheckouts0
+func (t *MetricsTotals_SucceededCheckouts) FromMetricsTotalsSucceededCheckouts0(v MetricsTotalsSucceededCheckouts0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSucceededCheckouts0 performs a merge with any union data inside the MetricsTotals_SucceededCheckouts, using the provided MetricsTotalsSucceededCheckouts0
+func (t *MetricsTotals_SucceededCheckouts) MergeMetricsTotalsSucceededCheckouts0(v MetricsTotalsSucceededCheckouts0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsSucceededCheckouts1 returns the union data inside the MetricsTotals_SucceededCheckouts as a MetricsTotalsSucceededCheckouts1
+func (t MetricsTotals_SucceededCheckouts) AsMetricsTotalsSucceededCheckouts1() (MetricsTotalsSucceededCheckouts1, error) {
+	var body MetricsTotalsSucceededCheckouts1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsSucceededCheckouts1 overwrites any union data inside the MetricsTotals_SucceededCheckouts as the provided MetricsTotalsSucceededCheckouts1
+func (t *MetricsTotals_SucceededCheckouts) FromMetricsTotalsSucceededCheckouts1(v MetricsTotalsSucceededCheckouts1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsSucceededCheckouts1 performs a merge with any union data inside the MetricsTotals_SucceededCheckouts, using the provided MetricsTotalsSucceededCheckouts1
+func (t *MetricsTotals_SucceededCheckouts) MergeMetricsTotalsSucceededCheckouts1(v MetricsTotalsSucceededCheckouts1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_SucceededCheckouts) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_SucceededCheckouts) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsTrialCommittedMonthlyRecurringRevenue0 returns the union data inside the MetricsTotals_TrialCommittedMonthlyRecurringRevenue as a MetricsTotalsTrialCommittedMonthlyRecurringRevenue0
+func (t MetricsTotals_TrialCommittedMonthlyRecurringRevenue) AsMetricsTotalsTrialCommittedMonthlyRecurringRevenue0() (MetricsTotalsTrialCommittedMonthlyRecurringRevenue0, error) {
+	var body MetricsTotalsTrialCommittedMonthlyRecurringRevenue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsTrialCommittedMonthlyRecurringRevenue0 overwrites any union data inside the MetricsTotals_TrialCommittedMonthlyRecurringRevenue as the provided MetricsTotalsTrialCommittedMonthlyRecurringRevenue0
+func (t *MetricsTotals_TrialCommittedMonthlyRecurringRevenue) FromMetricsTotalsTrialCommittedMonthlyRecurringRevenue0(v MetricsTotalsTrialCommittedMonthlyRecurringRevenue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsTrialCommittedMonthlyRecurringRevenue0 performs a merge with any union data inside the MetricsTotals_TrialCommittedMonthlyRecurringRevenue, using the provided MetricsTotalsTrialCommittedMonthlyRecurringRevenue0
+func (t *MetricsTotals_TrialCommittedMonthlyRecurringRevenue) MergeMetricsTotalsTrialCommittedMonthlyRecurringRevenue0(v MetricsTotalsTrialCommittedMonthlyRecurringRevenue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsTrialCommittedMonthlyRecurringRevenue1 returns the union data inside the MetricsTotals_TrialCommittedMonthlyRecurringRevenue as a MetricsTotalsTrialCommittedMonthlyRecurringRevenue1
+func (t MetricsTotals_TrialCommittedMonthlyRecurringRevenue) AsMetricsTotalsTrialCommittedMonthlyRecurringRevenue1() (MetricsTotalsTrialCommittedMonthlyRecurringRevenue1, error) {
+	var body MetricsTotalsTrialCommittedMonthlyRecurringRevenue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsTrialCommittedMonthlyRecurringRevenue1 overwrites any union data inside the MetricsTotals_TrialCommittedMonthlyRecurringRevenue as the provided MetricsTotalsTrialCommittedMonthlyRecurringRevenue1
+func (t *MetricsTotals_TrialCommittedMonthlyRecurringRevenue) FromMetricsTotalsTrialCommittedMonthlyRecurringRevenue1(v MetricsTotalsTrialCommittedMonthlyRecurringRevenue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsTrialCommittedMonthlyRecurringRevenue1 performs a merge with any union data inside the MetricsTotals_TrialCommittedMonthlyRecurringRevenue, using the provided MetricsTotalsTrialCommittedMonthlyRecurringRevenue1
+func (t *MetricsTotals_TrialCommittedMonthlyRecurringRevenue) MergeMetricsTotalsTrialCommittedMonthlyRecurringRevenue1(v MetricsTotalsTrialCommittedMonthlyRecurringRevenue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_TrialCommittedMonthlyRecurringRevenue) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_TrialCommittedMonthlyRecurringRevenue) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMetricsTotalsTrialMonthlyRecurringRevenue0 returns the union data inside the MetricsTotals_TrialMonthlyRecurringRevenue as a MetricsTotalsTrialMonthlyRecurringRevenue0
+func (t MetricsTotals_TrialMonthlyRecurringRevenue) AsMetricsTotalsTrialMonthlyRecurringRevenue0() (MetricsTotalsTrialMonthlyRecurringRevenue0, error) {
+	var body MetricsTotalsTrialMonthlyRecurringRevenue0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsTrialMonthlyRecurringRevenue0 overwrites any union data inside the MetricsTotals_TrialMonthlyRecurringRevenue as the provided MetricsTotalsTrialMonthlyRecurringRevenue0
+func (t *MetricsTotals_TrialMonthlyRecurringRevenue) FromMetricsTotalsTrialMonthlyRecurringRevenue0(v MetricsTotalsTrialMonthlyRecurringRevenue0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsTrialMonthlyRecurringRevenue0 performs a merge with any union data inside the MetricsTotals_TrialMonthlyRecurringRevenue, using the provided MetricsTotalsTrialMonthlyRecurringRevenue0
+func (t *MetricsTotals_TrialMonthlyRecurringRevenue) MergeMetricsTotalsTrialMonthlyRecurringRevenue0(v MetricsTotalsTrialMonthlyRecurringRevenue0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsMetricsTotalsTrialMonthlyRecurringRevenue1 returns the union data inside the MetricsTotals_TrialMonthlyRecurringRevenue as a MetricsTotalsTrialMonthlyRecurringRevenue1
+func (t MetricsTotals_TrialMonthlyRecurringRevenue) AsMetricsTotalsTrialMonthlyRecurringRevenue1() (MetricsTotalsTrialMonthlyRecurringRevenue1, error) {
+	var body MetricsTotalsTrialMonthlyRecurringRevenue1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMetricsTotalsTrialMonthlyRecurringRevenue1 overwrites any union data inside the MetricsTotals_TrialMonthlyRecurringRevenue as the provided MetricsTotalsTrialMonthlyRecurringRevenue1
+func (t *MetricsTotals_TrialMonthlyRecurringRevenue) FromMetricsTotalsTrialMonthlyRecurringRevenue1(v MetricsTotalsTrialMonthlyRecurringRevenue1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMetricsTotalsTrialMonthlyRecurringRevenue1 performs a merge with any union data inside the MetricsTotals_TrialMonthlyRecurringRevenue, using the provided MetricsTotalsTrialMonthlyRecurringRevenue1
+func (t *MetricsTotals_TrialMonthlyRecurringRevenue) MergeMetricsTotalsTrialMonthlyRecurringRevenue1(v MetricsTotalsTrialMonthlyRecurringRevenue1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t MetricsTotals_TrialMonthlyRecurringRevenue) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *MetricsTotals_TrialMonthlyRecurringRevenue) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCustomFieldData0 returns the union data inside the Order_CustomFieldData_AdditionalProperties as a OrderCustomFieldData0
+func (t Order_CustomFieldData_AdditionalProperties) AsOrderCustomFieldData0() (OrderCustomFieldData0, error) {
+	var body OrderCustomFieldData0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCustomFieldData0 overwrites any union data inside the Order_CustomFieldData_AdditionalProperties as the provided OrderCustomFieldData0
+func (t *Order_CustomFieldData_AdditionalProperties) FromOrderCustomFieldData0(v OrderCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCustomFieldData0 performs a merge with any union data inside the Order_CustomFieldData_AdditionalProperties, using the provided OrderCustomFieldData0
+func (t *Order_CustomFieldData_AdditionalProperties) MergeOrderCustomFieldData0(v OrderCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCustomFieldData1 returns the union data inside the Order_CustomFieldData_AdditionalProperties as a OrderCustomFieldData1
+func (t Order_CustomFieldData_AdditionalProperties) AsOrderCustomFieldData1() (OrderCustomFieldData1, error) {
+	var body OrderCustomFieldData1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCustomFieldData1 overwrites any union data inside the Order_CustomFieldData_AdditionalProperties as the provided OrderCustomFieldData1
+func (t *Order_CustomFieldData_AdditionalProperties) FromOrderCustomFieldData1(v OrderCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCustomFieldData1 performs a merge with any union data inside the Order_CustomFieldData_AdditionalProperties, using the provided OrderCustomFieldData1
+func (t *Order_CustomFieldData_AdditionalProperties) MergeOrderCustomFieldData1(v OrderCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCustomFieldData2 returns the union data inside the Order_CustomFieldData_AdditionalProperties as a OrderCustomFieldData2
+func (t Order_CustomFieldData_AdditionalProperties) AsOrderCustomFieldData2() (OrderCustomFieldData2, error) {
+	var body OrderCustomFieldData2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCustomFieldData2 overwrites any union data inside the Order_CustomFieldData_AdditionalProperties as the provided OrderCustomFieldData2
+func (t *Order_CustomFieldData_AdditionalProperties) FromOrderCustomFieldData2(v OrderCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCustomFieldData2 performs a merge with any union data inside the Order_CustomFieldData_AdditionalProperties, using the provided OrderCustomFieldData2
+func (t *Order_CustomFieldData_AdditionalProperties) MergeOrderCustomFieldData2(v OrderCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCustomFieldData3 returns the union data inside the Order_CustomFieldData_AdditionalProperties as a OrderCustomFieldData3
+func (t Order_CustomFieldData_AdditionalProperties) AsOrderCustomFieldData3() (OrderCustomFieldData3, error) {
+	var body OrderCustomFieldData3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCustomFieldData3 overwrites any union data inside the Order_CustomFieldData_AdditionalProperties as the provided OrderCustomFieldData3
+func (t *Order_CustomFieldData_AdditionalProperties) FromOrderCustomFieldData3(v OrderCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCustomFieldData3 performs a merge with any union data inside the Order_CustomFieldData_AdditionalProperties, using the provided OrderCustomFieldData3
+func (t *Order_CustomFieldData_AdditionalProperties) MergeOrderCustomFieldData3(v OrderCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Order_CustomFieldData_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Order_CustomFieldData_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateCustomFieldData0 returns the union data inside the OrderCreate_CustomFieldData_AdditionalProperties as a OrderCreateCustomFieldData0
+func (t OrderCreate_CustomFieldData_AdditionalProperties) AsOrderCreateCustomFieldData0() (OrderCreateCustomFieldData0, error) {
+	var body OrderCreateCustomFieldData0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateCustomFieldData0 overwrites any union data inside the OrderCreate_CustomFieldData_AdditionalProperties as the provided OrderCreateCustomFieldData0
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) FromOrderCreateCustomFieldData0(v OrderCreateCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateCustomFieldData0 performs a merge with any union data inside the OrderCreate_CustomFieldData_AdditionalProperties, using the provided OrderCreateCustomFieldData0
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) MergeOrderCreateCustomFieldData0(v OrderCreateCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateCustomFieldData1 returns the union data inside the OrderCreate_CustomFieldData_AdditionalProperties as a OrderCreateCustomFieldData1
+func (t OrderCreate_CustomFieldData_AdditionalProperties) AsOrderCreateCustomFieldData1() (OrderCreateCustomFieldData1, error) {
+	var body OrderCreateCustomFieldData1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateCustomFieldData1 overwrites any union data inside the OrderCreate_CustomFieldData_AdditionalProperties as the provided OrderCreateCustomFieldData1
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) FromOrderCreateCustomFieldData1(v OrderCreateCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateCustomFieldData1 performs a merge with any union data inside the OrderCreate_CustomFieldData_AdditionalProperties, using the provided OrderCreateCustomFieldData1
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) MergeOrderCreateCustomFieldData1(v OrderCreateCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateCustomFieldData2 returns the union data inside the OrderCreate_CustomFieldData_AdditionalProperties as a OrderCreateCustomFieldData2
+func (t OrderCreate_CustomFieldData_AdditionalProperties) AsOrderCreateCustomFieldData2() (OrderCreateCustomFieldData2, error) {
+	var body OrderCreateCustomFieldData2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateCustomFieldData2 overwrites any union data inside the OrderCreate_CustomFieldData_AdditionalProperties as the provided OrderCreateCustomFieldData2
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) FromOrderCreateCustomFieldData2(v OrderCreateCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateCustomFieldData2 performs a merge with any union data inside the OrderCreate_CustomFieldData_AdditionalProperties, using the provided OrderCreateCustomFieldData2
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) MergeOrderCreateCustomFieldData2(v OrderCreateCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateCustomFieldData3 returns the union data inside the OrderCreate_CustomFieldData_AdditionalProperties as a OrderCreateCustomFieldData3
+func (t OrderCreate_CustomFieldData_AdditionalProperties) AsOrderCreateCustomFieldData3() (OrderCreateCustomFieldData3, error) {
+	var body OrderCreateCustomFieldData3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateCustomFieldData3 overwrites any union data inside the OrderCreate_CustomFieldData_AdditionalProperties as the provided OrderCreateCustomFieldData3
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) FromOrderCreateCustomFieldData3(v OrderCreateCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateCustomFieldData3 performs a merge with any union data inside the OrderCreate_CustomFieldData_AdditionalProperties, using the provided OrderCreateCustomFieldData3
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) MergeOrderCreateCustomFieldData3(v OrderCreateCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreate_CustomFieldData_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreate_CustomFieldData_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateMetadata0 returns the union data inside the OrderCreate_Metadata_AdditionalProperties as a OrderCreateMetadata0
+func (t OrderCreate_Metadata_AdditionalProperties) AsOrderCreateMetadata0() (OrderCreateMetadata0, error) {
+	var body OrderCreateMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateMetadata0 overwrites any union data inside the OrderCreate_Metadata_AdditionalProperties as the provided OrderCreateMetadata0
+func (t *OrderCreate_Metadata_AdditionalProperties) FromOrderCreateMetadata0(v OrderCreateMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateMetadata0 performs a merge with any union data inside the OrderCreate_Metadata_AdditionalProperties, using the provided OrderCreateMetadata0
+func (t *OrderCreate_Metadata_AdditionalProperties) MergeOrderCreateMetadata0(v OrderCreateMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateMetadata1 returns the union data inside the OrderCreate_Metadata_AdditionalProperties as a OrderCreateMetadata1
+func (t OrderCreate_Metadata_AdditionalProperties) AsOrderCreateMetadata1() (OrderCreateMetadata1, error) {
+	var body OrderCreateMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateMetadata1 overwrites any union data inside the OrderCreate_Metadata_AdditionalProperties as the provided OrderCreateMetadata1
+func (t *OrderCreate_Metadata_AdditionalProperties) FromOrderCreateMetadata1(v OrderCreateMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateMetadata1 performs a merge with any union data inside the OrderCreate_Metadata_AdditionalProperties, using the provided OrderCreateMetadata1
+func (t *OrderCreate_Metadata_AdditionalProperties) MergeOrderCreateMetadata1(v OrderCreateMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateMetadata2 returns the union data inside the OrderCreate_Metadata_AdditionalProperties as a OrderCreateMetadata2
+func (t OrderCreate_Metadata_AdditionalProperties) AsOrderCreateMetadata2() (OrderCreateMetadata2, error) {
+	var body OrderCreateMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateMetadata2 overwrites any union data inside the OrderCreate_Metadata_AdditionalProperties as the provided OrderCreateMetadata2
+func (t *OrderCreate_Metadata_AdditionalProperties) FromOrderCreateMetadata2(v OrderCreateMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateMetadata2 performs a merge with any union data inside the OrderCreate_Metadata_AdditionalProperties, using the provided OrderCreateMetadata2
+func (t *OrderCreate_Metadata_AdditionalProperties) MergeOrderCreateMetadata2(v OrderCreateMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateMetadata3 returns the union data inside the OrderCreate_Metadata_AdditionalProperties as a OrderCreateMetadata3
+func (t OrderCreate_Metadata_AdditionalProperties) AsOrderCreateMetadata3() (OrderCreateMetadata3, error) {
+	var body OrderCreateMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateMetadata3 overwrites any union data inside the OrderCreate_Metadata_AdditionalProperties as the provided OrderCreateMetadata3
+func (t *OrderCreate_Metadata_AdditionalProperties) FromOrderCreateMetadata3(v OrderCreateMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateMetadata3 performs a merge with any union data inside the OrderCreate_Metadata_AdditionalProperties, using the provided OrderCreateMetadata3
+func (t *OrderCreate_Metadata_AdditionalProperties) MergeOrderCreateMetadata3(v OrderCreateMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateExternalCustomFieldData0 returns the union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomFieldData0
+func (t OrderCreateExternal_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomFieldData0() (OrderCreateExternalCustomFieldData0, error) {
+	var body OrderCreateExternalCustomFieldData0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomFieldData0 overwrites any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomFieldData0
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomFieldData0(v OrderCreateExternalCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomFieldData0 performs a merge with any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomFieldData0
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomFieldData0(v OrderCreateExternalCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomFieldData1 returns the union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomFieldData1
+func (t OrderCreateExternal_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomFieldData1() (OrderCreateExternalCustomFieldData1, error) {
+	var body OrderCreateExternalCustomFieldData1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomFieldData1 overwrites any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomFieldData1
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomFieldData1(v OrderCreateExternalCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomFieldData1 performs a merge with any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomFieldData1
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomFieldData1(v OrderCreateExternalCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomFieldData2 returns the union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomFieldData2
+func (t OrderCreateExternal_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomFieldData2() (OrderCreateExternalCustomFieldData2, error) {
+	var body OrderCreateExternalCustomFieldData2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomFieldData2 overwrites any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomFieldData2
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomFieldData2(v OrderCreateExternalCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomFieldData2 performs a merge with any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomFieldData2
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomFieldData2(v OrderCreateExternalCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomFieldData3 returns the union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomFieldData3
+func (t OrderCreateExternal_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomFieldData3() (OrderCreateExternalCustomFieldData3, error) {
+	var body OrderCreateExternalCustomFieldData3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomFieldData3 overwrites any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomFieldData3
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomFieldData3(v OrderCreateExternalCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomFieldData3 performs a merge with any union data inside the OrderCreateExternal_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomFieldData3
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomFieldData3(v OrderCreateExternalCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreateExternal_CustomFieldData_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreateExternal_CustomFieldData_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateExternalMetadata0 returns the union data inside the OrderCreateExternal_Metadata_AdditionalProperties as a OrderCreateExternalMetadata0
+func (t OrderCreateExternal_Metadata_AdditionalProperties) AsOrderCreateExternalMetadata0() (OrderCreateExternalMetadata0, error) {
+	var body OrderCreateExternalMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalMetadata0 overwrites any union data inside the OrderCreateExternal_Metadata_AdditionalProperties as the provided OrderCreateExternalMetadata0
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) FromOrderCreateExternalMetadata0(v OrderCreateExternalMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalMetadata0 performs a merge with any union data inside the OrderCreateExternal_Metadata_AdditionalProperties, using the provided OrderCreateExternalMetadata0
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) MergeOrderCreateExternalMetadata0(v OrderCreateExternalMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalMetadata1 returns the union data inside the OrderCreateExternal_Metadata_AdditionalProperties as a OrderCreateExternalMetadata1
+func (t OrderCreateExternal_Metadata_AdditionalProperties) AsOrderCreateExternalMetadata1() (OrderCreateExternalMetadata1, error) {
+	var body OrderCreateExternalMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalMetadata1 overwrites any union data inside the OrderCreateExternal_Metadata_AdditionalProperties as the provided OrderCreateExternalMetadata1
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) FromOrderCreateExternalMetadata1(v OrderCreateExternalMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalMetadata1 performs a merge with any union data inside the OrderCreateExternal_Metadata_AdditionalProperties, using the provided OrderCreateExternalMetadata1
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) MergeOrderCreateExternalMetadata1(v OrderCreateExternalMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalMetadata2 returns the union data inside the OrderCreateExternal_Metadata_AdditionalProperties as a OrderCreateExternalMetadata2
+func (t OrderCreateExternal_Metadata_AdditionalProperties) AsOrderCreateExternalMetadata2() (OrderCreateExternalMetadata2, error) {
+	var body OrderCreateExternalMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalMetadata2 overwrites any union data inside the OrderCreateExternal_Metadata_AdditionalProperties as the provided OrderCreateExternalMetadata2
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) FromOrderCreateExternalMetadata2(v OrderCreateExternalMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalMetadata2 performs a merge with any union data inside the OrderCreateExternal_Metadata_AdditionalProperties, using the provided OrderCreateExternalMetadata2
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) MergeOrderCreateExternalMetadata2(v OrderCreateExternalMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalMetadata3 returns the union data inside the OrderCreateExternal_Metadata_AdditionalProperties as a OrderCreateExternalMetadata3
+func (t OrderCreateExternal_Metadata_AdditionalProperties) AsOrderCreateExternalMetadata3() (OrderCreateExternalMetadata3, error) {
+	var body OrderCreateExternalMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalMetadata3 overwrites any union data inside the OrderCreateExternal_Metadata_AdditionalProperties as the provided OrderCreateExternalMetadata3
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) FromOrderCreateExternalMetadata3(v OrderCreateExternalMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalMetadata3 performs a merge with any union data inside the OrderCreateExternal_Metadata_AdditionalProperties, using the provided OrderCreateExternalMetadata3
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) MergeOrderCreateExternalMetadata3(v OrderCreateExternalMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreateExternal_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreateExternal_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateExternalCustomerCustomFieldData0 returns the union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomerCustomFieldData0
+func (t OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomerCustomFieldData0() (OrderCreateExternalCustomerCustomFieldData0, error) {
+	var body OrderCreateExternalCustomerCustomFieldData0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerCustomFieldData0 overwrites any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomerCustomFieldData0
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomerCustomFieldData0(v OrderCreateExternalCustomerCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerCustomFieldData0 performs a merge with any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomerCustomFieldData0
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomerCustomFieldData0(v OrderCreateExternalCustomerCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomerCustomFieldData1 returns the union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomerCustomFieldData1
+func (t OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomerCustomFieldData1() (OrderCreateExternalCustomerCustomFieldData1, error) {
+	var body OrderCreateExternalCustomerCustomFieldData1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerCustomFieldData1 overwrites any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomerCustomFieldData1
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomerCustomFieldData1(v OrderCreateExternalCustomerCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerCustomFieldData1 performs a merge with any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomerCustomFieldData1
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomerCustomFieldData1(v OrderCreateExternalCustomerCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomerCustomFieldData2 returns the union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomerCustomFieldData2
+func (t OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomerCustomFieldData2() (OrderCreateExternalCustomerCustomFieldData2, error) {
+	var body OrderCreateExternalCustomerCustomFieldData2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerCustomFieldData2 overwrites any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomerCustomFieldData2
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomerCustomFieldData2(v OrderCreateExternalCustomerCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerCustomFieldData2 performs a merge with any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomerCustomFieldData2
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomerCustomFieldData2(v OrderCreateExternalCustomerCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomerCustomFieldData3 returns the union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as a OrderCreateExternalCustomerCustomFieldData3
+func (t OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) AsOrderCreateExternalCustomerCustomFieldData3() (OrderCreateExternalCustomerCustomFieldData3, error) {
+	var body OrderCreateExternalCustomerCustomFieldData3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerCustomFieldData3 overwrites any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalCustomerCustomFieldData3
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) FromOrderCreateExternalCustomerCustomFieldData3(v OrderCreateExternalCustomerCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerCustomFieldData3 performs a merge with any union data inside the OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalCustomerCustomFieldData3
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalCustomerCustomFieldData3(v OrderCreateExternalCustomerCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreateExternalCustomer_CustomFieldData_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateExternalCustomerMetadata0 returns the union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as a OrderCreateExternalCustomerMetadata0
+func (t OrderCreateExternalCustomer_Metadata_AdditionalProperties) AsOrderCreateExternalCustomerMetadata0() (OrderCreateExternalCustomerMetadata0, error) {
+	var body OrderCreateExternalCustomerMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerMetadata0 overwrites any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as the provided OrderCreateExternalCustomerMetadata0
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) FromOrderCreateExternalCustomerMetadata0(v OrderCreateExternalCustomerMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerMetadata0 performs a merge with any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties, using the provided OrderCreateExternalCustomerMetadata0
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) MergeOrderCreateExternalCustomerMetadata0(v OrderCreateExternalCustomerMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomerMetadata1 returns the union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as a OrderCreateExternalCustomerMetadata1
+func (t OrderCreateExternalCustomer_Metadata_AdditionalProperties) AsOrderCreateExternalCustomerMetadata1() (OrderCreateExternalCustomerMetadata1, error) {
+	var body OrderCreateExternalCustomerMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerMetadata1 overwrites any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as the provided OrderCreateExternalCustomerMetadata1
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) FromOrderCreateExternalCustomerMetadata1(v OrderCreateExternalCustomerMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerMetadata1 performs a merge with any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties, using the provided OrderCreateExternalCustomerMetadata1
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) MergeOrderCreateExternalCustomerMetadata1(v OrderCreateExternalCustomerMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomerMetadata2 returns the union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as a OrderCreateExternalCustomerMetadata2
+func (t OrderCreateExternalCustomer_Metadata_AdditionalProperties) AsOrderCreateExternalCustomerMetadata2() (OrderCreateExternalCustomerMetadata2, error) {
+	var body OrderCreateExternalCustomerMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerMetadata2 overwrites any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as the provided OrderCreateExternalCustomerMetadata2
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) FromOrderCreateExternalCustomerMetadata2(v OrderCreateExternalCustomerMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerMetadata2 performs a merge with any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties, using the provided OrderCreateExternalCustomerMetadata2
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) MergeOrderCreateExternalCustomerMetadata2(v OrderCreateExternalCustomerMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomerMetadata3 returns the union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as a OrderCreateExternalCustomerMetadata3
+func (t OrderCreateExternalCustomer_Metadata_AdditionalProperties) AsOrderCreateExternalCustomerMetadata3() (OrderCreateExternalCustomerMetadata3, error) {
+	var body OrderCreateExternalCustomerMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomerMetadata3 overwrites any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties as the provided OrderCreateExternalCustomerMetadata3
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) FromOrderCreateExternalCustomerMetadata3(v OrderCreateExternalCustomerMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomerMetadata3 performs a merge with any union data inside the OrderCreateExternalCustomer_Metadata_AdditionalProperties, using the provided OrderCreateExternalCustomerMetadata3
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) MergeOrderCreateExternalCustomerMetadata3(v OrderCreateExternalCustomerMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreateExternalCustomer_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreateExternalCustomer_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateExternalProductCustomFieldData0 returns the union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as a OrderCreateExternalProductCustomFieldData0
+func (t OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) AsOrderCreateExternalProductCustomFieldData0() (OrderCreateExternalProductCustomFieldData0, error) {
+	var body OrderCreateExternalProductCustomFieldData0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductCustomFieldData0 overwrites any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalProductCustomFieldData0
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) FromOrderCreateExternalProductCustomFieldData0(v OrderCreateExternalProductCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductCustomFieldData0 performs a merge with any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalProductCustomFieldData0
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalProductCustomFieldData0(v OrderCreateExternalProductCustomFieldData0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalProductCustomFieldData1 returns the union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as a OrderCreateExternalProductCustomFieldData1
+func (t OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) AsOrderCreateExternalProductCustomFieldData1() (OrderCreateExternalProductCustomFieldData1, error) {
+	var body OrderCreateExternalProductCustomFieldData1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductCustomFieldData1 overwrites any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalProductCustomFieldData1
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) FromOrderCreateExternalProductCustomFieldData1(v OrderCreateExternalProductCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductCustomFieldData1 performs a merge with any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalProductCustomFieldData1
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalProductCustomFieldData1(v OrderCreateExternalProductCustomFieldData1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalProductCustomFieldData2 returns the union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as a OrderCreateExternalProductCustomFieldData2
+func (t OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) AsOrderCreateExternalProductCustomFieldData2() (OrderCreateExternalProductCustomFieldData2, error) {
+	var body OrderCreateExternalProductCustomFieldData2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductCustomFieldData2 overwrites any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalProductCustomFieldData2
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) FromOrderCreateExternalProductCustomFieldData2(v OrderCreateExternalProductCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductCustomFieldData2 performs a merge with any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalProductCustomFieldData2
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalProductCustomFieldData2(v OrderCreateExternalProductCustomFieldData2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalProductCustomFieldData3 returns the union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as a OrderCreateExternalProductCustomFieldData3
+func (t OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) AsOrderCreateExternalProductCustomFieldData3() (OrderCreateExternalProductCustomFieldData3, error) {
+	var body OrderCreateExternalProductCustomFieldData3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductCustomFieldData3 overwrites any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties as the provided OrderCreateExternalProductCustomFieldData3
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) FromOrderCreateExternalProductCustomFieldData3(v OrderCreateExternalProductCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductCustomFieldData3 performs a merge with any union data inside the OrderCreateExternalProduct_CustomFieldData_AdditionalProperties, using the provided OrderCreateExternalProductCustomFieldData3
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) MergeOrderCreateExternalProductCustomFieldData3(v OrderCreateExternalProductCustomFieldData3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreateExternalProduct_CustomFieldData_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderCreateExternalProductMetadata0 returns the union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as a OrderCreateExternalProductMetadata0
+func (t OrderCreateExternalProduct_Metadata_AdditionalProperties) AsOrderCreateExternalProductMetadata0() (OrderCreateExternalProductMetadata0, error) {
+	var body OrderCreateExternalProductMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductMetadata0 overwrites any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as the provided OrderCreateExternalProductMetadata0
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) FromOrderCreateExternalProductMetadata0(v OrderCreateExternalProductMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductMetadata0 performs a merge with any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties, using the provided OrderCreateExternalProductMetadata0
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) MergeOrderCreateExternalProductMetadata0(v OrderCreateExternalProductMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalProductMetadata1 returns the union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as a OrderCreateExternalProductMetadata1
+func (t OrderCreateExternalProduct_Metadata_AdditionalProperties) AsOrderCreateExternalProductMetadata1() (OrderCreateExternalProductMetadata1, error) {
+	var body OrderCreateExternalProductMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductMetadata1 overwrites any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as the provided OrderCreateExternalProductMetadata1
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) FromOrderCreateExternalProductMetadata1(v OrderCreateExternalProductMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductMetadata1 performs a merge with any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties, using the provided OrderCreateExternalProductMetadata1
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) MergeOrderCreateExternalProductMetadata1(v OrderCreateExternalProductMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalProductMetadata2 returns the union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as a OrderCreateExternalProductMetadata2
+func (t OrderCreateExternalProduct_Metadata_AdditionalProperties) AsOrderCreateExternalProductMetadata2() (OrderCreateExternalProductMetadata2, error) {
+	var body OrderCreateExternalProductMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductMetadata2 overwrites any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as the provided OrderCreateExternalProductMetadata2
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) FromOrderCreateExternalProductMetadata2(v OrderCreateExternalProductMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductMetadata2 performs a merge with any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties, using the provided OrderCreateExternalProductMetadata2
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) MergeOrderCreateExternalProductMetadata2(v OrderCreateExternalProductMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalProductMetadata3 returns the union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as a OrderCreateExternalProductMetadata3
+func (t OrderCreateExternalProduct_Metadata_AdditionalProperties) AsOrderCreateExternalProductMetadata3() (OrderCreateExternalProductMetadata3, error) {
+	var body OrderCreateExternalProductMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProductMetadata3 overwrites any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties as the provided OrderCreateExternalProductMetadata3
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) FromOrderCreateExternalProductMetadata3(v OrderCreateExternalProductMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProductMetadata3 performs a merge with any union data inside the OrderCreateExternalProduct_Metadata_AdditionalProperties, using the provided OrderCreateExternalProductMetadata3
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) MergeOrderCreateExternalProductMetadata3(v OrderCreateExternalProductMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrderCreateExternalProduct_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrderCreateExternalProduct_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSubscriptionProrationBehavior returns the union data inside the Organization_ProrationBehavior as a SubscriptionProrationBehavior
+func (t Organization_ProrationBehavior) AsSubscriptionProrationBehavior() (SubscriptionProrationBehavior, error) {
+	var body SubscriptionProrationBehavior
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionProrationBehavior overwrites any union data inside the Organization_ProrationBehavior as the provided SubscriptionProrationBehavior
+func (t *Organization_ProrationBehavior) FromSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionProrationBehavior performs a merge with any union data inside the Organization_ProrationBehavior, using the provided SubscriptionProrationBehavior
+func (t *Organization_ProrationBehavior) MergeSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrganizationProrationBehavior1 returns the union data inside the Organization_ProrationBehavior as a OrganizationProrationBehavior1
+func (t Organization_ProrationBehavior) AsOrganizationProrationBehavior1() (OrganizationProrationBehavior1, error) {
+	var body OrganizationProrationBehavior1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrganizationProrationBehavior1 overwrites any union data inside the Organization_ProrationBehavior as the provided OrganizationProrationBehavior1
+func (t *Organization_ProrationBehavior) FromOrganizationProrationBehavior1(v OrganizationProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrganizationProrationBehavior1 performs a merge with any union data inside the Organization_ProrationBehavior, using the provided OrganizationProrationBehavior1
+func (t *Organization_ProrationBehavior) MergeOrganizationProrationBehavior1(v OrganizationProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Organization_ProrationBehavior) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Organization_ProrationBehavior) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrganizationSubscriptionSettingsInputProrationBehavior0 returns the union data inside the OrganizationSubscriptionSettingsInput_ProrationBehavior as a OrganizationSubscriptionSettingsInputProrationBehavior0
+func (t OrganizationSubscriptionSettingsInput_ProrationBehavior) AsOrganizationSubscriptionSettingsInputProrationBehavior0() (OrganizationSubscriptionSettingsInputProrationBehavior0, error) {
+	var body OrganizationSubscriptionSettingsInputProrationBehavior0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrganizationSubscriptionSettingsInputProrationBehavior0 overwrites any union data inside the OrganizationSubscriptionSettingsInput_ProrationBehavior as the provided OrganizationSubscriptionSettingsInputProrationBehavior0
+func (t *OrganizationSubscriptionSettingsInput_ProrationBehavior) FromOrganizationSubscriptionSettingsInputProrationBehavior0(v OrganizationSubscriptionSettingsInputProrationBehavior0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrganizationSubscriptionSettingsInputProrationBehavior0 performs a merge with any union data inside the OrganizationSubscriptionSettingsInput_ProrationBehavior, using the provided OrganizationSubscriptionSettingsInputProrationBehavior0
+func (t *OrganizationSubscriptionSettingsInput_ProrationBehavior) MergeOrganizationSubscriptionSettingsInputProrationBehavior0(v OrganizationSubscriptionSettingsInputProrationBehavior0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrganizationSubscriptionSettingsInputProrationBehavior1 returns the union data inside the OrganizationSubscriptionSettingsInput_ProrationBehavior as a OrganizationSubscriptionSettingsInputProrationBehavior1
+func (t OrganizationSubscriptionSettingsInput_ProrationBehavior) AsOrganizationSubscriptionSettingsInputProrationBehavior1() (OrganizationSubscriptionSettingsInputProrationBehavior1, error) {
+	var body OrganizationSubscriptionSettingsInputProrationBehavior1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrganizationSubscriptionSettingsInputProrationBehavior1 overwrites any union data inside the OrganizationSubscriptionSettingsInput_ProrationBehavior as the provided OrganizationSubscriptionSettingsInputProrationBehavior1
+func (t *OrganizationSubscriptionSettingsInput_ProrationBehavior) FromOrganizationSubscriptionSettingsInputProrationBehavior1(v OrganizationSubscriptionSettingsInputProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrganizationSubscriptionSettingsInputProrationBehavior1 performs a merge with any union data inside the OrganizationSubscriptionSettingsInput_ProrationBehavior, using the provided OrganizationSubscriptionSettingsInputProrationBehavior1
+func (t *OrganizationSubscriptionSettingsInput_ProrationBehavior) MergeOrganizationSubscriptionSettingsInputProrationBehavior1(v OrganizationSubscriptionSettingsInputProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrganizationSubscriptionSettingsInput_ProrationBehavior) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrganizationSubscriptionSettingsInput_ProrationBehavior) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrganizationSubscriptionSettingsOutputProrationBehavior0 returns the union data inside the OrganizationSubscriptionSettingsOutput_ProrationBehavior as a OrganizationSubscriptionSettingsOutputProrationBehavior0
+func (t OrganizationSubscriptionSettingsOutput_ProrationBehavior) AsOrganizationSubscriptionSettingsOutputProrationBehavior0() (OrganizationSubscriptionSettingsOutputProrationBehavior0, error) {
+	var body OrganizationSubscriptionSettingsOutputProrationBehavior0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrganizationSubscriptionSettingsOutputProrationBehavior0 overwrites any union data inside the OrganizationSubscriptionSettingsOutput_ProrationBehavior as the provided OrganizationSubscriptionSettingsOutputProrationBehavior0
+func (t *OrganizationSubscriptionSettingsOutput_ProrationBehavior) FromOrganizationSubscriptionSettingsOutputProrationBehavior0(v OrganizationSubscriptionSettingsOutputProrationBehavior0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrganizationSubscriptionSettingsOutputProrationBehavior0 performs a merge with any union data inside the OrganizationSubscriptionSettingsOutput_ProrationBehavior, using the provided OrganizationSubscriptionSettingsOutputProrationBehavior0
+func (t *OrganizationSubscriptionSettingsOutput_ProrationBehavior) MergeOrganizationSubscriptionSettingsOutputProrationBehavior0(v OrganizationSubscriptionSettingsOutputProrationBehavior0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrganizationSubscriptionSettingsOutputProrationBehavior1 returns the union data inside the OrganizationSubscriptionSettingsOutput_ProrationBehavior as a OrganizationSubscriptionSettingsOutputProrationBehavior1
+func (t OrganizationSubscriptionSettingsOutput_ProrationBehavior) AsOrganizationSubscriptionSettingsOutputProrationBehavior1() (OrganizationSubscriptionSettingsOutputProrationBehavior1, error) {
+	var body OrganizationSubscriptionSettingsOutputProrationBehavior1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrganizationSubscriptionSettingsOutputProrationBehavior1 overwrites any union data inside the OrganizationSubscriptionSettingsOutput_ProrationBehavior as the provided OrganizationSubscriptionSettingsOutputProrationBehavior1
+func (t *OrganizationSubscriptionSettingsOutput_ProrationBehavior) FromOrganizationSubscriptionSettingsOutputProrationBehavior1(v OrganizationSubscriptionSettingsOutputProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrganizationSubscriptionSettingsOutputProrationBehavior1 performs a merge with any union data inside the OrganizationSubscriptionSettingsOutput_ProrationBehavior, using the provided OrganizationSubscriptionSettingsOutputProrationBehavior1
+func (t *OrganizationSubscriptionSettingsOutput_ProrationBehavior) MergeOrganizationSubscriptionSettingsOutputProrationBehavior1(v OrganizationSubscriptionSettingsOutputProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrganizationSubscriptionSettingsOutput_ProrationBehavior) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrganizationSubscriptionSettingsOutput_ProrationBehavior) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCardPayment returns the union data inside the Payment as a CardPayment
+func (t Payment) AsCardPayment() (CardPayment, error) {
+	var body CardPayment
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCardPayment overwrites any union data inside the Payment as the provided CardPayment
+func (t *Payment) FromCardPayment(v CardPayment) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCardPayment performs a merge with any union data inside the Payment, using the provided CardPayment
+func (t *Payment) MergeCardPayment(v CardPayment) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsKrCardPayment returns the union data inside the Payment as a KrCardPayment
+func (t Payment) AsKrCardPayment() (KrCardPayment, error) {
+	var body KrCardPayment
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromKrCardPayment overwrites any union data inside the Payment as the provided KrCardPayment
+func (t *Payment) FromKrCardPayment(v KrCardPayment) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeKrCardPayment performs a merge with any union data inside the Payment, using the provided KrCardPayment
+func (t *Payment) MergeKrCardPayment(v KrCardPayment) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsGenericPayment returns the union data inside the Payment as a GenericPayment
+func (t Payment) AsGenericPayment() (GenericPayment, error) {
+	var body GenericPayment
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromGenericPayment overwrites any union data inside the Payment as the provided GenericPayment
+func (t *Payment) FromGenericPayment(v GenericPayment) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeGenericPayment performs a merge with any union data inside the Payment, using the provided GenericPayment
+func (t *Payment) MergeGenericPayment(v GenericPayment) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Payment) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Payment) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCustomerPaymentMethodCard returns the union data inside the PaymentMethod as a CustomerPaymentMethodCard
+func (t PaymentMethod) AsCustomerPaymentMethodCard() (CustomerPaymentMethodCard, error) {
+	var body CustomerPaymentMethodCard
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerPaymentMethodCard overwrites any union data inside the PaymentMethod as the provided CustomerPaymentMethodCard
+func (t *PaymentMethod) FromCustomerPaymentMethodCard(v CustomerPaymentMethodCard) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerPaymentMethodCard performs a merge with any union data inside the PaymentMethod, using the provided CustomerPaymentMethodCard
+func (t *PaymentMethod) MergeCustomerPaymentMethodCard(v CustomerPaymentMethodCard) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCustomerPaymentMethodKrCard returns the union data inside the PaymentMethod as a CustomerPaymentMethodKrCard
+func (t PaymentMethod) AsCustomerPaymentMethodKrCard() (CustomerPaymentMethodKrCard, error) {
+	var body CustomerPaymentMethodKrCard
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerPaymentMethodKrCard overwrites any union data inside the PaymentMethod as the provided CustomerPaymentMethodKrCard
+func (t *PaymentMethod) FromCustomerPaymentMethodKrCard(v CustomerPaymentMethodKrCard) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerPaymentMethodKrCard performs a merge with any union data inside the PaymentMethod, using the provided CustomerPaymentMethodKrCard
+func (t *PaymentMethod) MergeCustomerPaymentMethodKrCard(v CustomerPaymentMethodKrCard) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCustomerPaymentMethodGeneric returns the union data inside the PaymentMethod as a CustomerPaymentMethodGeneric
+func (t PaymentMethod) AsCustomerPaymentMethodGeneric() (CustomerPaymentMethodGeneric, error) {
+	var body CustomerPaymentMethodGeneric
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerPaymentMethodGeneric overwrites any union data inside the PaymentMethod as the provided CustomerPaymentMethodGeneric
+func (t *PaymentMethod) FromCustomerPaymentMethodGeneric(v CustomerPaymentMethodGeneric) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerPaymentMethodGeneric performs a merge with any union data inside the PaymentMethod, using the provided CustomerPaymentMethodGeneric
+func (t *PaymentMethod) MergeCustomerPaymentMethodGeneric(v CustomerPaymentMethodGeneric) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PaymentMethod) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PaymentMethod) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductPrice returns the union data inside the Product_Prices_Item as a ProductPrice
+func (t Product_Prices_Item) AsProductPrice() (ProductPrice, error) {
+	var body ProductPrice
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPrice overwrites any union data inside the Product_Prices_Item as the provided ProductPrice
+func (t *Product_Prices_Item) FromProductPrice(v ProductPrice) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductPrice performs a merge with any union data inside the Product_Prices_Item, using the provided ProductPrice
+func (t *Product_Prices_Item) MergeProductPrice(v ProductPrice) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Product_Prices_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Product_Prices_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductCreateRecurring returns the union data inside the ProductCreate as a ProductCreateRecurring
+func (t ProductCreate) AsProductCreateRecurring() (ProductCreateRecurring, error) {
+	var body ProductCreateRecurring
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateRecurring overwrites any union data inside the ProductCreate as the provided ProductCreateRecurring
+func (t *ProductCreate) FromProductCreateRecurring(v ProductCreateRecurring) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateRecurring performs a merge with any union data inside the ProductCreate, using the provided ProductCreateRecurring
+func (t *ProductCreate) MergeProductCreateRecurring(v ProductCreateRecurring) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductCreateOneTime returns the union data inside the ProductCreate as a ProductCreateOneTime
+func (t ProductCreate) AsProductCreateOneTime() (ProductCreateOneTime, error) {
+	var body ProductCreateOneTime
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateOneTime overwrites any union data inside the ProductCreate as the provided ProductCreateOneTime
+func (t *ProductCreate) FromProductCreateOneTime(v ProductCreateOneTime) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateOneTime performs a merge with any union data inside the ProductCreate, using the provided ProductCreateOneTime
+func (t *ProductCreate) MergeProductCreateOneTime(v ProductCreateOneTime) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductCreate) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductCreate) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductCreateOneTimeMetadata0 returns the union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as a ProductCreateOneTimeMetadata0
+func (t ProductCreateOneTime_Metadata_AdditionalProperties) AsProductCreateOneTimeMetadata0() (ProductCreateOneTimeMetadata0, error) {
+	var body ProductCreateOneTimeMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateOneTimeMetadata0 overwrites any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as the provided ProductCreateOneTimeMetadata0
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) FromProductCreateOneTimeMetadata0(v ProductCreateOneTimeMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateOneTimeMetadata0 performs a merge with any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties, using the provided ProductCreateOneTimeMetadata0
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) MergeProductCreateOneTimeMetadata0(v ProductCreateOneTimeMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductCreateOneTimeMetadata1 returns the union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as a ProductCreateOneTimeMetadata1
+func (t ProductCreateOneTime_Metadata_AdditionalProperties) AsProductCreateOneTimeMetadata1() (ProductCreateOneTimeMetadata1, error) {
+	var body ProductCreateOneTimeMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateOneTimeMetadata1 overwrites any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as the provided ProductCreateOneTimeMetadata1
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) FromProductCreateOneTimeMetadata1(v ProductCreateOneTimeMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateOneTimeMetadata1 performs a merge with any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties, using the provided ProductCreateOneTimeMetadata1
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) MergeProductCreateOneTimeMetadata1(v ProductCreateOneTimeMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductCreateOneTimeMetadata2 returns the union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as a ProductCreateOneTimeMetadata2
+func (t ProductCreateOneTime_Metadata_AdditionalProperties) AsProductCreateOneTimeMetadata2() (ProductCreateOneTimeMetadata2, error) {
+	var body ProductCreateOneTimeMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateOneTimeMetadata2 overwrites any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as the provided ProductCreateOneTimeMetadata2
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) FromProductCreateOneTimeMetadata2(v ProductCreateOneTimeMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateOneTimeMetadata2 performs a merge with any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties, using the provided ProductCreateOneTimeMetadata2
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) MergeProductCreateOneTimeMetadata2(v ProductCreateOneTimeMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductCreateOneTimeMetadata3 returns the union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as a ProductCreateOneTimeMetadata3
+func (t ProductCreateOneTime_Metadata_AdditionalProperties) AsProductCreateOneTimeMetadata3() (ProductCreateOneTimeMetadata3, error) {
+	var body ProductCreateOneTimeMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateOneTimeMetadata3 overwrites any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties as the provided ProductCreateOneTimeMetadata3
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) FromProductCreateOneTimeMetadata3(v ProductCreateOneTimeMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateOneTimeMetadata3 performs a merge with any union data inside the ProductCreateOneTime_Metadata_AdditionalProperties, using the provided ProductCreateOneTimeMetadata3
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) MergeProductCreateOneTimeMetadata3(v ProductCreateOneTimeMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductCreateOneTime_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductCreateOneTime_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductPriceFixedCreate returns the union data inside the ProductCreateOneTime_Prices_Item as a ProductPriceFixedCreate
+func (t ProductCreateOneTime_Prices_Item) AsProductPriceFixedCreate() (ProductPriceFixedCreate, error) {
+	var body ProductPriceFixedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceFixedCreate overwrites any union data inside the ProductCreateOneTime_Prices_Item as the provided ProductPriceFixedCreate
+func (t *ProductCreateOneTime_Prices_Item) FromProductPriceFixedCreate(v ProductPriceFixedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceFixedCreate performs a merge with any union data inside the ProductCreateOneTime_Prices_Item, using the provided ProductPriceFixedCreate
+func (t *ProductCreateOneTime_Prices_Item) MergeProductPriceFixedCreate(v ProductPriceFixedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceCustomCreate returns the union data inside the ProductCreateOneTime_Prices_Item as a ProductPriceCustomCreate
+func (t ProductCreateOneTime_Prices_Item) AsProductPriceCustomCreate() (ProductPriceCustomCreate, error) {
+	var body ProductPriceCustomCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceCustomCreate overwrites any union data inside the ProductCreateOneTime_Prices_Item as the provided ProductPriceCustomCreate
+func (t *ProductCreateOneTime_Prices_Item) FromProductPriceCustomCreate(v ProductPriceCustomCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceCustomCreate performs a merge with any union data inside the ProductCreateOneTime_Prices_Item, using the provided ProductPriceCustomCreate
+func (t *ProductCreateOneTime_Prices_Item) MergeProductPriceCustomCreate(v ProductPriceCustomCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceSeatBasedCreate returns the union data inside the ProductCreateOneTime_Prices_Item as a ProductPriceSeatBasedCreate
+func (t ProductCreateOneTime_Prices_Item) AsProductPriceSeatBasedCreate() (ProductPriceSeatBasedCreate, error) {
+	var body ProductPriceSeatBasedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceSeatBasedCreate overwrites any union data inside the ProductCreateOneTime_Prices_Item as the provided ProductPriceSeatBasedCreate
+func (t *ProductCreateOneTime_Prices_Item) FromProductPriceSeatBasedCreate(v ProductPriceSeatBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceSeatBasedCreate performs a merge with any union data inside the ProductCreateOneTime_Prices_Item, using the provided ProductPriceSeatBasedCreate
+func (t *ProductCreateOneTime_Prices_Item) MergeProductPriceSeatBasedCreate(v ProductPriceSeatBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceUnitBasedCreate returns the union data inside the ProductCreateOneTime_Prices_Item as a ProductPriceUnitBasedCreate
+func (t ProductCreateOneTime_Prices_Item) AsProductPriceUnitBasedCreate() (ProductPriceUnitBasedCreate, error) {
+	var body ProductPriceUnitBasedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceUnitBasedCreate overwrites any union data inside the ProductCreateOneTime_Prices_Item as the provided ProductPriceUnitBasedCreate
+func (t *ProductCreateOneTime_Prices_Item) FromProductPriceUnitBasedCreate(v ProductPriceUnitBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceUnitBasedCreate performs a merge with any union data inside the ProductCreateOneTime_Prices_Item, using the provided ProductPriceUnitBasedCreate
+func (t *ProductCreateOneTime_Prices_Item) MergeProductPriceUnitBasedCreate(v ProductPriceUnitBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredUnitCreate returns the union data inside the ProductCreateOneTime_Prices_Item as a ProductPriceMeteredUnitCreate
+func (t ProductCreateOneTime_Prices_Item) AsProductPriceMeteredUnitCreate() (ProductPriceMeteredUnitCreate, error) {
+	var body ProductPriceMeteredUnitCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredUnitCreate overwrites any union data inside the ProductCreateOneTime_Prices_Item as the provided ProductPriceMeteredUnitCreate
+func (t *ProductCreateOneTime_Prices_Item) FromProductPriceMeteredUnitCreate(v ProductPriceMeteredUnitCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredUnitCreate performs a merge with any union data inside the ProductCreateOneTime_Prices_Item, using the provided ProductPriceMeteredUnitCreate
+func (t *ProductCreateOneTime_Prices_Item) MergeProductPriceMeteredUnitCreate(v ProductPriceMeteredUnitCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredTiersCreate returns the union data inside the ProductCreateOneTime_Prices_Item as a ProductPriceMeteredTiersCreate
+func (t ProductCreateOneTime_Prices_Item) AsProductPriceMeteredTiersCreate() (ProductPriceMeteredTiersCreate, error) {
+	var body ProductPriceMeteredTiersCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredTiersCreate overwrites any union data inside the ProductCreateOneTime_Prices_Item as the provided ProductPriceMeteredTiersCreate
+func (t *ProductCreateOneTime_Prices_Item) FromProductPriceMeteredTiersCreate(v ProductPriceMeteredTiersCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredTiersCreate performs a merge with any union data inside the ProductCreateOneTime_Prices_Item, using the provided ProductPriceMeteredTiersCreate
+func (t *ProductCreateOneTime_Prices_Item) MergeProductPriceMeteredTiersCreate(v ProductPriceMeteredTiersCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductCreateOneTime_Prices_Item) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"amount_type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t ProductCreateOneTime_Prices_Item) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "custom":
+		return t.AsProductPriceCustomCreate()
+	case "fixed":
+		return t.AsProductPriceFixedCreate()
+	case "metered_tiers":
+		return t.AsProductPriceMeteredTiersCreate()
+	case "metered_unit":
+		return t.AsProductPriceMeteredUnitCreate()
+	case "seat_based":
+		return t.AsProductPriceSeatBasedCreate()
+	case "unit_based":
+		return t.AsProductPriceUnitBasedCreate()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t ProductCreateOneTime_Prices_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductCreateOneTime_Prices_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductCreateRecurringMetadata0 returns the union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as a ProductCreateRecurringMetadata0
+func (t ProductCreateRecurring_Metadata_AdditionalProperties) AsProductCreateRecurringMetadata0() (ProductCreateRecurringMetadata0, error) {
+	var body ProductCreateRecurringMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateRecurringMetadata0 overwrites any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as the provided ProductCreateRecurringMetadata0
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) FromProductCreateRecurringMetadata0(v ProductCreateRecurringMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateRecurringMetadata0 performs a merge with any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties, using the provided ProductCreateRecurringMetadata0
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) MergeProductCreateRecurringMetadata0(v ProductCreateRecurringMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductCreateRecurringMetadata1 returns the union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as a ProductCreateRecurringMetadata1
+func (t ProductCreateRecurring_Metadata_AdditionalProperties) AsProductCreateRecurringMetadata1() (ProductCreateRecurringMetadata1, error) {
+	var body ProductCreateRecurringMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateRecurringMetadata1 overwrites any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as the provided ProductCreateRecurringMetadata1
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) FromProductCreateRecurringMetadata1(v ProductCreateRecurringMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateRecurringMetadata1 performs a merge with any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties, using the provided ProductCreateRecurringMetadata1
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) MergeProductCreateRecurringMetadata1(v ProductCreateRecurringMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductCreateRecurringMetadata2 returns the union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as a ProductCreateRecurringMetadata2
+func (t ProductCreateRecurring_Metadata_AdditionalProperties) AsProductCreateRecurringMetadata2() (ProductCreateRecurringMetadata2, error) {
+	var body ProductCreateRecurringMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateRecurringMetadata2 overwrites any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as the provided ProductCreateRecurringMetadata2
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) FromProductCreateRecurringMetadata2(v ProductCreateRecurringMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateRecurringMetadata2 performs a merge with any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties, using the provided ProductCreateRecurringMetadata2
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) MergeProductCreateRecurringMetadata2(v ProductCreateRecurringMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductCreateRecurringMetadata3 returns the union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as a ProductCreateRecurringMetadata3
+func (t ProductCreateRecurring_Metadata_AdditionalProperties) AsProductCreateRecurringMetadata3() (ProductCreateRecurringMetadata3, error) {
+	var body ProductCreateRecurringMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductCreateRecurringMetadata3 overwrites any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties as the provided ProductCreateRecurringMetadata3
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) FromProductCreateRecurringMetadata3(v ProductCreateRecurringMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductCreateRecurringMetadata3 performs a merge with any union data inside the ProductCreateRecurring_Metadata_AdditionalProperties, using the provided ProductCreateRecurringMetadata3
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) MergeProductCreateRecurringMetadata3(v ProductCreateRecurringMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductCreateRecurring_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductCreateRecurring_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductPriceFixedCreate returns the union data inside the ProductCreateRecurring_Prices_Item as a ProductPriceFixedCreate
+func (t ProductCreateRecurring_Prices_Item) AsProductPriceFixedCreate() (ProductPriceFixedCreate, error) {
+	var body ProductPriceFixedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceFixedCreate overwrites any union data inside the ProductCreateRecurring_Prices_Item as the provided ProductPriceFixedCreate
+func (t *ProductCreateRecurring_Prices_Item) FromProductPriceFixedCreate(v ProductPriceFixedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceFixedCreate performs a merge with any union data inside the ProductCreateRecurring_Prices_Item, using the provided ProductPriceFixedCreate
+func (t *ProductCreateRecurring_Prices_Item) MergeProductPriceFixedCreate(v ProductPriceFixedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceCustomCreate returns the union data inside the ProductCreateRecurring_Prices_Item as a ProductPriceCustomCreate
+func (t ProductCreateRecurring_Prices_Item) AsProductPriceCustomCreate() (ProductPriceCustomCreate, error) {
+	var body ProductPriceCustomCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceCustomCreate overwrites any union data inside the ProductCreateRecurring_Prices_Item as the provided ProductPriceCustomCreate
+func (t *ProductCreateRecurring_Prices_Item) FromProductPriceCustomCreate(v ProductPriceCustomCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceCustomCreate performs a merge with any union data inside the ProductCreateRecurring_Prices_Item, using the provided ProductPriceCustomCreate
+func (t *ProductCreateRecurring_Prices_Item) MergeProductPriceCustomCreate(v ProductPriceCustomCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceSeatBasedCreate returns the union data inside the ProductCreateRecurring_Prices_Item as a ProductPriceSeatBasedCreate
+func (t ProductCreateRecurring_Prices_Item) AsProductPriceSeatBasedCreate() (ProductPriceSeatBasedCreate, error) {
+	var body ProductPriceSeatBasedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceSeatBasedCreate overwrites any union data inside the ProductCreateRecurring_Prices_Item as the provided ProductPriceSeatBasedCreate
+func (t *ProductCreateRecurring_Prices_Item) FromProductPriceSeatBasedCreate(v ProductPriceSeatBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceSeatBasedCreate performs a merge with any union data inside the ProductCreateRecurring_Prices_Item, using the provided ProductPriceSeatBasedCreate
+func (t *ProductCreateRecurring_Prices_Item) MergeProductPriceSeatBasedCreate(v ProductPriceSeatBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceUnitBasedCreate returns the union data inside the ProductCreateRecurring_Prices_Item as a ProductPriceUnitBasedCreate
+func (t ProductCreateRecurring_Prices_Item) AsProductPriceUnitBasedCreate() (ProductPriceUnitBasedCreate, error) {
+	var body ProductPriceUnitBasedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceUnitBasedCreate overwrites any union data inside the ProductCreateRecurring_Prices_Item as the provided ProductPriceUnitBasedCreate
+func (t *ProductCreateRecurring_Prices_Item) FromProductPriceUnitBasedCreate(v ProductPriceUnitBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceUnitBasedCreate performs a merge with any union data inside the ProductCreateRecurring_Prices_Item, using the provided ProductPriceUnitBasedCreate
+func (t *ProductCreateRecurring_Prices_Item) MergeProductPriceUnitBasedCreate(v ProductPriceUnitBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredUnitCreate returns the union data inside the ProductCreateRecurring_Prices_Item as a ProductPriceMeteredUnitCreate
+func (t ProductCreateRecurring_Prices_Item) AsProductPriceMeteredUnitCreate() (ProductPriceMeteredUnitCreate, error) {
+	var body ProductPriceMeteredUnitCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredUnitCreate overwrites any union data inside the ProductCreateRecurring_Prices_Item as the provided ProductPriceMeteredUnitCreate
+func (t *ProductCreateRecurring_Prices_Item) FromProductPriceMeteredUnitCreate(v ProductPriceMeteredUnitCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredUnitCreate performs a merge with any union data inside the ProductCreateRecurring_Prices_Item, using the provided ProductPriceMeteredUnitCreate
+func (t *ProductCreateRecurring_Prices_Item) MergeProductPriceMeteredUnitCreate(v ProductPriceMeteredUnitCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredTiersCreate returns the union data inside the ProductCreateRecurring_Prices_Item as a ProductPriceMeteredTiersCreate
+func (t ProductCreateRecurring_Prices_Item) AsProductPriceMeteredTiersCreate() (ProductPriceMeteredTiersCreate, error) {
+	var body ProductPriceMeteredTiersCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredTiersCreate overwrites any union data inside the ProductCreateRecurring_Prices_Item as the provided ProductPriceMeteredTiersCreate
+func (t *ProductCreateRecurring_Prices_Item) FromProductPriceMeteredTiersCreate(v ProductPriceMeteredTiersCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredTiersCreate performs a merge with any union data inside the ProductCreateRecurring_Prices_Item, using the provided ProductPriceMeteredTiersCreate
+func (t *ProductCreateRecurring_Prices_Item) MergeProductPriceMeteredTiersCreate(v ProductPriceMeteredTiersCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductCreateRecurring_Prices_Item) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"amount_type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t ProductCreateRecurring_Prices_Item) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "custom":
+		return t.AsProductPriceCustomCreate()
+	case "fixed":
+		return t.AsProductPriceFixedCreate()
+	case "metered_tiers":
+		return t.AsProductPriceMeteredTiersCreate()
+	case "metered_unit":
+		return t.AsProductPriceMeteredUnitCreate()
+	case "seat_based":
+		return t.AsProductPriceSeatBasedCreate()
+	case "unit_based":
+		return t.AsProductPriceUnitBasedCreate()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t ProductCreateRecurring_Prices_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductCreateRecurring_Prices_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductPriceFixed returns the union data inside the ProductPrice as a ProductPriceFixed
+func (t ProductPrice) AsProductPriceFixed() (ProductPriceFixed, error) {
+	var body ProductPriceFixed
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceFixed overwrites any union data inside the ProductPrice as the provided ProductPriceFixed
+func (t *ProductPrice) FromProductPriceFixed(v ProductPriceFixed) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceFixed performs a merge with any union data inside the ProductPrice, using the provided ProductPriceFixed
+func (t *ProductPrice) MergeProductPriceFixed(v ProductPriceFixed) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceCustom returns the union data inside the ProductPrice as a ProductPriceCustom
+func (t ProductPrice) AsProductPriceCustom() (ProductPriceCustom, error) {
+	var body ProductPriceCustom
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceCustom overwrites any union data inside the ProductPrice as the provided ProductPriceCustom
+func (t *ProductPrice) FromProductPriceCustom(v ProductPriceCustom) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceCustom performs a merge with any union data inside the ProductPrice, using the provided ProductPriceCustom
+func (t *ProductPrice) MergeProductPriceCustom(v ProductPriceCustom) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceSeatBased returns the union data inside the ProductPrice as a ProductPriceSeatBased
+func (t ProductPrice) AsProductPriceSeatBased() (ProductPriceSeatBased, error) {
+	var body ProductPriceSeatBased
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceSeatBased overwrites any union data inside the ProductPrice as the provided ProductPriceSeatBased
+func (t *ProductPrice) FromProductPriceSeatBased(v ProductPriceSeatBased) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceSeatBased performs a merge with any union data inside the ProductPrice, using the provided ProductPriceSeatBased
+func (t *ProductPrice) MergeProductPriceSeatBased(v ProductPriceSeatBased) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceUnitBased returns the union data inside the ProductPrice as a ProductPriceUnitBased
+func (t ProductPrice) AsProductPriceUnitBased() (ProductPriceUnitBased, error) {
+	var body ProductPriceUnitBased
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceUnitBased overwrites any union data inside the ProductPrice as the provided ProductPriceUnitBased
+func (t *ProductPrice) FromProductPriceUnitBased(v ProductPriceUnitBased) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceUnitBased performs a merge with any union data inside the ProductPrice, using the provided ProductPriceUnitBased
+func (t *ProductPrice) MergeProductPriceUnitBased(v ProductPriceUnitBased) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredUnit returns the union data inside the ProductPrice as a ProductPriceMeteredUnit
+func (t ProductPrice) AsProductPriceMeteredUnit() (ProductPriceMeteredUnit, error) {
+	var body ProductPriceMeteredUnit
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredUnit overwrites any union data inside the ProductPrice as the provided ProductPriceMeteredUnit
+func (t *ProductPrice) FromProductPriceMeteredUnit(v ProductPriceMeteredUnit) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredUnit performs a merge with any union data inside the ProductPrice, using the provided ProductPriceMeteredUnit
+func (t *ProductPrice) MergeProductPriceMeteredUnit(v ProductPriceMeteredUnit) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredTiers returns the union data inside the ProductPrice as a ProductPriceMeteredTiers
+func (t ProductPrice) AsProductPriceMeteredTiers() (ProductPriceMeteredTiers, error) {
+	var body ProductPriceMeteredTiers
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredTiers overwrites any union data inside the ProductPrice as the provided ProductPriceMeteredTiers
+func (t *ProductPrice) FromProductPriceMeteredTiers(v ProductPriceMeteredTiers) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredTiers performs a merge with any union data inside the ProductPrice, using the provided ProductPriceMeteredTiers
+func (t *ProductPrice) MergeProductPriceMeteredTiers(v ProductPriceMeteredTiers) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductPrice) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"amount_type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t ProductPrice) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "custom":
+		return t.AsProductPriceCustom()
+	case "fixed":
+		return t.AsProductPriceFixed()
+	case "metered_tiers":
+		return t.AsProductPriceMeteredTiers()
+	case "metered_unit":
+		return t.AsProductPriceMeteredUnit()
+	case "seat_based":
+		return t.AsProductPriceSeatBased()
+	case "unit_based":
+		return t.AsProductPriceUnitBased()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t ProductPrice) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductPrice) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductPriceMeteredUnitCreateUnitAmount0 returns the union data inside the ProductPriceMeteredUnitCreate_UnitAmount as a ProductPriceMeteredUnitCreateUnitAmount0
+func (t ProductPriceMeteredUnitCreate_UnitAmount) AsProductPriceMeteredUnitCreateUnitAmount0() (ProductPriceMeteredUnitCreateUnitAmount0, error) {
+	var body ProductPriceMeteredUnitCreateUnitAmount0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredUnitCreateUnitAmount0 overwrites any union data inside the ProductPriceMeteredUnitCreate_UnitAmount as the provided ProductPriceMeteredUnitCreateUnitAmount0
+func (t *ProductPriceMeteredUnitCreate_UnitAmount) FromProductPriceMeteredUnitCreateUnitAmount0(v ProductPriceMeteredUnitCreateUnitAmount0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredUnitCreateUnitAmount0 performs a merge with any union data inside the ProductPriceMeteredUnitCreate_UnitAmount, using the provided ProductPriceMeteredUnitCreateUnitAmount0
+func (t *ProductPriceMeteredUnitCreate_UnitAmount) MergeProductPriceMeteredUnitCreateUnitAmount0(v ProductPriceMeteredUnitCreateUnitAmount0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredUnitCreateUnitAmount1 returns the union data inside the ProductPriceMeteredUnitCreate_UnitAmount as a ProductPriceMeteredUnitCreateUnitAmount1
+func (t ProductPriceMeteredUnitCreate_UnitAmount) AsProductPriceMeteredUnitCreateUnitAmount1() (ProductPriceMeteredUnitCreateUnitAmount1, error) {
+	var body ProductPriceMeteredUnitCreateUnitAmount1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredUnitCreateUnitAmount1 overwrites any union data inside the ProductPriceMeteredUnitCreate_UnitAmount as the provided ProductPriceMeteredUnitCreateUnitAmount1
+func (t *ProductPriceMeteredUnitCreate_UnitAmount) FromProductPriceMeteredUnitCreateUnitAmount1(v ProductPriceMeteredUnitCreateUnitAmount1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredUnitCreateUnitAmount1 performs a merge with any union data inside the ProductPriceMeteredUnitCreate_UnitAmount, using the provided ProductPriceMeteredUnitCreateUnitAmount1
+func (t *ProductPriceMeteredUnitCreate_UnitAmount) MergeProductPriceMeteredUnitCreateUnitAmount1(v ProductPriceMeteredUnitCreateUnitAmount1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductPriceMeteredUnitCreate_UnitAmount) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductPriceMeteredUnitCreate_UnitAmount) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductUpdateMetadata0 returns the union data inside the ProductUpdate_Metadata_AdditionalProperties as a ProductUpdateMetadata0
+func (t ProductUpdate_Metadata_AdditionalProperties) AsProductUpdateMetadata0() (ProductUpdateMetadata0, error) {
+	var body ProductUpdateMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductUpdateMetadata0 overwrites any union data inside the ProductUpdate_Metadata_AdditionalProperties as the provided ProductUpdateMetadata0
+func (t *ProductUpdate_Metadata_AdditionalProperties) FromProductUpdateMetadata0(v ProductUpdateMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductUpdateMetadata0 performs a merge with any union data inside the ProductUpdate_Metadata_AdditionalProperties, using the provided ProductUpdateMetadata0
+func (t *ProductUpdate_Metadata_AdditionalProperties) MergeProductUpdateMetadata0(v ProductUpdateMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductUpdateMetadata1 returns the union data inside the ProductUpdate_Metadata_AdditionalProperties as a ProductUpdateMetadata1
+func (t ProductUpdate_Metadata_AdditionalProperties) AsProductUpdateMetadata1() (ProductUpdateMetadata1, error) {
+	var body ProductUpdateMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductUpdateMetadata1 overwrites any union data inside the ProductUpdate_Metadata_AdditionalProperties as the provided ProductUpdateMetadata1
+func (t *ProductUpdate_Metadata_AdditionalProperties) FromProductUpdateMetadata1(v ProductUpdateMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductUpdateMetadata1 performs a merge with any union data inside the ProductUpdate_Metadata_AdditionalProperties, using the provided ProductUpdateMetadata1
+func (t *ProductUpdate_Metadata_AdditionalProperties) MergeProductUpdateMetadata1(v ProductUpdateMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductUpdateMetadata2 returns the union data inside the ProductUpdate_Metadata_AdditionalProperties as a ProductUpdateMetadata2
+func (t ProductUpdate_Metadata_AdditionalProperties) AsProductUpdateMetadata2() (ProductUpdateMetadata2, error) {
+	var body ProductUpdateMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductUpdateMetadata2 overwrites any union data inside the ProductUpdate_Metadata_AdditionalProperties as the provided ProductUpdateMetadata2
+func (t *ProductUpdate_Metadata_AdditionalProperties) FromProductUpdateMetadata2(v ProductUpdateMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductUpdateMetadata2 performs a merge with any union data inside the ProductUpdate_Metadata_AdditionalProperties, using the provided ProductUpdateMetadata2
+func (t *ProductUpdate_Metadata_AdditionalProperties) MergeProductUpdateMetadata2(v ProductUpdateMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductUpdateMetadata3 returns the union data inside the ProductUpdate_Metadata_AdditionalProperties as a ProductUpdateMetadata3
+func (t ProductUpdate_Metadata_AdditionalProperties) AsProductUpdateMetadata3() (ProductUpdateMetadata3, error) {
+	var body ProductUpdateMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductUpdateMetadata3 overwrites any union data inside the ProductUpdate_Metadata_AdditionalProperties as the provided ProductUpdateMetadata3
+func (t *ProductUpdate_Metadata_AdditionalProperties) FromProductUpdateMetadata3(v ProductUpdateMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductUpdateMetadata3 performs a merge with any union data inside the ProductUpdate_Metadata_AdditionalProperties, using the provided ProductUpdateMetadata3
+func (t *ProductUpdate_Metadata_AdditionalProperties) MergeProductUpdateMetadata3(v ProductUpdateMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductUpdate_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductUpdate_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProductPriceFixedCreate returns the union data inside the ProductUpdatePrices1 as a ProductPriceFixedCreate
+func (t ProductUpdatePrices1) AsProductPriceFixedCreate() (ProductPriceFixedCreate, error) {
+	var body ProductPriceFixedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceFixedCreate overwrites any union data inside the ProductUpdatePrices1 as the provided ProductPriceFixedCreate
+func (t *ProductUpdatePrices1) FromProductPriceFixedCreate(v ProductPriceFixedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceFixedCreate performs a merge with any union data inside the ProductUpdatePrices1, using the provided ProductPriceFixedCreate
+func (t *ProductUpdatePrices1) MergeProductPriceFixedCreate(v ProductPriceFixedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"fixed"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceCustomCreate returns the union data inside the ProductUpdatePrices1 as a ProductPriceCustomCreate
+func (t ProductUpdatePrices1) AsProductPriceCustomCreate() (ProductPriceCustomCreate, error) {
+	var body ProductPriceCustomCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceCustomCreate overwrites any union data inside the ProductUpdatePrices1 as the provided ProductPriceCustomCreate
+func (t *ProductUpdatePrices1) FromProductPriceCustomCreate(v ProductPriceCustomCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceCustomCreate performs a merge with any union data inside the ProductUpdatePrices1, using the provided ProductPriceCustomCreate
+func (t *ProductUpdatePrices1) MergeProductPriceCustomCreate(v ProductPriceCustomCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"custom"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceSeatBasedCreate returns the union data inside the ProductUpdatePrices1 as a ProductPriceSeatBasedCreate
+func (t ProductUpdatePrices1) AsProductPriceSeatBasedCreate() (ProductPriceSeatBasedCreate, error) {
+	var body ProductPriceSeatBasedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceSeatBasedCreate overwrites any union data inside the ProductUpdatePrices1 as the provided ProductPriceSeatBasedCreate
+func (t *ProductUpdatePrices1) FromProductPriceSeatBasedCreate(v ProductPriceSeatBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceSeatBasedCreate performs a merge with any union data inside the ProductUpdatePrices1, using the provided ProductPriceSeatBasedCreate
+func (t *ProductUpdatePrices1) MergeProductPriceSeatBasedCreate(v ProductPriceSeatBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"seat_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceUnitBasedCreate returns the union data inside the ProductUpdatePrices1 as a ProductPriceUnitBasedCreate
+func (t ProductUpdatePrices1) AsProductPriceUnitBasedCreate() (ProductPriceUnitBasedCreate, error) {
+	var body ProductPriceUnitBasedCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceUnitBasedCreate overwrites any union data inside the ProductUpdatePrices1 as the provided ProductPriceUnitBasedCreate
+func (t *ProductUpdatePrices1) FromProductPriceUnitBasedCreate(v ProductPriceUnitBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceUnitBasedCreate performs a merge with any union data inside the ProductUpdatePrices1, using the provided ProductPriceUnitBasedCreate
+func (t *ProductUpdatePrices1) MergeProductPriceUnitBasedCreate(v ProductPriceUnitBasedCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"unit_based"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredUnitCreate returns the union data inside the ProductUpdatePrices1 as a ProductPriceMeteredUnitCreate
+func (t ProductUpdatePrices1) AsProductPriceMeteredUnitCreate() (ProductPriceMeteredUnitCreate, error) {
+	var body ProductPriceMeteredUnitCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredUnitCreate overwrites any union data inside the ProductUpdatePrices1 as the provided ProductPriceMeteredUnitCreate
+func (t *ProductUpdatePrices1) FromProductPriceMeteredUnitCreate(v ProductPriceMeteredUnitCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredUnitCreate performs a merge with any union data inside the ProductUpdatePrices1, using the provided ProductPriceMeteredUnitCreate
+func (t *ProductUpdatePrices1) MergeProductPriceMeteredUnitCreate(v ProductPriceMeteredUnitCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_unit"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductPriceMeteredTiersCreate returns the union data inside the ProductUpdatePrices1 as a ProductPriceMeteredTiersCreate
+func (t ProductUpdatePrices1) AsProductPriceMeteredTiersCreate() (ProductPriceMeteredTiersCreate, error) {
+	var body ProductPriceMeteredTiersCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductPriceMeteredTiersCreate overwrites any union data inside the ProductUpdatePrices1 as the provided ProductPriceMeteredTiersCreate
+func (t *ProductUpdatePrices1) FromProductPriceMeteredTiersCreate(v ProductPriceMeteredTiersCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	t.union = b
+	return err
+}
+
+// MergeProductPriceMeteredTiersCreate performs a merge with any union data inside the ProductUpdatePrices1, using the provided ProductPriceMeteredTiersCreate
+func (t *ProductUpdatePrices1) MergeProductPriceMeteredTiersCreate(v ProductPriceMeteredTiersCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"amount_type":"metered_tiers"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ProductUpdatePrices1) Discriminator() (string, error) {
+	var discriminator struct {
+		Discriminator string `json:"amount_type"`
+	}
+	err := json.Unmarshal(t.union, &discriminator)
+	return discriminator.Discriminator, err
+}
+
+func (t ProductUpdatePrices1) ValueByDiscriminator() (interface{}, error) {
+	discriminator, err := t.Discriminator()
+	if err != nil {
+		return nil, err
+	}
+	switch discriminator {
+	case "custom":
+		return t.AsProductPriceCustomCreate()
+	case "fixed":
+		return t.AsProductPriceFixedCreate()
+	case "metered_tiers":
+		return t.AsProductPriceMeteredTiersCreate()
+	case "metered_unit":
+		return t.AsProductPriceMeteredUnitCreate()
+	case "seat_based":
+		return t.AsProductPriceSeatBasedCreate()
+	case "unit_based":
+		return t.AsProductPriceUnitBasedCreate()
+	default:
+		return nil, errors.New("unknown discriminator value: " + discriminator)
+	}
+}
+
+func (t ProductUpdatePrices1) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ProductUpdatePrices1) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsExistingProductPrice returns the union data inside the ProductUpdate_Prices_Item as a ExistingProductPrice
+func (t ProductUpdate_Prices_Item) AsExistingProductPrice() (ExistingProductPrice, error) {
+	var body ExistingProductPrice
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromExistingProductPrice overwrites any union data inside the ProductUpdate_Prices_Item as the provided ExistingProductPrice
+func (t *ProductUpdate_Prices_Item) FromExistingProductPrice(v ExistingProductPrice) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeExistingProductPrice performs a merge with any union data inside the ProductUpdate_Prices_Item, using the provided ExistingProductPrice
+func (t *ProductUpdate_Prices_Item) MergeExistingProductPrice(v ExistingProductPrice) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProductUpdatePrices1 returns the union data inside the ProductUpdate_Prices_Item as a ProductUpdatePrices1
+func (t ProductUpdate_Prices_Item) AsProductUpdatePrices1() (ProductUpdatePrices1, error) {
+	var body ProductUpdatePrices1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProductUpdatePrices1 overwrites any union data inside the ProductUpdate_Prices_Item as the provided ProductUpdatePrices1
+func (t *ProductUpdate_Prices_Item) FromProductUpdatePrices1(v ProductUpdatePrices1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProductUpdatePrices1 performs a merge with any union data inside the ProductUpdate_Prices_Item, using the provided ProductUpdatePrices1
+func (t *ProductUpdate_Prices_Item) MergeProductUpdatePrices1(v ProductUpdatePrices1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t ProductUpdate_Prices_Item) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
@@ -256,32 +3722,6 @@ func (t *Subscription_CustomFieldData_AdditionalProperties) UnmarshalJSON(b []by
 	return err
 }
 
-// AsLegacyRecurringProductPrice returns the union data inside the Subscription_Prices_Item as a LegacyRecurringProductPrice
-func (t Subscription_Prices_Item) AsLegacyRecurringProductPrice() (LegacyRecurringProductPrice, error) {
-	var body LegacyRecurringProductPrice
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromLegacyRecurringProductPrice overwrites any union data inside the Subscription_Prices_Item as the provided LegacyRecurringProductPrice
-func (t *Subscription_Prices_Item) FromLegacyRecurringProductPrice(v LegacyRecurringProductPrice) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergeLegacyRecurringProductPrice performs a merge with any union data inside the Subscription_Prices_Item, using the provided LegacyRecurringProductPrice
-func (t *Subscription_Prices_Item) MergeLegacyRecurringProductPrice(v LegacyRecurringProductPrice) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
 // AsProductPrice returns the union data inside the Subscription_Prices_Item as a ProductPrice
 func (t Subscription_Prices_Item) AsProductPrice() (ProductPrice, error) {
 	var body ProductPrice
@@ -428,6 +3868,120 @@ func (t SubscriptionCreateCustomer_Metadata_AdditionalProperties) MarshalJSON() 
 }
 
 func (t *SubscriptionCreateCustomer_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSubscriptionCreateExternalMetadata0 returns the union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as a SubscriptionCreateExternalMetadata0
+func (t SubscriptionCreateExternal_Metadata_AdditionalProperties) AsSubscriptionCreateExternalMetadata0() (SubscriptionCreateExternalMetadata0, error) {
+	var body SubscriptionCreateExternalMetadata0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionCreateExternalMetadata0 overwrites any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as the provided SubscriptionCreateExternalMetadata0
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) FromSubscriptionCreateExternalMetadata0(v SubscriptionCreateExternalMetadata0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionCreateExternalMetadata0 performs a merge with any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties, using the provided SubscriptionCreateExternalMetadata0
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) MergeSubscriptionCreateExternalMetadata0(v SubscriptionCreateExternalMetadata0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionCreateExternalMetadata1 returns the union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as a SubscriptionCreateExternalMetadata1
+func (t SubscriptionCreateExternal_Metadata_AdditionalProperties) AsSubscriptionCreateExternalMetadata1() (SubscriptionCreateExternalMetadata1, error) {
+	var body SubscriptionCreateExternalMetadata1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionCreateExternalMetadata1 overwrites any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as the provided SubscriptionCreateExternalMetadata1
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) FromSubscriptionCreateExternalMetadata1(v SubscriptionCreateExternalMetadata1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionCreateExternalMetadata1 performs a merge with any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties, using the provided SubscriptionCreateExternalMetadata1
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) MergeSubscriptionCreateExternalMetadata1(v SubscriptionCreateExternalMetadata1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionCreateExternalMetadata2 returns the union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as a SubscriptionCreateExternalMetadata2
+func (t SubscriptionCreateExternal_Metadata_AdditionalProperties) AsSubscriptionCreateExternalMetadata2() (SubscriptionCreateExternalMetadata2, error) {
+	var body SubscriptionCreateExternalMetadata2
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionCreateExternalMetadata2 overwrites any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as the provided SubscriptionCreateExternalMetadata2
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) FromSubscriptionCreateExternalMetadata2(v SubscriptionCreateExternalMetadata2) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionCreateExternalMetadata2 performs a merge with any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties, using the provided SubscriptionCreateExternalMetadata2
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) MergeSubscriptionCreateExternalMetadata2(v SubscriptionCreateExternalMetadata2) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionCreateExternalMetadata3 returns the union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as a SubscriptionCreateExternalMetadata3
+func (t SubscriptionCreateExternal_Metadata_AdditionalProperties) AsSubscriptionCreateExternalMetadata3() (SubscriptionCreateExternalMetadata3, error) {
+	var body SubscriptionCreateExternalMetadata3
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionCreateExternalMetadata3 overwrites any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties as the provided SubscriptionCreateExternalMetadata3
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) FromSubscriptionCreateExternalMetadata3(v SubscriptionCreateExternalMetadata3) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionCreateExternalMetadata3 performs a merge with any union data inside the SubscriptionCreateExternal_Metadata_AdditionalProperties, using the provided SubscriptionCreateExternalMetadata3
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) MergeSubscriptionCreateExternalMetadata3(v SubscriptionCreateExternalMetadata3) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t SubscriptionCreateExternal_Metadata_AdditionalProperties) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *SubscriptionCreateExternal_Metadata_AdditionalProperties) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -904,6 +4458,254 @@ func (t *SubscriptionUpdateBase_Metadata_AdditionalProperties) UnmarshalJSON(b [
 	return err
 }
 
+// AsSubscriptionProrationBehavior returns the union data inside the SubscriptionUpdateBase_ProrationBehavior as a SubscriptionProrationBehavior
+func (t SubscriptionUpdateBase_ProrationBehavior) AsSubscriptionProrationBehavior() (SubscriptionProrationBehavior, error) {
+	var body SubscriptionProrationBehavior
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionProrationBehavior overwrites any union data inside the SubscriptionUpdateBase_ProrationBehavior as the provided SubscriptionProrationBehavior
+func (t *SubscriptionUpdateBase_ProrationBehavior) FromSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionProrationBehavior performs a merge with any union data inside the SubscriptionUpdateBase_ProrationBehavior, using the provided SubscriptionProrationBehavior
+func (t *SubscriptionUpdateBase_ProrationBehavior) MergeSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionUpdateBaseProrationBehavior1 returns the union data inside the SubscriptionUpdateBase_ProrationBehavior as a SubscriptionUpdateBaseProrationBehavior1
+func (t SubscriptionUpdateBase_ProrationBehavior) AsSubscriptionUpdateBaseProrationBehavior1() (SubscriptionUpdateBaseProrationBehavior1, error) {
+	var body SubscriptionUpdateBaseProrationBehavior1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionUpdateBaseProrationBehavior1 overwrites any union data inside the SubscriptionUpdateBase_ProrationBehavior as the provided SubscriptionUpdateBaseProrationBehavior1
+func (t *SubscriptionUpdateBase_ProrationBehavior) FromSubscriptionUpdateBaseProrationBehavior1(v SubscriptionUpdateBaseProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionUpdateBaseProrationBehavior1 performs a merge with any union data inside the SubscriptionUpdateBase_ProrationBehavior, using the provided SubscriptionUpdateBaseProrationBehavior1
+func (t *SubscriptionUpdateBase_ProrationBehavior) MergeSubscriptionUpdateBaseProrationBehavior1(v SubscriptionUpdateBaseProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t SubscriptionUpdateBase_ProrationBehavior) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *SubscriptionUpdateBase_ProrationBehavior) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSubscriptionUpdateBaseTrialEnd0 returns the union data inside the SubscriptionUpdateBase_TrialEnd as a SubscriptionUpdateBaseTrialEnd0
+func (t SubscriptionUpdateBase_TrialEnd) AsSubscriptionUpdateBaseTrialEnd0() (SubscriptionUpdateBaseTrialEnd0, error) {
+	var body SubscriptionUpdateBaseTrialEnd0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionUpdateBaseTrialEnd0 overwrites any union data inside the SubscriptionUpdateBase_TrialEnd as the provided SubscriptionUpdateBaseTrialEnd0
+func (t *SubscriptionUpdateBase_TrialEnd) FromSubscriptionUpdateBaseTrialEnd0(v SubscriptionUpdateBaseTrialEnd0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionUpdateBaseTrialEnd0 performs a merge with any union data inside the SubscriptionUpdateBase_TrialEnd, using the provided SubscriptionUpdateBaseTrialEnd0
+func (t *SubscriptionUpdateBase_TrialEnd) MergeSubscriptionUpdateBaseTrialEnd0(v SubscriptionUpdateBaseTrialEnd0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionUpdateBaseTrialEnd1 returns the union data inside the SubscriptionUpdateBase_TrialEnd as a SubscriptionUpdateBaseTrialEnd1
+func (t SubscriptionUpdateBase_TrialEnd) AsSubscriptionUpdateBaseTrialEnd1() (SubscriptionUpdateBaseTrialEnd1, error) {
+	var body SubscriptionUpdateBaseTrialEnd1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionUpdateBaseTrialEnd1 overwrites any union data inside the SubscriptionUpdateBase_TrialEnd as the provided SubscriptionUpdateBaseTrialEnd1
+func (t *SubscriptionUpdateBase_TrialEnd) FromSubscriptionUpdateBaseTrialEnd1(v SubscriptionUpdateBaseTrialEnd1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionUpdateBaseTrialEnd1 performs a merge with any union data inside the SubscriptionUpdateBase_TrialEnd, using the provided SubscriptionUpdateBaseTrialEnd1
+func (t *SubscriptionUpdateBase_TrialEnd) MergeSubscriptionUpdateBaseTrialEnd1(v SubscriptionUpdateBaseTrialEnd1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t SubscriptionUpdateBase_TrialEnd) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *SubscriptionUpdateBase_TrialEnd) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSubscriptionProrationBehavior returns the union data inside the SubscriptionUpdateSeats_ProrationBehavior as a SubscriptionProrationBehavior
+func (t SubscriptionUpdateSeats_ProrationBehavior) AsSubscriptionProrationBehavior() (SubscriptionProrationBehavior, error) {
+	var body SubscriptionProrationBehavior
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionProrationBehavior overwrites any union data inside the SubscriptionUpdateSeats_ProrationBehavior as the provided SubscriptionProrationBehavior
+func (t *SubscriptionUpdateSeats_ProrationBehavior) FromSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionProrationBehavior performs a merge with any union data inside the SubscriptionUpdateSeats_ProrationBehavior, using the provided SubscriptionProrationBehavior
+func (t *SubscriptionUpdateSeats_ProrationBehavior) MergeSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionUpdateSeatsProrationBehavior1 returns the union data inside the SubscriptionUpdateSeats_ProrationBehavior as a SubscriptionUpdateSeatsProrationBehavior1
+func (t SubscriptionUpdateSeats_ProrationBehavior) AsSubscriptionUpdateSeatsProrationBehavior1() (SubscriptionUpdateSeatsProrationBehavior1, error) {
+	var body SubscriptionUpdateSeatsProrationBehavior1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionUpdateSeatsProrationBehavior1 overwrites any union data inside the SubscriptionUpdateSeats_ProrationBehavior as the provided SubscriptionUpdateSeatsProrationBehavior1
+func (t *SubscriptionUpdateSeats_ProrationBehavior) FromSubscriptionUpdateSeatsProrationBehavior1(v SubscriptionUpdateSeatsProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionUpdateSeatsProrationBehavior1 performs a merge with any union data inside the SubscriptionUpdateSeats_ProrationBehavior, using the provided SubscriptionUpdateSeatsProrationBehavior1
+func (t *SubscriptionUpdateSeats_ProrationBehavior) MergeSubscriptionUpdateSeatsProrationBehavior1(v SubscriptionUpdateSeatsProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t SubscriptionUpdateSeats_ProrationBehavior) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *SubscriptionUpdateSeats_ProrationBehavior) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSubscriptionProrationBehavior returns the union data inside the SubscriptionUpdateUnits_ProrationBehavior as a SubscriptionProrationBehavior
+func (t SubscriptionUpdateUnits_ProrationBehavior) AsSubscriptionProrationBehavior() (SubscriptionProrationBehavior, error) {
+	var body SubscriptionProrationBehavior
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionProrationBehavior overwrites any union data inside the SubscriptionUpdateUnits_ProrationBehavior as the provided SubscriptionProrationBehavior
+func (t *SubscriptionUpdateUnits_ProrationBehavior) FromSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionProrationBehavior performs a merge with any union data inside the SubscriptionUpdateUnits_ProrationBehavior, using the provided SubscriptionProrationBehavior
+func (t *SubscriptionUpdateUnits_ProrationBehavior) MergeSubscriptionProrationBehavior(v SubscriptionProrationBehavior) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSubscriptionUpdateUnitsProrationBehavior1 returns the union data inside the SubscriptionUpdateUnits_ProrationBehavior as a SubscriptionUpdateUnitsProrationBehavior1
+func (t SubscriptionUpdateUnits_ProrationBehavior) AsSubscriptionUpdateUnitsProrationBehavior1() (SubscriptionUpdateUnitsProrationBehavior1, error) {
+	var body SubscriptionUpdateUnitsProrationBehavior1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionUpdateUnitsProrationBehavior1 overwrites any union data inside the SubscriptionUpdateUnits_ProrationBehavior as the provided SubscriptionUpdateUnitsProrationBehavior1
+func (t *SubscriptionUpdateUnits_ProrationBehavior) FromSubscriptionUpdateUnitsProrationBehavior1(v SubscriptionUpdateUnitsProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionUpdateUnitsProrationBehavior1 performs a merge with any union data inside the SubscriptionUpdateUnits_ProrationBehavior, using the provided SubscriptionUpdateUnitsProrationBehavior1
+func (t *SubscriptionUpdateUnits_ProrationBehavior) MergeSubscriptionUpdateUnitsProrationBehavior1(v SubscriptionUpdateUnitsProrationBehavior1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t SubscriptionUpdateUnits_ProrationBehavior) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *SubscriptionUpdateUnits_ProrationBehavior) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsMeterCreditEvent returns the union data inside the SystemEvent as a MeterCreditEvent
 func (t SystemEvent) AsMeterCreditEvent() (MeterCreditEvent, error) {
 	var body MeterCreditEvent
@@ -1099,6 +4901,108 @@ func (t *SystemEvent) MergeBenefitRevokedEvent(v BenefitRevokedEvent) error {
 		return err
 	}
 	b, err = runtime.JSONMerge(b, []byte(`{"name":"benefit.revoked"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitManuallyGrantedEvent returns the union data inside the SystemEvent as a BenefitManuallyGrantedEvent
+func (t SystemEvent) AsBenefitManuallyGrantedEvent() (BenefitManuallyGrantedEvent, error) {
+	var body BenefitManuallyGrantedEvent
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitManuallyGrantedEvent overwrites any union data inside the SystemEvent as the provided BenefitManuallyGrantedEvent
+func (t *SystemEvent) FromBenefitManuallyGrantedEvent(v BenefitManuallyGrantedEvent) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"name":"benefit.manually_granted"}`))
+	t.union = b
+	return err
+}
+
+// MergeBenefitManuallyGrantedEvent performs a merge with any union data inside the SystemEvent, using the provided BenefitManuallyGrantedEvent
+func (t *SystemEvent) MergeBenefitManuallyGrantedEvent(v BenefitManuallyGrantedEvent) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"name":"benefit.manually_granted"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitManuallyRevokedEvent returns the union data inside the SystemEvent as a BenefitManuallyRevokedEvent
+func (t SystemEvent) AsBenefitManuallyRevokedEvent() (BenefitManuallyRevokedEvent, error) {
+	var body BenefitManuallyRevokedEvent
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitManuallyRevokedEvent overwrites any union data inside the SystemEvent as the provided BenefitManuallyRevokedEvent
+func (t *SystemEvent) FromBenefitManuallyRevokedEvent(v BenefitManuallyRevokedEvent) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"name":"benefit.manually_revoked"}`))
+	t.union = b
+	return err
+}
+
+// MergeBenefitManuallyRevokedEvent performs a merge with any union data inside the SystemEvent, using the provided BenefitManuallyRevokedEvent
+func (t *SystemEvent) MergeBenefitManuallyRevokedEvent(v BenefitManuallyRevokedEvent) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"name":"benefit.manually_revoked"}`))
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitUnrevokedEvent returns the union data inside the SystemEvent as a BenefitUnrevokedEvent
+func (t SystemEvent) AsBenefitUnrevokedEvent() (BenefitUnrevokedEvent, error) {
+	var body BenefitUnrevokedEvent
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitUnrevokedEvent overwrites any union data inside the SystemEvent as the provided BenefitUnrevokedEvent
+func (t *SystemEvent) FromBenefitUnrevokedEvent(v BenefitUnrevokedEvent) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"name":"benefit.unrevoked"}`))
+	t.union = b
+	return err
+}
+
+// MergeBenefitUnrevokedEvent performs a merge with any union data inside the SystemEvent, using the provided BenefitUnrevokedEvent
+func (t *SystemEvent) MergeBenefitUnrevokedEvent(v BenefitUnrevokedEvent) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+	b, err = runtime.JSONMerge(b, []byte(`{"name":"benefit.unrevoked"}`))
 	if err != nil {
 		return err
 	}
@@ -2192,8 +6096,14 @@ func (t SystemEvent) ValueByDiscriminator() (interface{}, error) {
 		return t.AsBenefitCycledEvent()
 	case "benefit.granted":
 		return t.AsBenefitGrantedEvent()
+	case "benefit.manually_granted":
+		return t.AsBenefitManuallyGrantedEvent()
+	case "benefit.manually_revoked":
+		return t.AsBenefitManuallyRevokedEvent()
 	case "benefit.revoked":
 		return t.AsBenefitRevokedEvent()
+	case "benefit.unrevoked":
+		return t.AsBenefitUnrevokedEvent()
 	case "benefit.updated":
 		return t.AsBenefitUpdatedEvent()
 	case "checkout.created":
@@ -2327,6 +6237,68 @@ func (t *TierInput_UnitAmount) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsUCPCardInstrument returns the union data inside the UCPPaymentHandler_AvailableInstruments_Item as a UCPCardInstrument
+func (t UCPPaymentHandler_AvailableInstruments_Item) AsUCPCardInstrument() (UCPCardInstrument, error) {
+	var body UCPCardInstrument
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUCPCardInstrument overwrites any union data inside the UCPPaymentHandler_AvailableInstruments_Item as the provided UCPCardInstrument
+func (t *UCPPaymentHandler_AvailableInstruments_Item) FromUCPCardInstrument(v UCPCardInstrument) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUCPCardInstrument performs a merge with any union data inside the UCPPaymentHandler_AvailableInstruments_Item, using the provided UCPCardInstrument
+func (t *UCPPaymentHandler_AvailableInstruments_Item) MergeUCPCardInstrument(v UCPCardInstrument) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUCPLinkInstrument returns the union data inside the UCPPaymentHandler_AvailableInstruments_Item as a UCPLinkInstrument
+func (t UCPPaymentHandler_AvailableInstruments_Item) AsUCPLinkInstrument() (UCPLinkInstrument, error) {
+	var body UCPLinkInstrument
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUCPLinkInstrument overwrites any union data inside the UCPPaymentHandler_AvailableInstruments_Item as the provided UCPLinkInstrument
+func (t *UCPPaymentHandler_AvailableInstruments_Item) FromUCPLinkInstrument(v UCPLinkInstrument) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUCPLinkInstrument performs a merge with any union data inside the UCPPaymentHandler_AvailableInstruments_Item, using the provided UCPLinkInstrument
+func (t *UCPPaymentHandler_AvailableInstruments_Item) MergeUCPLinkInstrument(v UCPLinkInstrument) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UCPPaymentHandler_AvailableInstruments_Item) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *UCPPaymentHandler_AvailableInstruments_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsValidationErrorLoc0 returns the union data inside the ValidationError_Loc_Item as a ValidationErrorLoc0
 func (t ValidationError_Loc_Item) AsValidationErrorLoc0() (ValidationErrorLoc0, error) {
 	var body ValidationErrorLoc0
@@ -2385,6 +6357,68 @@ func (t ValidationError_Loc_Item) MarshalJSON() ([]byte, error) {
 }
 
 func (t *ValidationError_Loc_Item) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsBenefitGrantCreate returns the union data inside the BenefitGrantsCreateJSONBody as a BenefitGrantCreate
+func (t BenefitGrantsCreateJSONBody) AsBenefitGrantCreate() (BenefitGrantCreate, error) {
+	var body BenefitGrantCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitGrantCreate overwrites any union data inside the BenefitGrantsCreateJSONBody as the provided BenefitGrantCreate
+func (t *BenefitGrantsCreateJSONBody) FromBenefitGrantCreate(v BenefitGrantCreate) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBenefitGrantCreate performs a merge with any union data inside the BenefitGrantsCreateJSONBody, using the provided BenefitGrantCreate
+func (t *BenefitGrantsCreateJSONBody) MergeBenefitGrantCreate(v BenefitGrantCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBenefitGrantCreateExternal returns the union data inside the BenefitGrantsCreateJSONBody as a BenefitGrantCreateExternal
+func (t BenefitGrantsCreateJSONBody) AsBenefitGrantCreateExternal() (BenefitGrantCreateExternal, error) {
+	var body BenefitGrantCreateExternal
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBenefitGrantCreateExternal overwrites any union data inside the BenefitGrantsCreateJSONBody as the provided BenefitGrantCreateExternal
+func (t *BenefitGrantsCreateJSONBody) FromBenefitGrantCreateExternal(v BenefitGrantCreateExternal) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBenefitGrantCreateExternal performs a merge with any union data inside the BenefitGrantsCreateJSONBody, using the provided BenefitGrantCreateExternal
+func (t *BenefitGrantsCreateJSONBody) MergeBenefitGrantCreateExternal(v BenefitGrantCreateExternal) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t BenefitGrantsCreateJSONBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *BenefitGrantsCreateJSONBody) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -2603,6 +6637,316 @@ func (t BenefitsUpdateJSONBody) MarshalJSON() ([]byte, error) {
 }
 
 func (t *BenefitsUpdateJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCustomerMeterCreditsIDCreate returns the union data inside the CustomerMetersCreditsJSONBody as a CustomerMeterCreditsIDCreate
+func (t CustomerMetersCreditsJSONBody) AsCustomerMeterCreditsIDCreate() (CustomerMeterCreditsIDCreate, error) {
+	var body CustomerMeterCreditsIDCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerMeterCreditsIDCreate overwrites any union data inside the CustomerMetersCreditsJSONBody as the provided CustomerMeterCreditsIDCreate
+func (t *CustomerMetersCreditsJSONBody) FromCustomerMeterCreditsIDCreate(v CustomerMeterCreditsIDCreate) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerMeterCreditsIDCreate performs a merge with any union data inside the CustomerMetersCreditsJSONBody, using the provided CustomerMeterCreditsIDCreate
+func (t *CustomerMetersCreditsJSONBody) MergeCustomerMeterCreditsIDCreate(v CustomerMeterCreditsIDCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCustomerMeterCreditsExternalIDCreate returns the union data inside the CustomerMetersCreditsJSONBody as a CustomerMeterCreditsExternalIDCreate
+func (t CustomerMetersCreditsJSONBody) AsCustomerMeterCreditsExternalIDCreate() (CustomerMeterCreditsExternalIDCreate, error) {
+	var body CustomerMeterCreditsExternalIDCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerMeterCreditsExternalIDCreate overwrites any union data inside the CustomerMetersCreditsJSONBody as the provided CustomerMeterCreditsExternalIDCreate
+func (t *CustomerMetersCreditsJSONBody) FromCustomerMeterCreditsExternalIDCreate(v CustomerMeterCreditsExternalIDCreate) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerMeterCreditsExternalIDCreate performs a merge with any union data inside the CustomerMetersCreditsJSONBody, using the provided CustomerMeterCreditsExternalIDCreate
+func (t *CustomerMetersCreditsJSONBody) MergeCustomerMeterCreditsExternalIDCreate(v CustomerMeterCreditsExternalIDCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CustomerMetersCreditsJSONBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CustomerMetersCreditsJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCustomerMeterCreditExternalIDConflict returns the union data inside the CustomerMetersCredits409JSONResponseBody as a CustomerMeterCreditExternalIDConflict
+func (t CustomerMetersCredits409JSONResponseBody) AsCustomerMeterCreditExternalIDConflict() (CustomerMeterCreditExternalIDConflict, error) {
+	var body CustomerMeterCreditExternalIDConflict
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerMeterCreditExternalIDConflict overwrites any union data inside the CustomerMetersCredits409JSONResponseBody as the provided CustomerMeterCreditExternalIDConflict
+func (t *CustomerMetersCredits409JSONResponseBody) FromCustomerMeterCreditExternalIDConflict(v CustomerMeterCreditExternalIDConflict) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerMeterCreditExternalIDConflict performs a merge with any union data inside the CustomerMetersCredits409JSONResponseBody, using the provided CustomerMeterCreditExternalIDConflict
+func (t *CustomerMetersCredits409JSONResponseBody) MergeCustomerMeterCreditExternalIDConflict(v CustomerMeterCreditExternalIDConflict) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAmbiguousExternalCustomerID returns the union data inside the CustomerMetersCredits409JSONResponseBody as a AmbiguousExternalCustomerID
+func (t CustomerMetersCredits409JSONResponseBody) AsAmbiguousExternalCustomerID() (AmbiguousExternalCustomerID, error) {
+	var body AmbiguousExternalCustomerID
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAmbiguousExternalCustomerID overwrites any union data inside the CustomerMetersCredits409JSONResponseBody as the provided AmbiguousExternalCustomerID
+func (t *CustomerMetersCredits409JSONResponseBody) FromAmbiguousExternalCustomerID(v AmbiguousExternalCustomerID) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAmbiguousExternalCustomerID performs a merge with any union data inside the CustomerMetersCredits409JSONResponseBody, using the provided AmbiguousExternalCustomerID
+func (t *CustomerMetersCredits409JSONResponseBody) MergeAmbiguousExternalCustomerID(v AmbiguousExternalCustomerID) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CustomerMetersCredits409JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CustomerMetersCredits409JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCustomerOrder returns the union data inside the CustomerPortalOrdersGet200JSONResponseBody as a CustomerOrder
+func (t CustomerPortalOrdersGet200JSONResponseBody) AsCustomerOrder() (CustomerOrder, error) {
+	var body CustomerOrder
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerOrder overwrites any union data inside the CustomerPortalOrdersGet200JSONResponseBody as the provided CustomerOrder
+func (t *CustomerPortalOrdersGet200JSONResponseBody) FromCustomerOrder(v CustomerOrder) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerOrder performs a merge with any union data inside the CustomerPortalOrdersGet200JSONResponseBody, using the provided CustomerOrder
+func (t *CustomerPortalOrdersGet200JSONResponseBody) MergeCustomerOrder(v CustomerOrder) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPaymentRecoveryOrder returns the union data inside the CustomerPortalOrdersGet200JSONResponseBody as a PaymentRecoveryOrder
+func (t CustomerPortalOrdersGet200JSONResponseBody) AsPaymentRecoveryOrder() (PaymentRecoveryOrder, error) {
+	var body PaymentRecoveryOrder
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPaymentRecoveryOrder overwrites any union data inside the CustomerPortalOrdersGet200JSONResponseBody as the provided PaymentRecoveryOrder
+func (t *CustomerPortalOrdersGet200JSONResponseBody) FromPaymentRecoveryOrder(v PaymentRecoveryOrder) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePaymentRecoveryOrder performs a merge with any union data inside the CustomerPortalOrdersGet200JSONResponseBody, using the provided PaymentRecoveryOrder
+func (t *CustomerPortalOrdersGet200JSONResponseBody) MergePaymentRecoveryOrder(v PaymentRecoveryOrder) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CustomerPortalOrdersGet200JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CustomerPortalOrdersGet200JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCustomerOrder returns the union data inside the CustomerPortalOrdersPay202JSONResponseBody as a CustomerOrder
+func (t CustomerPortalOrdersPay202JSONResponseBody) AsCustomerOrder() (CustomerOrder, error) {
+	var body CustomerOrder
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCustomerOrder overwrites any union data inside the CustomerPortalOrdersPay202JSONResponseBody as the provided CustomerOrder
+func (t *CustomerPortalOrdersPay202JSONResponseBody) FromCustomerOrder(v CustomerOrder) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCustomerOrder performs a merge with any union data inside the CustomerPortalOrdersPay202JSONResponseBody, using the provided CustomerOrder
+func (t *CustomerPortalOrdersPay202JSONResponseBody) MergeCustomerOrder(v CustomerOrder) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPaymentRecoveryOrder returns the union data inside the CustomerPortalOrdersPay202JSONResponseBody as a PaymentRecoveryOrder
+func (t CustomerPortalOrdersPay202JSONResponseBody) AsPaymentRecoveryOrder() (PaymentRecoveryOrder, error) {
+	var body PaymentRecoveryOrder
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPaymentRecoveryOrder overwrites any union data inside the CustomerPortalOrdersPay202JSONResponseBody as the provided PaymentRecoveryOrder
+func (t *CustomerPortalOrdersPay202JSONResponseBody) FromPaymentRecoveryOrder(v PaymentRecoveryOrder) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePaymentRecoveryOrder performs a merge with any union data inside the CustomerPortalOrdersPay202JSONResponseBody, using the provided PaymentRecoveryOrder
+func (t *CustomerPortalOrdersPay202JSONResponseBody) MergePaymentRecoveryOrder(v PaymentRecoveryOrder) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CustomerPortalOrdersPay202JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CustomerPortalOrdersPay202JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsOrderNotEligibleForRetry returns the union data inside the CustomerPortalOrdersPay409JSONResponseBody as a OrderNotEligibleForRetry
+func (t CustomerPortalOrdersPay409JSONResponseBody) AsOrderNotEligibleForRetry() (OrderNotEligibleForRetry, error) {
+	var body OrderNotEligibleForRetry
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderNotEligibleForRetry overwrites any union data inside the CustomerPortalOrdersPay409JSONResponseBody as the provided OrderNotEligibleForRetry
+func (t *CustomerPortalOrdersPay409JSONResponseBody) FromOrderNotEligibleForRetry(v OrderNotEligibleForRetry) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderNotEligibleForRetry performs a merge with any union data inside the CustomerPortalOrdersPay409JSONResponseBody, using the provided OrderNotEligibleForRetry
+func (t *CustomerPortalOrdersPay409JSONResponseBody) MergeOrderNotEligibleForRetry(v OrderNotEligibleForRetry) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPaymentAlreadyInProgress returns the union data inside the CustomerPortalOrdersPay409JSONResponseBody as a PaymentAlreadyInProgress
+func (t CustomerPortalOrdersPay409JSONResponseBody) AsPaymentAlreadyInProgress() (PaymentAlreadyInProgress, error) {
+	var body PaymentAlreadyInProgress
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPaymentAlreadyInProgress overwrites any union data inside the CustomerPortalOrdersPay409JSONResponseBody as the provided PaymentAlreadyInProgress
+func (t *CustomerPortalOrdersPay409JSONResponseBody) FromPaymentAlreadyInProgress(v PaymentAlreadyInProgress) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePaymentAlreadyInProgress performs a merge with any union data inside the CustomerPortalOrdersPay409JSONResponseBody, using the provided PaymentAlreadyInProgress
+func (t *CustomerPortalOrdersPay409JSONResponseBody) MergePaymentAlreadyInProgress(v PaymentAlreadyInProgress) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CustomerPortalOrdersPay409JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CustomerPortalOrdersPay409JSONResponseBody) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -3184,6 +7528,120 @@ func (t *Oauth2Userinfo200JSONResponseBody) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsOrderCreate returns the union data inside the OrdersCreateJSONBody as a OrderCreate
+func (t OrdersCreateJSONBody) AsOrderCreate() (OrderCreate, error) {
+	var body OrderCreate
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreate overwrites any union data inside the OrdersCreateJSONBody as the provided OrderCreate
+func (t *OrdersCreateJSONBody) FromOrderCreate(v OrderCreate) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreate performs a merge with any union data inside the OrdersCreateJSONBody, using the provided OrderCreate
+func (t *OrdersCreateJSONBody) MergeOrderCreate(v OrderCreate) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalCustomer returns the union data inside the OrdersCreateJSONBody as a OrderCreateExternalCustomer
+func (t OrdersCreateJSONBody) AsOrderCreateExternalCustomer() (OrderCreateExternalCustomer, error) {
+	var body OrderCreateExternalCustomer
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalCustomer overwrites any union data inside the OrdersCreateJSONBody as the provided OrderCreateExternalCustomer
+func (t *OrdersCreateJSONBody) FromOrderCreateExternalCustomer(v OrderCreateExternalCustomer) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalCustomer performs a merge with any union data inside the OrdersCreateJSONBody, using the provided OrderCreateExternalCustomer
+func (t *OrdersCreateJSONBody) MergeOrderCreateExternalCustomer(v OrderCreateExternalCustomer) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternalProduct returns the union data inside the OrdersCreateJSONBody as a OrderCreateExternalProduct
+func (t OrdersCreateJSONBody) AsOrderCreateExternalProduct() (OrderCreateExternalProduct, error) {
+	var body OrderCreateExternalProduct
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternalProduct overwrites any union data inside the OrdersCreateJSONBody as the provided OrderCreateExternalProduct
+func (t *OrdersCreateJSONBody) FromOrderCreateExternalProduct(v OrderCreateExternalProduct) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternalProduct performs a merge with any union data inside the OrdersCreateJSONBody, using the provided OrderCreateExternalProduct
+func (t *OrdersCreateJSONBody) MergeOrderCreateExternalProduct(v OrderCreateExternalProduct) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsOrderCreateExternal returns the union data inside the OrdersCreateJSONBody as a OrderCreateExternal
+func (t OrdersCreateJSONBody) AsOrderCreateExternal() (OrderCreateExternal, error) {
+	var body OrderCreateExternal
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromOrderCreateExternal overwrites any union data inside the OrdersCreateJSONBody as the provided OrderCreateExternal
+func (t *OrdersCreateJSONBody) FromOrderCreateExternal(v OrderCreateExternal) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeOrderCreateExternal performs a merge with any union data inside the OrdersCreateJSONBody, using the provided OrderCreateExternal
+func (t *OrdersCreateJSONBody) MergeOrderCreateExternal(v OrderCreateExternal) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrdersCreateJSONBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrdersCreateJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsPaymentFailed returns the union data inside the OrdersFinalize402JSONResponseBody as a PaymentFailed
 func (t OrdersFinalize402JSONResponseBody) AsPaymentFailed() (PaymentFailed, error) {
 	var body PaymentFailed
@@ -3308,6 +7766,156 @@ func (t *OrdersFinalize403JSONResponseBody) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsNotPermitted returns the union data inside the OrganizationsUpdateExternal403JSONResponseBody as a NotPermitted
+func (t OrganizationsUpdateExternal403JSONResponseBody) AsNotPermitted() (NotPermitted, error) {
+	var body NotPermitted
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNotPermitted overwrites any union data inside the OrganizationsUpdateExternal403JSONResponseBody as the provided NotPermitted
+func (t *OrganizationsUpdateExternal403JSONResponseBody) FromNotPermitted(v NotPermitted) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNotPermitted performs a merge with any union data inside the OrganizationsUpdateExternal403JSONResponseBody, using the provided NotPermitted
+func (t *OrganizationsUpdateExternal403JSONResponseBody) MergeNotPermitted(v NotPermitted) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsDisputeAutoAcceptNotEnabled returns the union data inside the OrganizationsUpdateExternal403JSONResponseBody as a DisputeAutoAcceptNotEnabled
+func (t OrganizationsUpdateExternal403JSONResponseBody) AsDisputeAutoAcceptNotEnabled() (DisputeAutoAcceptNotEnabled, error) {
+	var body DisputeAutoAcceptNotEnabled
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDisputeAutoAcceptNotEnabled overwrites any union data inside the OrganizationsUpdateExternal403JSONResponseBody as the provided DisputeAutoAcceptNotEnabled
+func (t *OrganizationsUpdateExternal403JSONResponseBody) FromDisputeAutoAcceptNotEnabled(v DisputeAutoAcceptNotEnabled) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeDisputeAutoAcceptNotEnabled performs a merge with any union data inside the OrganizationsUpdateExternal403JSONResponseBody, using the provided DisputeAutoAcceptNotEnabled
+func (t *OrganizationsUpdateExternal403JSONResponseBody) MergeDisputeAutoAcceptNotEnabled(v DisputeAutoAcceptNotEnabled) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrganizationsUpdateExternal403JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrganizationsUpdateExternal403JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSSOEnforcementRequiresConnection returns the union data inside the OrganizationsUpdateExternal409JSONResponseBody as a SSOEnforcementRequiresConnection
+func (t OrganizationsUpdateExternal409JSONResponseBody) AsSSOEnforcementRequiresConnection() (SSOEnforcementRequiresConnection, error) {
+	var body SSOEnforcementRequiresConnection
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSSOEnforcementRequiresConnection overwrites any union data inside the OrganizationsUpdateExternal409JSONResponseBody as the provided SSOEnforcementRequiresConnection
+func (t *OrganizationsUpdateExternal409JSONResponseBody) FromSSOEnforcementRequiresConnection(v SSOEnforcementRequiresConnection) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSSOEnforcementRequiresConnection performs a merge with any union data inside the OrganizationsUpdateExternal409JSONResponseBody, using the provided SSOEnforcementRequiresConnection
+func (t *OrganizationsUpdateExternal409JSONResponseBody) MergeSSOEnforcementRequiresConnection(v SSOEnforcementRequiresConnection) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSSORequiresVerifiedDomain returns the union data inside the OrganizationsUpdateExternal409JSONResponseBody as a SSORequiresVerifiedDomain
+func (t OrganizationsUpdateExternal409JSONResponseBody) AsSSORequiresVerifiedDomain() (SSORequiresVerifiedDomain, error) {
+	var body SSORequiresVerifiedDomain
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSSORequiresVerifiedDomain overwrites any union data inside the OrganizationsUpdateExternal409JSONResponseBody as the provided SSORequiresVerifiedDomain
+func (t *OrganizationsUpdateExternal409JSONResponseBody) FromSSORequiresVerifiedDomain(v SSORequiresVerifiedDomain) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSSORequiresVerifiedDomain performs a merge with any union data inside the OrganizationsUpdateExternal409JSONResponseBody, using the provided SSORequiresVerifiedDomain
+func (t *OrganizationsUpdateExternal409JSONResponseBody) MergeSSORequiresVerifiedDomain(v SSORequiresVerifiedDomain) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsAmbiguousExternalOrganizationID returns the union data inside the OrganizationsUpdateExternal409JSONResponseBody as a AmbiguousExternalOrganizationID
+func (t OrganizationsUpdateExternal409JSONResponseBody) AsAmbiguousExternalOrganizationID() (AmbiguousExternalOrganizationID, error) {
+	var body AmbiguousExternalOrganizationID
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAmbiguousExternalOrganizationID overwrites any union data inside the OrganizationsUpdateExternal409JSONResponseBody as the provided AmbiguousExternalOrganizationID
+func (t *OrganizationsUpdateExternal409JSONResponseBody) FromAmbiguousExternalOrganizationID(v AmbiguousExternalOrganizationID) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAmbiguousExternalOrganizationID performs a merge with any union data inside the OrganizationsUpdateExternal409JSONResponseBody, using the provided AmbiguousExternalOrganizationID
+func (t *OrganizationsUpdateExternal409JSONResponseBody) MergeAmbiguousExternalOrganizationID(v AmbiguousExternalOrganizationID) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrganizationsUpdateExternal409JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrganizationsUpdateExternal409JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsNotPermitted returns the union data inside the OrganizationsUpdate403JSONResponseBody as a NotPermitted
 func (t OrganizationsUpdate403JSONResponseBody) AsNotPermitted() (NotPermitted, error) {
 	var body NotPermitted
@@ -3370,6 +7978,68 @@ func (t *OrganizationsUpdate403JSONResponseBody) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsSSOEnforcementRequiresConnection returns the union data inside the OrganizationsUpdate409JSONResponseBody as a SSOEnforcementRequiresConnection
+func (t OrganizationsUpdate409JSONResponseBody) AsSSOEnforcementRequiresConnection() (SSOEnforcementRequiresConnection, error) {
+	var body SSOEnforcementRequiresConnection
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSSOEnforcementRequiresConnection overwrites any union data inside the OrganizationsUpdate409JSONResponseBody as the provided SSOEnforcementRequiresConnection
+func (t *OrganizationsUpdate409JSONResponseBody) FromSSOEnforcementRequiresConnection(v SSOEnforcementRequiresConnection) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSSOEnforcementRequiresConnection performs a merge with any union data inside the OrganizationsUpdate409JSONResponseBody, using the provided SSOEnforcementRequiresConnection
+func (t *OrganizationsUpdate409JSONResponseBody) MergeSSOEnforcementRequiresConnection(v SSOEnforcementRequiresConnection) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsSSORequiresVerifiedDomain returns the union data inside the OrganizationsUpdate409JSONResponseBody as a SSORequiresVerifiedDomain
+func (t OrganizationsUpdate409JSONResponseBody) AsSSORequiresVerifiedDomain() (SSORequiresVerifiedDomain, error) {
+	var body SSORequiresVerifiedDomain
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSSORequiresVerifiedDomain overwrites any union data inside the OrganizationsUpdate409JSONResponseBody as the provided SSORequiresVerifiedDomain
+func (t *OrganizationsUpdate409JSONResponseBody) FromSSORequiresVerifiedDomain(v SSORequiresVerifiedDomain) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSSORequiresVerifiedDomain performs a merge with any union data inside the OrganizationsUpdate409JSONResponseBody, using the provided SSORequiresVerifiedDomain
+func (t *OrganizationsUpdate409JSONResponseBody) MergeSSORequiresVerifiedDomain(v SSORequiresVerifiedDomain) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t OrganizationsUpdate409JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *OrganizationsUpdate409JSONResponseBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsSubscriptionCreateCustomer returns the union data inside the SubscriptionsCreateJSONBody as a SubscriptionCreateCustomer
 func (t SubscriptionsCreateJSONBody) AsSubscriptionCreateCustomer() (SubscriptionCreateCustomer, error) {
 	var body SubscriptionCreateCustomer
@@ -3422,12 +8092,100 @@ func (t *SubscriptionsCreateJSONBody) MergeSubscriptionCreateExternalCustomer(v 
 	return err
 }
 
+// AsSubscriptionCreateExternal returns the union data inside the SubscriptionsCreateJSONBody as a SubscriptionCreateExternal
+func (t SubscriptionsCreateJSONBody) AsSubscriptionCreateExternal() (SubscriptionCreateExternal, error) {
+	var body SubscriptionCreateExternal
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSubscriptionCreateExternal overwrites any union data inside the SubscriptionsCreateJSONBody as the provided SubscriptionCreateExternal
+func (t *SubscriptionsCreateJSONBody) FromSubscriptionCreateExternal(v SubscriptionCreateExternal) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSubscriptionCreateExternal performs a merge with any union data inside the SubscriptionsCreateJSONBody, using the provided SubscriptionCreateExternal
+func (t *SubscriptionsCreateJSONBody) MergeSubscriptionCreateExternal(v SubscriptionCreateExternal) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
 func (t SubscriptionsCreateJSONBody) MarshalJSON() ([]byte, error) {
 	b, err := t.union.MarshalJSON()
 	return b, err
 }
 
 func (t *SubscriptionsCreateJSONBody) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsAlreadyActiveSubscription returns the union data inside the SubscriptionsCreate409JSONResponseBody as a AlreadyActiveSubscription
+func (t SubscriptionsCreate409JSONResponseBody) AsAlreadyActiveSubscription() (AlreadyActiveSubscription, error) {
+	var body AlreadyActiveSubscription
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAlreadyActiveSubscription overwrites any union data inside the SubscriptionsCreate409JSONResponseBody as the provided AlreadyActiveSubscription
+func (t *SubscriptionsCreate409JSONResponseBody) FromAlreadyActiveSubscription(v AlreadyActiveSubscription) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAlreadyActiveSubscription performs a merge with any union data inside the SubscriptionsCreate409JSONResponseBody, using the provided AlreadyActiveSubscription
+func (t *SubscriptionsCreate409JSONResponseBody) MergeAlreadyActiveSubscription(v AlreadyActiveSubscription) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsTrialAlreadyRedeemed returns the union data inside the SubscriptionsCreate409JSONResponseBody as a TrialAlreadyRedeemed
+func (t SubscriptionsCreate409JSONResponseBody) AsTrialAlreadyRedeemed() (TrialAlreadyRedeemed, error) {
+	var body TrialAlreadyRedeemed
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromTrialAlreadyRedeemed overwrites any union data inside the SubscriptionsCreate409JSONResponseBody as the provided TrialAlreadyRedeemed
+func (t *SubscriptionsCreate409JSONResponseBody) FromTrialAlreadyRedeemed(v TrialAlreadyRedeemed) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeTrialAlreadyRedeemed performs a merge with any union data inside the SubscriptionsCreate409JSONResponseBody, using the provided TrialAlreadyRedeemed
+func (t *SubscriptionsCreate409JSONResponseBody) MergeTrialAlreadyRedeemed(v TrialAlreadyRedeemed) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t SubscriptionsCreate409JSONResponseBody) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *SubscriptionsCreate409JSONResponseBody) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -3727,6 +8485,80 @@ type ClientInterface interface {
 	// Corresponds with GET /v1/benefit-grants/ (the `BenefitGrantsList` operationId).
 	BenefitGrantsList(ctx context.Context, params *BenefitGrantsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// BenefitGrantsCreateWithBody Create Benefit Grant
+	//
+	// Manually grant a benefit to a customer or one of their members.
+	//
+	// Use either Polar IDs for every reference or external IDs for every reference.
+	// Fulfillment is asynchronous: the returned grant may not yet be granted.
+	// Meter-credit benefits cannot be granted manually.
+	//
+	// **Scopes**: `benefits:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/benefit-grants/ (the `BenefitGrantsCreate` operationId).
+	BenefitGrantsCreateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// BenefitGrantsCreate Create Benefit Grant
+	//
+	// Manually grant a benefit to a customer or one of their members.
+	//
+	// Use either Polar IDs for every reference or external IDs for every reference.
+	// Fulfillment is asynchronous: the returned grant may not yet be granted.
+	// Meter-credit benefits cannot be granted manually.
+	//
+	// **Scopes**: `benefits:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/benefit-grants/ (the `BenefitGrantsCreate` operationId).
+	BenefitGrantsCreate(ctx context.Context, body BenefitGrantsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// BenefitGrantsRevoke Revoke Benefit Grant
+	//
+	// Manually revoke a benefit grant, including grants from purchases.
+	//
+	// Revocation is asynchronous. Once manually revoked, this grant cannot be
+	// reactivated by renewal or fulfillment retries. Other grants may still
+	// provide access to the benefit. To undo a manual revocation, update the grant.
+	// Repeating this request is safe.
+	//
+	// **Scopes**: `benefits:write`
+	//
+	// Corresponds with DELETE /v1/benefit-grants/{id} (the `BenefitGrantsRevoke` operationId).
+	BenefitGrantsRevoke(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// BenefitGrantsUpdateWithBody Update Benefit Grant
+	//
+	// Undo a manual revocation by setting `manually_revoked_at` to `None`.
+	//
+	// The grant keeps its original recipient and purchase, if any.
+	// Fulfillment is asynchronous. Repeating this request is safe.
+	// A purchase-scoped benefit is re-granted if the purchase still provides access.
+	//
+	// **Scopes**: `benefits:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PATCH /v1/benefit-grants/{id} (the `BenefitGrantsUpdate` operationId).
+	BenefitGrantsUpdateWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// BenefitGrantsUpdate Update Benefit Grant
+	//
+	// Undo a manual revocation by setting `manually_revoked_at` to `None`.
+	//
+	// The grant keeps its original recipient and purchase, if any.
+	// Fulfillment is asynchronous. Repeating this request is safe.
+	// A purchase-scoped benefit is re-granted if the purchase still provides access.
+	//
+	// **Scopes**: `benefits:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PATCH /v1/benefit-grants/{id} (the `BenefitGrantsUpdate` operationId).
+	BenefitGrantsUpdate(ctx context.Context, id string, body BenefitGrantsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// BenefitsList List Benefits
 	//
 	// List benefits.
@@ -3757,6 +8589,15 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/benefits/ (the `BenefitsCreate` operationId).
 	BenefitsCreate(ctx context.Context, body BenefitsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// BenefitsGetExternal Get Benefit by External ID
+	//
+	// Get a benefit by external ID.
+	//
+	// **Scopes**: `benefits:read` `benefits:write`
+	//
+	// Corresponds with GET /v1/benefits/external/{external_id} (the `BenefitsGetExternal` operationId).
+	BenefitsGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// BenefitsDelete Delete Benefit
 	//
@@ -4081,6 +8922,49 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v1/customer-meters/ (the `CustomerMetersList` operationId).
 	CustomerMetersList(ctx context.Context, params *CustomerMetersListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// CustomerMetersCreditsWithBody Credit Customer Meter
+	//
+	// Manually grant credits on a customer meter.
+	//
+	// Returns the `meter.credited` event. The customer meter balance is updated
+	// before the response is returned, unless the meter is being updated
+	// concurrently, in which case it catches up shortly after.
+	//
+	// **Scopes**: `customers:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/customer-meters/credits (the `CustomerMetersCredits` operationId).
+	CustomerMetersCreditsWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// CustomerMetersCredits Credit Customer Meter
+	//
+	// Manually grant credits on a customer meter.
+	//
+	// Returns the `meter.credited` event. The customer meter balance is updated
+	// before the response is returned, unless the meter is being updated
+	// concurrently, in which case it catches up shortly after.
+	//
+	// **Scopes**: `customers:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/customer-meters/credits (the `CustomerMetersCredits` operationId).
+	CustomerMetersCredits(ctx context.Context, body CustomerMetersCreditsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// CustomerMetersReverseCredit Reverse Customer Meter Credit
+	//
+	// Reverse a manual credit, removing the units the customer hasn't used yet.
+	//
+	// Works once per credit, within 7 days and in the current billing period.
+	// Returns a `meter.credited` event with negative units and
+	// `parent_id` set to the reversed credit.
+	//
+	// **Scopes**: `customers:write`
+	//
+	// Corresponds with POST /v1/customer-meters/credits/{id}/reverse (the `CustomerMetersReverseCredit` operationId).
+	CustomerMetersReverseCredit(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// CustomerMetersGet Get Customer Meter
 	//
@@ -4496,9 +9380,27 @@ type ClientInterface interface {
 	// Corresponds with GET /v1/customer-portal/orders/ (the `CustomerPortalOrdersList` operationId).
 	CustomerPortalOrdersList(ctx context.Context, params *CustomerPortalOrdersListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// CustomerPortalOrdersCreateWithBody Create Order
+	//
+	// Prepare a draft order for the first paid period of an ended trial.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/customer-portal/orders/ (the `CustomerPortalOrdersCreate` operationId).
+	CustomerPortalOrdersCreateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// CustomerPortalOrdersCreate Create Order
+	//
+	// Prepare a draft order for the first paid period of an ended trial.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/customer-portal/orders/ (the `CustomerPortalOrdersCreate` operationId).
+	CustomerPortalOrdersCreate(ctx context.Context, body CustomerPortalOrdersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// CustomerPortalOrdersGet Get Order
 	//
-	// Get an order by ID for the authenticated customer.
+	// Get an order. Payment recovery tokens return only the amount, currency and payment status.
 	//
 	// Corresponds with GET /v1/customer-portal/orders/{id} (the `CustomerPortalOrdersGet` operationId).
 	CustomerPortalOrdersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -4534,6 +9436,30 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/customer-portal/orders/{id}/invoice (the `CustomerPortalOrdersGenerateInvoice` operationId).
 	CustomerPortalOrdersGenerateInvoice(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// CustomerPortalOrdersPayWithBody Pay Order
+	//
+	// Submit payment for asynchronous settlement.
+	//
+	// A payment recovery token accepts only a replacement shared_payment_token_id
+	// and returns the same limited fields as the recovery order lookup.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PATCH /v1/customer-portal/orders/{id}/pay (the `CustomerPortalOrdersPay` operationId).
+	CustomerPortalOrdersPayWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// CustomerPortalOrdersPay Pay Order
+	//
+	// Submit payment for asynchronous settlement.
+	//
+	// A payment recovery token accepts only a replacement shared_payment_token_id
+	// and returns the same limited fields as the recovery order lookup.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PATCH /v1/customer-portal/orders/{id}/pay (the `CustomerPortalOrdersPay` operationId).
+	CustomerPortalOrdersPay(ctx context.Context, id string, body CustomerPortalOrdersPayJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// CustomerPortalOrdersReceipt Get Order Receipt
 	//
@@ -4710,8 +9636,9 @@ type ClientInterface interface {
 	//
 	// Create a customer session.
 	//
-	// This automatically creates a member session for the owner member
-	// of the customer.
+	// Pass `member_id` or `external_member_id` to create a member session for a
+	// specific member of a team customer. If you omit both, Polar creates a member
+	// session for the customer's owner.
 	//
 	// **Scopes**: `customer_sessions:write`
 	//
@@ -4724,8 +9651,9 @@ type ClientInterface interface {
 	//
 	// Create a customer session.
 	//
-	// This automatically creates a member session for the owner member
-	// of the customer.
+	// Pass `member_id` or `external_member_id` to create a member session for a
+	// specific member of a team customer. If you omit both, Polar creates a member
+	// session for the customer's owner.
 	//
 	// **Scopes**: `customer_sessions:write`
 	//
@@ -5491,6 +10419,15 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/meters/ (the `MetersCreate` operationId).
 	MetersCreate(ctx context.Context, body MetersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// MetersGetExternal Get Meter by External ID
+	//
+	// Get a meter by external ID.
+	//
+	// **Scopes**: `meters:read` `meters:write`
+	//
+	// Corresponds with GET /v1/meters/external/{external_id} (the `MetersGetExternal` operationId).
+	MetersGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// MetersGet Get Meter
 	//
 	// Get a meter by ID.
@@ -5682,6 +10619,9 @@ type ClientInterface interface {
 	// method. The order is created with `status=draft` and no invoice number;
 	// call `POST /v1/orders/{id}/finalize` to attempt the charge.
 	//
+	// Reference the customer by `customer_id` or `external_customer_id`, and the
+	// product by `product_id` or `external_product_id`.
+	//
 	// The organization must have the `off_session_charges_enabled` feature flag.
 	//
 	// **Scopes**: `orders:write`
@@ -5696,6 +10636,9 @@ type ClientInterface interface {
 	// Create a draft order for an off-session charge against a saved payment
 	// method. The order is created with `status=draft` and no invoice number;
 	// call `POST /v1/orders/{id}/finalize` to attempt the charge.
+	//
+	// Reference the customer by `customer_id` or `external_customer_id`, and the
+	// product by `product_id` or `external_product_id`.
 	//
 	// The organization must have the `off_session_charges_enabled` feature flag.
 	//
@@ -5848,6 +10791,37 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/organizations/ (the `OrganizationsCreate` operationId).
 	OrganizationsCreate(ctx context.Context, body OrganizationsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// OrganizationsGetExternal Get Organization by External ID
+	//
+	// Get an organization by external ID.
+	//
+	// **Scopes**: `organizations:read` `organizations:write`
+	//
+	// Corresponds with GET /v1/organizations/external/{external_id} (the `OrganizationsGetExternal` operationId).
+	OrganizationsGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationsUpdateExternalWithBody Update Organization by External ID
+	//
+	// Update an organization by external ID.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PATCH /v1/organizations/external/{external_id} (the `OrganizationsUpdateExternal` operationId).
+	OrganizationsUpdateExternalWithBody(ctx context.Context, externalId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationsUpdateExternal Update Organization by External ID
+	//
+	// Update an organization by external ID.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PATCH /v1/organizations/external/{external_id} (the `OrganizationsUpdateExternal` operationId).
+	OrganizationsUpdateExternal(ctx context.Context, externalId string, body OrganizationsUpdateExternalJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// OrganizationsGet Get Organization
 	//
 	// Get an organization by ID.
@@ -5879,6 +10853,115 @@ type ClientInterface interface {
 	// Corresponds with PATCH /v1/organizations/{id} (the `OrganizationsUpdate` operationId).
 	OrganizationsUpdate(ctx context.Context, id string, body OrganizationsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// OrganizationDomainsList List Organization Domains
+	//
+	// List the domains of an organization, verified or pending.
+	//
+	// **Scopes**: `organizations:read` `organizations:write`
+	//
+	// Corresponds with GET /v1/organizations/{id}/domains/ (the `OrganizationDomainsList` operationId).
+	OrganizationDomainsList(ctx context.Context, id string, params *OrganizationDomainsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationDomainsCreateWithBody Create Organization Domain
+	//
+	// Add a domain to an organization, pending verification.
+	//
+	// Add a DNS TXT record with the returned `verification_record_name` and
+	// `verification_record_value`, then verify the domain.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/organizations/{id}/domains/ (the `OrganizationDomainsCreate` operationId).
+	OrganizationDomainsCreateWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationDomainsCreate Create Organization Domain
+	//
+	// Add a domain to an organization, pending verification.
+	//
+	// Add a DNS TXT record with the returned `verification_record_name` and
+	// `verification_record_value`, then verify the domain.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/organizations/{id}/domains/ (the `OrganizationDomainsCreate` operationId).
+	OrganizationDomainsCreate(ctx context.Context, id string, body OrganizationDomainsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationDomainsDelete Delete Organization Domain
+	//
+	// Remove a domain from an organization.
+	//
+	// Apple Pay and Google Pay stop on its hosts. The domain stays in the embed
+	// hosts.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Corresponds with DELETE /v1/organizations/{id}/domains/{domain_id} (the `OrganizationDomainsDelete` operationId).
+	OrganizationDomainsDelete(ctx context.Context, id string, domainId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationDomainsVerify Verify Organization Domain
+	//
+	// Verify a domain by looking up its DNS TXT record.
+	//
+	// Adds the domain and its subdomains to the embed hosts. Once the organization
+	// can take payments, Apple Pay and Google Pay work on them. DNS changes can
+	// take a few minutes to propagate: retry on a 400. Verifying a verified domain
+	// returns it unchanged.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Corresponds with POST /v1/organizations/{id}/domains/{domain_id}/verify (the `OrganizationDomainsVerify` operationId).
+	OrganizationDomainsVerify(ctx context.Context, id string, domainId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationsRemoveEmbedHost Remove Organization Embed Host
+	//
+	// Stop a host from embedding an organization's checkout.
+	//
+	// Embeds on that host stop working at once.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Corresponds with DELETE /v1/organizations/{id}/embed-hosts (the `OrganizationsRemoveEmbedHost` operationId).
+	OrganizationsRemoveEmbedHost(ctx context.Context, id string, params *OrganizationsRemoveEmbedHostParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationsListEmbedHosts List Organization Embed Hosts
+	//
+	// List the hosts allowed to embed an organization's checkout.
+	//
+	// **Scopes**: `organizations:read` `organizations:write`
+	//
+	// Corresponds with GET /v1/organizations/{id}/embed-hosts (the `OrganizationsListEmbedHosts` operationId).
+	OrganizationsListEmbedHosts(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationsAddEmbedHostsWithBody Add Organization Embed Hosts
+	//
+	// Allow hosts to embed an organization's checkout.
+	//
+	// Hosts already on the list are left as they are.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/organizations/{id}/embed-hosts (the `OrganizationsAddEmbedHosts` operationId).
+	OrganizationsAddEmbedHostsWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// OrganizationsAddEmbedHosts Add Organization Embed Hosts
+	//
+	// Allow hosts to embed an organization's checkout.
+	//
+	// Hosts already on the list are left as they are.
+	//
+	// **Scopes**: `organizations:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/organizations/{id}/embed-hosts (the `OrganizationsAddEmbedHosts` operationId).
+	OrganizationsAddEmbedHosts(ctx context.Context, id string, body OrganizationsAddEmbedHostsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// PaymentsList List Payments
 	//
 	// List payments.
@@ -5896,6 +10979,108 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /v1/payments/{id} (the `PaymentsGet` operationId).
 	PaymentsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksListDeliveries List Deliveries
+	//
+	// List delivery attempts to platform-owned endpoints.
+	//
+	// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+	//
+	// Corresponds with GET /v1/platforms/webhooks/deliveries (the `PlatformWebhooksListDeliveries` operationId).
+	PlatformWebhooksListDeliveries(ctx context.Context, params *PlatformWebhooksListDeliveriesParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksListEndpoints List Endpoints
+	//
+	// List webhook endpoints owned by the platform.
+	//
+	// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+	//
+	// Corresponds with GET /v1/platforms/webhooks/endpoints (the `PlatformWebhooksListEndpoints` operationId).
+	PlatformWebhooksListEndpoints(ctx context.Context, params *PlatformWebhooksListEndpointsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksCreateEndpointWithBody Create Endpoint
+	//
+	// Subscribe to events from all organizations managed by this platform.
+	//
+	// Save the signing secret. You can only retrieve it when creating the endpoint or rotating the secret.
+	//
+	// **Scopes**: `platform:webhooks:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/platforms/webhooks/endpoints (the `PlatformWebhooksCreateEndpoint` operationId).
+	PlatformWebhooksCreateEndpointWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksCreateEndpoint Create Endpoint
+	//
+	// Subscribe to events from all organizations managed by this platform.
+	//
+	// Save the signing secret. You can only retrieve it when creating the endpoint or rotating the secret.
+	//
+	// **Scopes**: `platform:webhooks:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/platforms/webhooks/endpoints (the `PlatformWebhooksCreateEndpoint` operationId).
+	PlatformWebhooksCreateEndpoint(ctx context.Context, body PlatformWebhooksCreateEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksDeleteEndpoint Delete Endpoint
+	//
+	// Delete a platform webhook endpoint.
+	//
+	// **Scopes**: `platform:webhooks:write`
+	//
+	// Corresponds with DELETE /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksDeleteEndpoint` operationId).
+	PlatformWebhooksDeleteEndpoint(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksGetEndpoint Get Endpoint
+	//
+	// Get a platform webhook endpoint by ID.
+	//
+	// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+	//
+	// Corresponds with GET /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksGetEndpoint` operationId).
+	PlatformWebhooksGetEndpoint(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksUpdateEndpointWithBody Update Endpoint
+	//
+	// Update a platform webhook endpoint.
+	//
+	// **Scopes**: `platform:webhooks:write`
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksUpdateEndpoint` operationId).
+	PlatformWebhooksUpdateEndpointWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksUpdateEndpoint Update Endpoint
+	//
+	// Update a platform webhook endpoint.
+	//
+	// **Scopes**: `platform:webhooks:write`
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksUpdateEndpoint` operationId).
+	PlatformWebhooksUpdateEndpoint(ctx context.Context, id string, body PlatformWebhooksUpdateEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksResetEndpointSecret Reset Endpoint Secret
+	//
+	// Rotate the signing secret for a platform webhook endpoint.
+	//
+	// **Scopes**: `platform:webhooks:write`
+	//
+	// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id}/secret (the `PlatformWebhooksResetEndpointSecret` operationId).
+	PlatformWebhooksResetEndpointSecret(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// PlatformWebhooksRedeliverEvent Redeliver Event
+	//
+	// Schedule a platform webhook event for redelivery.
+	//
+	// **Scopes**: `platform:webhooks:write`
+	//
+	// Corresponds with POST /v1/platforms/webhooks/events/{id}/redeliver (the `PlatformWebhooksRedeliverEvent` operationId).
+	PlatformWebhooksRedeliverEvent(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// ProductsList List Products
 	//
@@ -5927,6 +11112,15 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /v1/products/ (the `ProductsCreate` operationId).
 	ProductsCreate(ctx context.Context, body ProductsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// ProductsGetExternal Get Product by External ID
+	//
+	// Get a product by external ID.
+	//
+	// **Scopes**: `products:read` `products:write`
+	//
+	// Corresponds with GET /v1/products/external/{external_id} (the `ProductsGetExternal` operationId).
+	ProductsGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// ProductsDelete Delete Product
 	//
@@ -6037,8 +11231,12 @@ type ClientInterface interface {
 	//
 	// Create a subscription programmatically.
 	//
-	// This endpoint only allows to create subscription on free products.
-	// For paid products, use the checkout flow.
+	// Supports free products and paid products with a trial that does not require
+	// upfront payment setup. Paid subscriptions start with the product's configured
+	// trial period. For other paid products, use the checkout flow.
+	//
+	// Reference the customer by Polar ID or external ID. Reference the product by
+	// Polar ID, or by external ID together with an external customer ID.
 	//
 	// No initial order will be created and no confirmation email will be sent.
 	//
@@ -6053,8 +11251,12 @@ type ClientInterface interface {
 	//
 	// Create a subscription programmatically.
 	//
-	// This endpoint only allows to create subscription on free products.
-	// For paid products, use the checkout flow.
+	// Supports free products and paid products with a trial that does not require
+	// upfront payment setup. Paid subscriptions start with the product's configured
+	// trial period. For other paid products, use the checkout flow.
+	//
+	// Reference the customer by Polar ID or external ID. Reference the product by
+	// Polar ID, or by external ID together with an external customer ID.
 	//
 	// No initial order will be created and no confirmation email will be sent.
 	//
@@ -6129,6 +11331,8 @@ type ClientInterface interface {
 	//
 	// Create a webhook endpoint.
 	//
+	// Save the signing secret now. You can only retrieve it when creating the endpoint or rotating the secret.
+	//
 	// **Scopes**: `webhooks:write`
 	//
 	// Takes any type of body and a specified content type.
@@ -6139,6 +11343,8 @@ type ClientInterface interface {
 	// WebhooksCreateWebhookEndpoint Create Webhook Endpoint
 	//
 	// Create a webhook endpoint.
+	//
+	// Save the signing secret now. You can only retrieve it when creating the endpoint or rotating the secret.
 	//
 	// **Scopes**: `webhooks:write`
 	//
@@ -6191,6 +11397,8 @@ type ClientInterface interface {
 	//
 	// Regenerate a webhook endpoint secret.
 	//
+	// Save the new signing secret now. You cannot retrieve it again.
+	//
 	// **Scopes**: `webhooks:write`
 	//
 	// Corresponds with PATCH /v1/webhooks/endpoints/{id}/secret (the `WebhooksResetWebhookEndpointSecret` operationId).
@@ -6215,6 +11423,130 @@ type ClientInterface interface {
 // Corresponds with GET /v1/benefit-grants/ (the `BenefitGrantsList` operationId).
 func (c *Client) BenefitGrantsList(ctx context.Context, params *BenefitGrantsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBenefitGrantsListRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// BenefitGrantsCreateWithBody Create Benefit Grant
+//
+// Manually grant a benefit to a customer or one of their members.
+//
+// Use either Polar IDs for every reference or external IDs for every reference.
+// Fulfillment is asynchronous: the returned grant may not yet be granted.
+// Meter-credit benefits cannot be granted manually.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/benefit-grants/ (the `BenefitGrantsCreate` operationId).
+func (c *Client) BenefitGrantsCreateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewBenefitGrantsCreateRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// BenefitGrantsCreate Create Benefit Grant
+//
+// Manually grant a benefit to a customer or one of their members.
+//
+// Use either Polar IDs for every reference or external IDs for every reference.
+// Fulfillment is asynchronous: the returned grant may not yet be granted.
+// Meter-credit benefits cannot be granted manually.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/benefit-grants/ (the `BenefitGrantsCreate` operationId).
+func (c *Client) BenefitGrantsCreate(ctx context.Context, body BenefitGrantsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewBenefitGrantsCreateRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// BenefitGrantsRevoke Revoke Benefit Grant
+//
+// Manually revoke a benefit grant, including grants from purchases.
+//
+// Revocation is asynchronous. Once manually revoked, this grant cannot be
+// reactivated by renewal or fulfillment retries. Other grants may still
+// provide access to the benefit. To undo a manual revocation, update the grant.
+// Repeating this request is safe.
+//
+// **Scopes**: `benefits:write`
+//
+// Corresponds with DELETE /v1/benefit-grants/{id} (the `BenefitGrantsRevoke` operationId).
+func (c *Client) BenefitGrantsRevoke(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewBenefitGrantsRevokeRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// BenefitGrantsUpdateWithBody Update Benefit Grant
+//
+// Undo a manual revocation by setting `manually_revoked_at` to `None`.
+//
+// The grant keeps its original recipient and purchase, if any.
+// Fulfillment is asynchronous. Repeating this request is safe.
+// A purchase-scoped benefit is re-granted if the purchase still provides access.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PATCH /v1/benefit-grants/{id} (the `BenefitGrantsUpdate` operationId).
+func (c *Client) BenefitGrantsUpdateWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewBenefitGrantsUpdateRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// BenefitGrantsUpdate Update Benefit Grant
+//
+// Undo a manual revocation by setting `manually_revoked_at` to `None`.
+//
+// The grant keeps its original recipient and purchase, if any.
+// Fulfillment is asynchronous. Repeating this request is safe.
+// A purchase-scoped benefit is re-granted if the purchase still provides access.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PATCH /v1/benefit-grants/{id} (the `BenefitGrantsUpdate` operationId).
+func (c *Client) BenefitGrantsUpdate(ctx context.Context, id string, body BenefitGrantsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewBenefitGrantsUpdateRequest(c.Server, id, body)
 	if err != nil {
 		return nil, err
 	}
@@ -6276,6 +11608,25 @@ func (c *Client) BenefitsCreateWithBody(ctx context.Context, contentType string,
 // Corresponds with POST /v1/benefits/ (the `BenefitsCreate` operationId).
 func (c *Client) BenefitsCreate(ctx context.Context, body BenefitsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBenefitsCreateRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// BenefitsGetExternal Get Benefit by External ID
+//
+// Get a benefit by external ID.
+//
+// **Scopes**: `benefits:read` `benefits:write`
+//
+// Corresponds with GET /v1/benefits/external/{external_id} (the `BenefitsGetExternal` operationId).
+func (c *Client) BenefitsGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewBenefitsGetExternalRequest(c.Server, externalId)
 	if err != nil {
 		return nil, err
 	}
@@ -6920,6 +12271,79 @@ func (c *Client) CustomFieldsUpdate(ctx context.Context, id string, body CustomF
 // Corresponds with GET /v1/customer-meters/ (the `CustomerMetersList` operationId).
 func (c *Client) CustomerMetersList(ctx context.Context, params *CustomerMetersListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCustomerMetersListRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// CustomerMetersCreditsWithBody Credit Customer Meter
+//
+// Manually grant credits on a customer meter.
+//
+// Returns the `meter.credited` event. The customer meter balance is updated
+// before the response is returned, unless the meter is being updated
+// concurrently, in which case it catches up shortly after.
+//
+// **Scopes**: `customers:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/customer-meters/credits (the `CustomerMetersCredits` operationId).
+func (c *Client) CustomerMetersCreditsWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewCustomerMetersCreditsRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// CustomerMetersCredits Credit Customer Meter
+//
+// Manually grant credits on a customer meter.
+//
+// Returns the `meter.credited` event. The customer meter balance is updated
+// before the response is returned, unless the meter is being updated
+// concurrently, in which case it catches up shortly after.
+//
+// **Scopes**: `customers:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/customer-meters/credits (the `CustomerMetersCredits` operationId).
+func (c *Client) CustomerMetersCredits(ctx context.Context, body CustomerMetersCreditsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewCustomerMetersCreditsRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// CustomerMetersReverseCredit Reverse Customer Meter Credit
+//
+// Reverse a manual credit, removing the units the customer hasn't used yet.
+//
+// Works once per credit, within 7 days and in the current billing period.
+// Returns a `meter.credited` event with negative units and
+// `parent_id` set to the reversed credit.
+//
+// **Scopes**: `customers:write`
+//
+// Corresponds with POST /v1/customer-meters/credits/{id}/reverse (the `CustomerMetersReverseCredit` operationId).
+func (c *Client) CustomerMetersReverseCredit(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewCustomerMetersReverseCreditRequest(c.Server, id)
 	if err != nil {
 		return nil, err
 	}
@@ -7744,9 +13168,47 @@ func (c *Client) CustomerPortalOrdersList(ctx context.Context, params *CustomerP
 	return c.Client.Do(req)
 }
 
+// CustomerPortalOrdersCreateWithBody Create Order
+//
+// Prepare a draft order for the first paid period of an ended trial.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/customer-portal/orders/ (the `CustomerPortalOrdersCreate` operationId).
+func (c *Client) CustomerPortalOrdersCreateWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewCustomerPortalOrdersCreateRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// CustomerPortalOrdersCreate Create Order
+//
+// Prepare a draft order for the first paid period of an ended trial.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/customer-portal/orders/ (the `CustomerPortalOrdersCreate` operationId).
+func (c *Client) CustomerPortalOrdersCreate(ctx context.Context, body CustomerPortalOrdersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewCustomerPortalOrdersCreateRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // CustomerPortalOrdersGet Get Order
 //
-// Get an order by ID for the authenticated customer.
+// Get an order. Payment recovery tokens return only the amount, currency and payment status.
 //
 // Corresponds with GET /v1/customer-portal/orders/{id} (the `CustomerPortalOrdersGet` operationId).
 func (c *Client) CustomerPortalOrdersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -7823,6 +13285,50 @@ func (c *Client) CustomerPortalOrdersInvoice(ctx context.Context, id string, req
 // Corresponds with POST /v1/customer-portal/orders/{id}/invoice (the `CustomerPortalOrdersGenerateInvoice` operationId).
 func (c *Client) CustomerPortalOrdersGenerateInvoice(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewCustomerPortalOrdersGenerateInvoiceRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// CustomerPortalOrdersPayWithBody Pay Order
+//
+// Submit payment for asynchronous settlement.
+//
+// A payment recovery token accepts only a replacement shared_payment_token_id
+// and returns the same limited fields as the recovery order lookup.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PATCH /v1/customer-portal/orders/{id}/pay (the `CustomerPortalOrdersPay` operationId).
+func (c *Client) CustomerPortalOrdersPayWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewCustomerPortalOrdersPayRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// CustomerPortalOrdersPay Pay Order
+//
+// Submit payment for asynchronous settlement.
+//
+// A payment recovery token accepts only a replacement shared_payment_token_id
+// and returns the same limited fields as the recovery order lookup.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PATCH /v1/customer-portal/orders/{id}/pay (the `CustomerPortalOrdersPay` operationId).
+func (c *Client) CustomerPortalOrdersPay(ctx context.Context, id string, body CustomerPortalOrdersPayJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewCustomerPortalOrdersPayRequest(c.Server, id, body)
 	if err != nil {
 		return nil, err
 	}
@@ -8218,8 +13724,9 @@ func (c *Client) CustomerSeatsResendInvitation(ctx context.Context, seatId strin
 //
 // Create a customer session.
 //
-// This automatically creates a member session for the owner member
-// of the customer.
+// Pass `member_id` or `external_member_id` to create a member session for a
+// specific member of a team customer. If you omit both, Polar creates a member
+// session for the customer's owner.
 //
 // **Scopes**: `customer_sessions:write`
 //
@@ -8242,8 +13749,9 @@ func (c *Client) CustomerSessionsCreateWithBody(ctx context.Context, contentType
 //
 // Create a customer session.
 //
-// This automatically creates a member session for the owner member
-// of the customer.
+// Pass `member_id` or `external_member_id` to create a member session for a
+// specific member of a team customer. If you omit both, Polar creates a member
+// session for the customer's owner.
 //
 // **Scopes**: `customer_sessions:write`
 //
@@ -9719,6 +15227,25 @@ func (c *Client) MetersCreate(ctx context.Context, body MetersCreateJSONRequestB
 	return c.Client.Do(req)
 }
 
+// MetersGetExternal Get Meter by External ID
+//
+// Get a meter by external ID.
+//
+// **Scopes**: `meters:read` `meters:write`
+//
+// Corresponds with GET /v1/meters/external/{external_id} (the `MetersGetExternal` operationId).
+func (c *Client) MetersGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewMetersGetExternalRequest(c.Server, externalId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // MetersGet Get Meter
 //
 // Get a meter by ID.
@@ -10120,6 +15647,9 @@ func (c *Client) OrdersList(ctx context.Context, params *OrdersListParams, reqEd
 // method. The order is created with `status=draft` and no invoice number;
 // call `POST /v1/orders/{id}/finalize` to attempt the charge.
 //
+// Reference the customer by `customer_id` or `external_customer_id`, and the
+// product by `product_id` or `external_product_id`.
+//
 // The organization must have the `off_session_charges_enabled` feature flag.
 //
 // **Scopes**: `orders:write`
@@ -10144,6 +15674,9 @@ func (c *Client) OrdersCreateWithBody(ctx context.Context, contentType string, b
 // Create a draft order for an off-session charge against a saved payment
 // method. The order is created with `status=draft` and no invoice number;
 // call `POST /v1/orders/{id}/finalize` to attempt the charge.
+//
+// Reference the customer by `customer_id` or `external_customer_id`, and the
+// product by `product_id` or `external_product_id`.
 //
 // The organization must have the `off_session_charges_enabled` feature flag.
 //
@@ -10426,6 +15959,67 @@ func (c *Client) OrganizationsCreate(ctx context.Context, body OrganizationsCrea
 	return c.Client.Do(req)
 }
 
+// OrganizationsGetExternal Get Organization by External ID
+//
+// Get an organization by external ID.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Corresponds with GET /v1/organizations/external/{external_id} (the `OrganizationsGetExternal` operationId).
+func (c *Client) OrganizationsGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationsGetExternalRequest(c.Server, externalId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationsUpdateExternalWithBody Update Organization by External ID
+//
+// Update an organization by external ID.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PATCH /v1/organizations/external/{external_id} (the `OrganizationsUpdateExternal` operationId).
+func (c *Client) OrganizationsUpdateExternalWithBody(ctx context.Context, externalId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationsUpdateExternalRequestWithBody(c.Server, externalId, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationsUpdateExternal Update Organization by External ID
+//
+// Update an organization by external ID.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PATCH /v1/organizations/external/{external_id} (the `OrganizationsUpdateExternal` operationId).
+func (c *Client) OrganizationsUpdateExternal(ctx context.Context, externalId string, body OrganizationsUpdateExternalJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationsUpdateExternalRequest(c.Server, externalId, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // OrganizationsGet Get Organization
 //
 // Get an organization by ID.
@@ -10487,6 +16081,205 @@ func (c *Client) OrganizationsUpdate(ctx context.Context, id string, body Organi
 	return c.Client.Do(req)
 }
 
+// OrganizationDomainsList List Organization Domains
+//
+// List the domains of an organization, verified or pending.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Corresponds with GET /v1/organizations/{id}/domains/ (the `OrganizationDomainsList` operationId).
+func (c *Client) OrganizationDomainsList(ctx context.Context, id string, params *OrganizationDomainsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationDomainsListRequest(c.Server, id, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationDomainsCreateWithBody Create Organization Domain
+//
+// Add a domain to an organization, pending verification.
+//
+// Add a DNS TXT record with the returned `verification_record_name` and
+// `verification_record_value`, then verify the domain.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/organizations/{id}/domains/ (the `OrganizationDomainsCreate` operationId).
+func (c *Client) OrganizationDomainsCreateWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationDomainsCreateRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationDomainsCreate Create Organization Domain
+//
+// Add a domain to an organization, pending verification.
+//
+// Add a DNS TXT record with the returned `verification_record_name` and
+// `verification_record_value`, then verify the domain.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/organizations/{id}/domains/ (the `OrganizationDomainsCreate` operationId).
+func (c *Client) OrganizationDomainsCreate(ctx context.Context, id string, body OrganizationDomainsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationDomainsCreateRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationDomainsDelete Delete Organization Domain
+//
+// Remove a domain from an organization.
+//
+// Apple Pay and Google Pay stop on its hosts. The domain stays in the embed
+// hosts.
+//
+// **Scopes**: `organizations:write`
+//
+// Corresponds with DELETE /v1/organizations/{id}/domains/{domain_id} (the `OrganizationDomainsDelete` operationId).
+func (c *Client) OrganizationDomainsDelete(ctx context.Context, id string, domainId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationDomainsDeleteRequest(c.Server, id, domainId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationDomainsVerify Verify Organization Domain
+//
+// Verify a domain by looking up its DNS TXT record.
+//
+// Adds the domain and its subdomains to the embed hosts. Once the organization
+// can take payments, Apple Pay and Google Pay work on them. DNS changes can
+// take a few minutes to propagate: retry on a 400. Verifying a verified domain
+// returns it unchanged.
+//
+// **Scopes**: `organizations:write`
+//
+// Corresponds with POST /v1/organizations/{id}/domains/{domain_id}/verify (the `OrganizationDomainsVerify` operationId).
+func (c *Client) OrganizationDomainsVerify(ctx context.Context, id string, domainId openapi_types.UUID, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationDomainsVerifyRequest(c.Server, id, domainId)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationsRemoveEmbedHost Remove Organization Embed Host
+//
+// Stop a host from embedding an organization's checkout.
+//
+// Embeds on that host stop working at once.
+//
+// **Scopes**: `organizations:write`
+//
+// Corresponds with DELETE /v1/organizations/{id}/embed-hosts (the `OrganizationsRemoveEmbedHost` operationId).
+func (c *Client) OrganizationsRemoveEmbedHost(ctx context.Context, id string, params *OrganizationsRemoveEmbedHostParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationsRemoveEmbedHostRequest(c.Server, id, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationsListEmbedHosts List Organization Embed Hosts
+//
+// List the hosts allowed to embed an organization's checkout.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Corresponds with GET /v1/organizations/{id}/embed-hosts (the `OrganizationsListEmbedHosts` operationId).
+func (c *Client) OrganizationsListEmbedHosts(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationsListEmbedHostsRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationsAddEmbedHostsWithBody Add Organization Embed Hosts
+//
+// Allow hosts to embed an organization's checkout.
+//
+// Hosts already on the list are left as they are.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/organizations/{id}/embed-hosts (the `OrganizationsAddEmbedHosts` operationId).
+func (c *Client) OrganizationsAddEmbedHostsWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationsAddEmbedHostsRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// OrganizationsAddEmbedHosts Add Organization Embed Hosts
+//
+// Allow hosts to embed an organization's checkout.
+//
+// Hosts already on the list are left as they are.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/organizations/{id}/embed-hosts (the `OrganizationsAddEmbedHosts` operationId).
+func (c *Client) OrganizationsAddEmbedHosts(ctx context.Context, id string, body OrganizationsAddEmbedHostsJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewOrganizationsAddEmbedHostsRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // PaymentsList List Payments
 //
 // List payments.
@@ -10515,6 +16308,208 @@ func (c *Client) PaymentsList(ctx context.Context, params *PaymentsListParams, r
 // Corresponds with GET /v1/payments/{id} (the `PaymentsGet` operationId).
 func (c *Client) PaymentsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewPaymentsGetRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksListDeliveries List Deliveries
+//
+// List delivery attempts to platform-owned endpoints.
+//
+// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+//
+// Corresponds with GET /v1/platforms/webhooks/deliveries (the `PlatformWebhooksListDeliveries` operationId).
+func (c *Client) PlatformWebhooksListDeliveries(ctx context.Context, params *PlatformWebhooksListDeliveriesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksListDeliveriesRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksListEndpoints List Endpoints
+//
+// List webhook endpoints owned by the platform.
+//
+// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+//
+// Corresponds with GET /v1/platforms/webhooks/endpoints (the `PlatformWebhooksListEndpoints` operationId).
+func (c *Client) PlatformWebhooksListEndpoints(ctx context.Context, params *PlatformWebhooksListEndpointsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksListEndpointsRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksCreateEndpointWithBody Create Endpoint
+//
+// Subscribe to events from all organizations managed by this platform.
+//
+// Save the signing secret. You can only retrieve it when creating the endpoint or rotating the secret.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/platforms/webhooks/endpoints (the `PlatformWebhooksCreateEndpoint` operationId).
+func (c *Client) PlatformWebhooksCreateEndpointWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksCreateEndpointRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksCreateEndpoint Create Endpoint
+//
+// Subscribe to events from all organizations managed by this platform.
+//
+// Save the signing secret. You can only retrieve it when creating the endpoint or rotating the secret.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/platforms/webhooks/endpoints (the `PlatformWebhooksCreateEndpoint` operationId).
+func (c *Client) PlatformWebhooksCreateEndpoint(ctx context.Context, body PlatformWebhooksCreateEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksCreateEndpointRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksDeleteEndpoint Delete Endpoint
+//
+// Delete a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Corresponds with DELETE /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksDeleteEndpoint` operationId).
+func (c *Client) PlatformWebhooksDeleteEndpoint(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksDeleteEndpointRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksGetEndpoint Get Endpoint
+//
+// Get a platform webhook endpoint by ID.
+//
+// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+//
+// Corresponds with GET /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksGetEndpoint` operationId).
+func (c *Client) PlatformWebhooksGetEndpoint(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksGetEndpointRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksUpdateEndpointWithBody Update Endpoint
+//
+// Update a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksUpdateEndpoint` operationId).
+func (c *Client) PlatformWebhooksUpdateEndpointWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksUpdateEndpointRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksUpdateEndpoint Update Endpoint
+//
+// Update a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksUpdateEndpoint` operationId).
+func (c *Client) PlatformWebhooksUpdateEndpoint(ctx context.Context, id string, body PlatformWebhooksUpdateEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksUpdateEndpointRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksResetEndpointSecret Reset Endpoint Secret
+//
+// Rotate the signing secret for a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id}/secret (the `PlatformWebhooksResetEndpointSecret` operationId).
+func (c *Client) PlatformWebhooksResetEndpointSecret(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksResetEndpointSecretRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// PlatformWebhooksRedeliverEvent Redeliver Event
+//
+// Schedule a platform webhook event for redelivery.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Corresponds with POST /v1/platforms/webhooks/events/{id}/redeliver (the `PlatformWebhooksRedeliverEvent` operationId).
+func (c *Client) PlatformWebhooksRedeliverEvent(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewPlatformWebhooksRedeliverEventRequest(c.Server, id)
 	if err != nil {
 		return nil, err
 	}
@@ -10576,6 +16571,25 @@ func (c *Client) ProductsCreateWithBody(ctx context.Context, contentType string,
 // Corresponds with POST /v1/products/ (the `ProductsCreate` operationId).
 func (c *Client) ProductsCreate(ctx context.Context, body ProductsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewProductsCreateRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// ProductsGetExternal Get Product by External ID
+//
+// Get a product by external ID.
+//
+// **Scopes**: `products:read` `products:write`
+//
+// Corresponds with GET /v1/products/external/{external_id} (the `ProductsGetExternal` operationId).
+func (c *Client) ProductsGetExternal(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewProductsGetExternalRequest(c.Server, externalId)
 	if err != nil {
 		return nil, err
 	}
@@ -10795,8 +16809,12 @@ func (c *Client) SubscriptionsList(ctx context.Context, params *SubscriptionsLis
 //
 // Create a subscription programmatically.
 //
-// This endpoint only allows to create subscription on free products.
-// For paid products, use the checkout flow.
+// Supports free products and paid products with a trial that does not require
+// upfront payment setup. Paid subscriptions start with the product's configured
+// trial period. For other paid products, use the checkout flow.
+//
+// Reference the customer by Polar ID or external ID. Reference the product by
+// Polar ID, or by external ID together with an external customer ID.
 //
 // No initial order will be created and no confirmation email will be sent.
 //
@@ -10821,8 +16839,12 @@ func (c *Client) SubscriptionsCreateWithBody(ctx context.Context, contentType st
 //
 // Create a subscription programmatically.
 //
-// This endpoint only allows to create subscription on free products.
-// For paid products, use the checkout flow.
+// Supports free products and paid products with a trial that does not require
+// upfront payment setup. Paid subscriptions start with the product's configured
+// trial period. For other paid products, use the checkout flow.
+//
+// Reference the customer by Polar ID or external ID. Reference the product by
+// Polar ID, or by external ID together with an external customer ID.
 //
 // No initial order will be created and no confirmation email will be sent.
 //
@@ -10967,6 +16989,8 @@ func (c *Client) WebhooksListWebhookEndpoints(ctx context.Context, params *Webho
 //
 // Create a webhook endpoint.
 //
+// Save the signing secret now. You can only retrieve it when creating the endpoint or rotating the secret.
+//
 // **Scopes**: `webhooks:write`
 //
 // Takes any type of body and a specified content type.
@@ -10987,6 +17011,8 @@ func (c *Client) WebhooksCreateWebhookEndpointWithBody(ctx context.Context, cont
 // WebhooksCreateWebhookEndpoint Create Webhook Endpoint
 //
 // Create a webhook endpoint.
+//
+// Save the signing secret now. You can only retrieve it when creating the endpoint or rotating the secret.
 //
 // **Scopes**: `webhooks:write`
 //
@@ -11089,6 +17115,8 @@ func (c *Client) WebhooksUpdateWebhookEndpoint(ctx context.Context, id string, b
 //
 // Regenerate a webhook endpoint secret.
 //
+// Save the new signing secret now. You cannot retrieve it again.
+//
 // **Scopes**: `webhooks:write`
 //
 // Corresponds with PATCH /v1/webhooks/endpoints/{id}/secret (the `WebhooksResetWebhookEndpointSecret` operationId).
@@ -11187,6 +17215,54 @@ func NewBenefitGrantsListRequest(server string, params *BenefitGrantsListParams)
 
 		}
 
+		if params.BenefitId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "benefit_id", *params.BenefitId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ExternalBenefitId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_benefit_id", *params.ExternalBenefitId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.MemberId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "member_id", *params.MemberId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ExternalMemberId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_member_id", *params.ExternalMemberId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.IsGranted != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "is_granted", *params.IsGranted, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
@@ -11245,6 +17321,127 @@ func NewBenefitGrantsListRequest(server string, params *BenefitGrantsListParams)
 	if err != nil {
 		return nil, err
 	}
+
+	return req, nil
+}
+
+// NewBenefitGrantsCreateRequest calls the generic BenefitGrantsCreate builder with application/json body
+func NewBenefitGrantsCreateRequest(server string, body BenefitGrantsCreateJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewBenefitGrantsCreateRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewBenefitGrantsCreateRequestWithBody constructs an http.Request for the BenefitGrantsCreate method, with any body, and a specified content type
+func NewBenefitGrantsCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/benefit-grants/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewBenefitGrantsRevokeRequest constructs an http.Request for the BenefitGrantsRevoke method
+func NewBenefitGrantsRevokeRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/benefit-grants/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewBenefitGrantsUpdateRequest calls the generic BenefitGrantsUpdate builder with application/json body
+func NewBenefitGrantsUpdateRequest(server string, id string, body BenefitGrantsUpdateJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewBenefitGrantsUpdateRequestWithBody(server, id, "application/json", bodyReader)
+}
+
+// NewBenefitGrantsUpdateRequestWithBody constructs an http.Request for the BenefitGrantsUpdate method, with any body, and a specified content type
+func NewBenefitGrantsUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/benefit-grants/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	return req, nil
 }
@@ -11313,9 +17510,45 @@ func NewBenefitsListRequest(server string, params *BenefitsListParams) (*http.Re
 
 		}
 
+		if params.ExternalId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_id", *params.ExternalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.ExcludeId != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "exclude_id", *params.ExcludeId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CatalogId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "catalog_id", *params.CatalogId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CatalogStatus != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "catalog_status", *params.CatalogStatus, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -11435,6 +17668,40 @@ func NewBenefitsCreateRequestWithBody(server string, contentType string, body io
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewBenefitsGetExternalRequest constructs an http.Request for the BenefitsGetExternal method
+func NewBenefitsGetExternalRequest(server string, externalId string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/benefits/external/%s", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -12045,6 +18312,18 @@ func NewCheckoutsListRequest(server string, params *CheckoutsListParams) (*http.
 
 		}
 
+		if params.ExternalProductId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_product_id", *params.ExternalProductId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.CustomerId != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
@@ -12084,6 +18363,30 @@ func NewCheckoutsListRequest(server string, params *CheckoutsListParams) (*http.
 		if params.Query != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CreatedAfter != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "created_after", *params.CreatedAfter, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CreatedBefore != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "created_before", *params.CreatedBefore, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -12456,6 +18759,30 @@ func NewCustomFieldsListRequest(server string, params *CustomFieldsListParams) (
 
 		}
 
+		if params.CatalogId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "catalog_id", *params.CatalogId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CatalogStatus != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "catalog_status", *params.CatalogStatus, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.Page != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
@@ -12737,6 +19064,18 @@ func NewCustomerMetersListRequest(server string, params *CustomerMetersListParam
 
 		}
 
+		if params.ExternalMeterId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_meter_id", *params.ExternalMeterId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
 		if params.Page != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
@@ -12780,6 +19119,80 @@ func NewCustomerMetersListRequest(server string, params *CustomerMetersListParam
 	}
 
 	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewCustomerMetersCreditsRequest calls the generic CustomerMetersCredits builder with application/json body
+func NewCustomerMetersCreditsRequest(server string, body CustomerMetersCreditsJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewCustomerMetersCreditsRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewCustomerMetersCreditsRequestWithBody constructs an http.Request for the CustomerMetersCredits method, with any body, and a specified content type
+func NewCustomerMetersCreditsRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/customer-meters/credits")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewCustomerMetersReverseCreditRequest constructs an http.Request for the CustomerMetersReverseCredit method
+func NewCustomerMetersReverseCreditRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/v1/customer-meters/credits/%s/reverse", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
 	if err != nil {
 		return nil, err
 	}
@@ -13628,6448 +20041,6 @@ func NewCustomerPortalLicenseKeysListRequest(server string, params *CustomerPort
 		if params.Limit != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalLicenseKeysActivateRequest calls the generic CustomerPortalLicenseKeysActivate builder with application/json body
-func NewCustomerPortalLicenseKeysActivateRequest(server string, body CustomerPortalLicenseKeysActivateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalLicenseKeysActivateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerPortalLicenseKeysActivateRequestWithBody constructs an http.Request for the CustomerPortalLicenseKeysActivate method, with any body, and a specified content type
-func NewCustomerPortalLicenseKeysActivateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/license-keys/activate")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerPortalLicenseKeysDeactivateRequest calls the generic CustomerPortalLicenseKeysDeactivate builder with application/json body
-func NewCustomerPortalLicenseKeysDeactivateRequest(server string, body CustomerPortalLicenseKeysDeactivateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalLicenseKeysDeactivateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerPortalLicenseKeysDeactivateRequestWithBody constructs an http.Request for the CustomerPortalLicenseKeysDeactivate method, with any body, and a specified content type
-func NewCustomerPortalLicenseKeysDeactivateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/license-keys/deactivate")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerPortalLicenseKeysValidateRequest calls the generic CustomerPortalLicenseKeysValidate builder with application/json body
-func NewCustomerPortalLicenseKeysValidateRequest(server string, body CustomerPortalLicenseKeysValidateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalLicenseKeysValidateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerPortalLicenseKeysValidateRequestWithBody constructs an http.Request for the CustomerPortalLicenseKeysValidate method, with any body, and a specified content type
-func NewCustomerPortalLicenseKeysValidateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/license-keys/validate")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerPortalLicenseKeysGetRequest constructs an http.Request for the CustomerPortalLicenseKeysGet method
-func NewCustomerPortalLicenseKeysGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/license-keys/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalLicenseKeysRotateRequest constructs an http.Request for the CustomerPortalLicenseKeysRotate method
-func NewCustomerPortalLicenseKeysRotateRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/license-keys/%s/rotate", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalMembersListMembersRequest constructs an http.Request for the CustomerPortalMembersListMembers method
-func NewCustomerPortalMembersListMembersRequest(server string, params *CustomerPortalMembersListMembersParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/members")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalMembersAddMemberRequest calls the generic CustomerPortalMembersAddMember builder with application/json body
-func NewCustomerPortalMembersAddMemberRequest(server string, body CustomerPortalMembersAddMemberJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalMembersAddMemberRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerPortalMembersAddMemberRequestWithBody constructs an http.Request for the CustomerPortalMembersAddMember method, with any body, and a specified content type
-func NewCustomerPortalMembersAddMemberRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/members")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerPortalMembersRemoveMemberRequest constructs an http.Request for the CustomerPortalMembersRemoveMember method
-func NewCustomerPortalMembersRemoveMemberRequest(server string, id openapi_types.UUID) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/members/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalMembersUpdateMemberRequest calls the generic CustomerPortalMembersUpdateMember builder with application/json body
-func NewCustomerPortalMembersUpdateMemberRequest(server string, id openapi_types.UUID, body CustomerPortalMembersUpdateMemberJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalMembersUpdateMemberRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewCustomerPortalMembersUpdateMemberRequestWithBody constructs an http.Request for the CustomerPortalMembersUpdateMember method, with any body, and a specified content type
-func NewCustomerPortalMembersUpdateMemberRequestWithBody(server string, id openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/members/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerPortalCustomerMetersListRequest constructs an http.Request for the CustomerPortalCustomerMetersList method
-func NewCustomerPortalCustomerMetersListRequest(server string, params *CustomerPortalCustomerMetersListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/meters/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.MeterId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "meter_id", *params.MeterId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalCustomerMetersGetRequest constructs an http.Request for the CustomerPortalCustomerMetersGet method
-func NewCustomerPortalCustomerMetersGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/meters/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalOrdersListRequest constructs an http.Request for the CustomerPortalOrdersList method
-func NewCustomerPortalOrdersListRequest(server string, params *CustomerPortalOrdersListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/orders/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.ProductId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "product_id", *params.ProductId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ProductBillingType != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "product_billing_type", *params.ProductBillingType, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SubscriptionId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "subscription_id", *params.SubscriptionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalOrdersGetRequest constructs an http.Request for the CustomerPortalOrdersGet method
-func NewCustomerPortalOrdersGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/orders/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalOrdersUpdateRequest calls the generic CustomerPortalOrdersUpdate builder with application/json body
-func NewCustomerPortalOrdersUpdateRequest(server string, id string, body CustomerPortalOrdersUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalOrdersUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewCustomerPortalOrdersUpdateRequestWithBody constructs an http.Request for the CustomerPortalOrdersUpdate method, with any body, and a specified content type
-func NewCustomerPortalOrdersUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/orders/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerPortalOrdersInvoiceRequest constructs an http.Request for the CustomerPortalOrdersInvoice method
-func NewCustomerPortalOrdersInvoiceRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/orders/%s/invoice", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalOrdersGenerateInvoiceRequest constructs an http.Request for the CustomerPortalOrdersGenerateInvoice method
-func NewCustomerPortalOrdersGenerateInvoiceRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/orders/%s/invoice", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalOrdersReceiptRequest constructs an http.Request for the CustomerPortalOrdersReceipt method
-func NewCustomerPortalOrdersReceiptRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/orders/%s/receipt", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalOrganizationsGetRequest constructs an http.Request for the CustomerPortalOrganizationsGet method
-func NewCustomerPortalOrganizationsGetRequest(server string, slug string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "slug", slug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/organizations/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSeatsListSeatsRequest constructs an http.Request for the CustomerPortalSeatsListSeats method
-func NewCustomerPortalSeatsListSeatsRequest(server string, params *CustomerPortalSeatsListSeatsParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/seats")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.SubscriptionId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "subscription_id", *params.SubscriptionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.OrderId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "order_id", *params.OrderId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSeatsAssignSeatRequest calls the generic CustomerPortalSeatsAssignSeat builder with application/json body
-func NewCustomerPortalSeatsAssignSeatRequest(server string, body CustomerPortalSeatsAssignSeatJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalSeatsAssignSeatRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerPortalSeatsAssignSeatRequestWithBody constructs an http.Request for the CustomerPortalSeatsAssignSeat method, with any body, and a specified content type
-func NewCustomerPortalSeatsAssignSeatRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/seats")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerPortalSeatsListClaimedSubscriptionsRequest constructs an http.Request for the CustomerPortalSeatsListClaimedSubscriptions method
-func NewCustomerPortalSeatsListClaimedSubscriptionsRequest(server string, params *CustomerPortalSeatsListClaimedSubscriptionsParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/seats/subscriptions")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSeatsRevokeSeatRequest constructs an http.Request for the CustomerPortalSeatsRevokeSeat method
-func NewCustomerPortalSeatsRevokeSeatRequest(server string, seatId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "seat_id", seatId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/seats/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSeatsResendInvitationRequest constructs an http.Request for the CustomerPortalSeatsResendInvitation method
-func NewCustomerPortalSeatsResendInvitationRequest(server string, seatId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "seat_id", seatId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/seats/%s/resend", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSubscriptionsListRequest constructs an http.Request for the CustomerPortalSubscriptionsList method
-func NewCustomerPortalSubscriptionsListRequest(server string, params *CustomerPortalSubscriptionsListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/subscriptions/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.ProductId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "product_id", *params.ProductId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Active != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "active", *params.Active, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSubscriptionsCancelRequest constructs an http.Request for the CustomerPortalSubscriptionsCancel method
-func NewCustomerPortalSubscriptionsCancelRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/subscriptions/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSubscriptionsGetRequest constructs an http.Request for the CustomerPortalSubscriptionsGet method
-func NewCustomerPortalSubscriptionsGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/subscriptions/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerPortalSubscriptionsUpdateRequest calls the generic CustomerPortalSubscriptionsUpdate builder with application/json body
-func NewCustomerPortalSubscriptionsUpdateRequest(server string, id string, body CustomerPortalSubscriptionsUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerPortalSubscriptionsUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewCustomerPortalSubscriptionsUpdateRequestWithBody constructs an http.Request for the CustomerPortalSubscriptionsUpdate method, with any body, and a specified content type
-func NewCustomerPortalSubscriptionsUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-portal/subscriptions/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerSeatsListSeatsRequest constructs an http.Request for the CustomerSeatsListSeats method
-func NewCustomerSeatsListSeatsRequest(server string, params *CustomerSeatsListSeatsParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-seats")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.SubscriptionId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "subscription_id", *params.SubscriptionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.OrderId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "order_id", *params.OrderId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerSeatsAssignSeatRequest calls the generic CustomerSeatsAssignSeat builder with application/json body
-func NewCustomerSeatsAssignSeatRequest(server string, body CustomerSeatsAssignSeatJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerSeatsAssignSeatRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerSeatsAssignSeatRequestWithBody constructs an http.Request for the CustomerSeatsAssignSeat method, with any body, and a specified content type
-func NewCustomerSeatsAssignSeatRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-seats")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerSeatsClaimSeatRequest calls the generic CustomerSeatsClaimSeat builder with application/json body
-func NewCustomerSeatsClaimSeatRequest(server string, body CustomerSeatsClaimSeatJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerSeatsClaimSeatRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerSeatsClaimSeatRequestWithBody constructs an http.Request for the CustomerSeatsClaimSeat method, with any body, and a specified content type
-func NewCustomerSeatsClaimSeatRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-seats/claim")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomerSeatsGetClaimInfoRequest constructs an http.Request for the CustomerSeatsGetClaimInfo method
-func NewCustomerSeatsGetClaimInfoRequest(server string, invitationToken string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "invitation_token", invitationToken, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-seats/claim/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerSeatsRevokeSeatRequest constructs an http.Request for the CustomerSeatsRevokeSeat method
-func NewCustomerSeatsRevokeSeatRequest(server string, seatId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "seat_id", seatId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-seats/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerSeatsResendInvitationRequest constructs an http.Request for the CustomerSeatsResendInvitation method
-func NewCustomerSeatsResendInvitationRequest(server string, seatId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "seat_id", seatId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-seats/%s/resend", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomerSessionsCreateRequest calls the generic CustomerSessionsCreate builder with application/json body
-func NewCustomerSessionsCreateRequest(server string, body CustomerSessionsCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomerSessionsCreateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomerSessionsCreateRequestWithBody constructs an http.Request for the CustomerSessionsCreate method, with any body, and a specified content type
-func NewCustomerSessionsCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customer-sessions/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersListRequest constructs an http.Request for the CustomersList method
-func NewCustomersListRequest(server string, params *CustomersListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Email != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "email", *params.Email, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Active != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "active", *params.Active, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Metadata != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("deepObject", true, "metadata", *params.Metadata, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersCreateRequest calls the generic CustomersCreate builder with application/json body
-func NewCustomersCreateRequest(server string, body CustomersCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomersCreateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewCustomersCreateRequestWithBody constructs an http.Request for the CustomersCreate method, with any body, and a specified content type
-func NewCustomersCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersDeleteExternalRequest constructs an http.Request for the CustomersDeleteExternal method
-func NewCustomersDeleteExternalRequest(server string, externalId string, params *CustomersDeleteExternalParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Anonymize != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "anonymize", *params.Anonymize, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersGetExternalRequest constructs an http.Request for the CustomersGetExternal method
-func NewCustomersGetExternalRequest(server string, externalId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersUpdateExternalRequest calls the generic CustomersUpdateExternal builder with application/json body
-func NewCustomersUpdateExternalRequest(server string, externalId string, body CustomersUpdateExternalJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomersUpdateExternalRequestWithBody(server, externalId, "application/json", bodyReader)
-}
-
-// NewCustomersUpdateExternalRequestWithBody constructs an http.Request for the CustomersUpdateExternal method, with any body, and a specified content type
-func NewCustomersUpdateExternalRequestWithBody(server string, externalId string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersMembersListExternalRequest constructs an http.Request for the CustomersMembersListExternal method
-func NewCustomersMembersListExternalRequest(server string, externalId string, params *CustomersMembersListExternalParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s/members", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Role != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "role", *params.Role, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersMembersCreateExternalRequest calls the generic CustomersMembersCreateExternal builder with application/json body
-func NewCustomersMembersCreateExternalRequest(server string, externalId string, body CustomersMembersCreateExternalJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomersMembersCreateExternalRequestWithBody(server, externalId, "application/json", bodyReader)
-}
-
-// NewCustomersMembersCreateExternalRequestWithBody constructs an http.Request for the CustomersMembersCreateExternal method, with any body, and a specified content type
-func NewCustomersMembersCreateExternalRequestWithBody(server string, externalId string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s/members", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersMembersDeleteExternalRequest constructs an http.Request for the CustomersMembersDeleteExternal method
-func NewCustomersMembersDeleteExternalRequest(server string, externalId string, memberExternalId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	var pathParam1 string
-
-	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "member_external_id", memberExternalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s/members/%s", pathParam0, pathParam1)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersMembersGetExternalRequest constructs an http.Request for the CustomersMembersGetExternal method
-func NewCustomersMembersGetExternalRequest(server string, externalId string, memberExternalId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	var pathParam1 string
-
-	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "member_external_id", memberExternalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s/members/%s", pathParam0, pathParam1)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersMembersUpdateExternalRequest calls the generic CustomersMembersUpdateExternal builder with application/json body
-func NewCustomersMembersUpdateExternalRequest(server string, externalId string, memberExternalId string, body CustomersMembersUpdateExternalJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomersMembersUpdateExternalRequestWithBody(server, externalId, memberExternalId, "application/json", bodyReader)
-}
-
-// NewCustomersMembersUpdateExternalRequestWithBody constructs an http.Request for the CustomersMembersUpdateExternal method, with any body, and a specified content type
-func NewCustomersMembersUpdateExternalRequestWithBody(server string, externalId string, memberExternalId string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	var pathParam1 string
-
-	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "member_external_id", memberExternalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s/members/%s", pathParam0, pathParam1)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersListPaymentMethodsExternalRequest constructs an http.Request for the CustomersListPaymentMethodsExternal method
-func NewCustomersListPaymentMethodsExternalRequest(server string, externalId string, params *CustomersListPaymentMethodsExternalParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s/payment-methods", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersGetStateExternalRequest constructs an http.Request for the CustomersGetStateExternal method
-func NewCustomersGetStateExternalRequest(server string, externalId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "external_id", externalId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/external/%s/state", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersDeleteRequest constructs an http.Request for the CustomersDelete method
-func NewCustomersDeleteRequest(server string, id string, params *CustomersDeleteParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Anonymize != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "anonymize", *params.Anonymize, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersGetRequest constructs an http.Request for the CustomersGet method
-func NewCustomersGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersUpdateRequest calls the generic CustomersUpdate builder with application/json body
-func NewCustomersUpdateRequest(server string, id string, body CustomersUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomersUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewCustomersUpdateRequestWithBody constructs an http.Request for the CustomersUpdate method, with any body, and a specified content type
-func NewCustomersUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersMembersListRequest constructs an http.Request for the CustomersMembersList method
-func NewCustomersMembersListRequest(server string, id string, params *CustomersMembersListParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s/members", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Role != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "role", *params.Role, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersMembersCreateRequest calls the generic CustomersMembersCreate builder with application/json body
-func NewCustomersMembersCreateRequest(server string, id string, body CustomersMembersCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomersMembersCreateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewCustomersMembersCreateRequestWithBody constructs an http.Request for the CustomersMembersCreate method, with any body, and a specified content type
-func NewCustomersMembersCreateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s/members", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersMembersDeleteRequest constructs an http.Request for the CustomersMembersDelete method
-func NewCustomersMembersDeleteRequest(server string, id string, memberId openapi_types.UUID) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	var pathParam1 string
-
-	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "member_id", memberId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s/members/%s", pathParam0, pathParam1)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersMembersGetRequest constructs an http.Request for the CustomersMembersGet method
-func NewCustomersMembersGetRequest(server string, id string, memberId openapi_types.UUID) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	var pathParam1 string
-
-	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "member_id", memberId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s/members/%s", pathParam0, pathParam1)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersMembersUpdateRequest calls the generic CustomersMembersUpdate builder with application/json body
-func NewCustomersMembersUpdateRequest(server string, id string, memberId openapi_types.UUID, body CustomersMembersUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewCustomersMembersUpdateRequestWithBody(server, id, memberId, "application/json", bodyReader)
-}
-
-// NewCustomersMembersUpdateRequestWithBody constructs an http.Request for the CustomersMembersUpdate method, with any body, and a specified content type
-func NewCustomersMembersUpdateRequestWithBody(server string, id string, memberId openapi_types.UUID, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	var pathParam1 string
-
-	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "member_id", memberId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s/members/%s", pathParam0, pathParam1)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewCustomersListPaymentMethodsRequest constructs an http.Request for the CustomersListPaymentMethods method
-func NewCustomersListPaymentMethodsRequest(server string, id string, params *CustomersListPaymentMethodsParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s/payment-methods", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewCustomersGetStateRequest constructs an http.Request for the CustomersGetState method
-func NewCustomersGetStateRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/customers/%s/state", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewDiscountsListRequest constructs an http.Request for the DiscountsList method
-func NewDiscountsListRequest(server string, params *DiscountsListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/discounts/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewDiscountsCreateRequest calls the generic DiscountsCreate builder with application/json body
-func NewDiscountsCreateRequest(server string, body DiscountsCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewDiscountsCreateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewDiscountsCreateRequestWithBody constructs an http.Request for the DiscountsCreate method, with any body, and a specified content type
-func NewDiscountsCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/discounts/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewDiscountsDeleteRequest constructs an http.Request for the DiscountsDelete method
-func NewDiscountsDeleteRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/discounts/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewDiscountsGetRequest constructs an http.Request for the DiscountsGet method
-func NewDiscountsGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/discounts/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewDiscountsUpdateRequest calls the generic DiscountsUpdate builder with application/json body
-func NewDiscountsUpdateRequest(server string, id string, body DiscountsUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewDiscountsUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewDiscountsUpdateRequestWithBody constructs an http.Request for the DiscountsUpdate method, with any body, and a specified content type
-func NewDiscountsUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/discounts/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewDisputesListRequest constructs an http.Request for the DisputesList method
-func NewDisputesListRequest(server string, params *DisputesListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/disputes/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.OrderId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "order_id", *params.OrderId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Status != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "status", *params.Status, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewDisputesGetRequest constructs an http.Request for the DisputesGet method
-func NewDisputesGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/disputes/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewDisputesAcceptRequest constructs an http.Request for the DisputesAccept method
-func NewDisputesAcceptRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/disputes/%s/accept", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewEventTypesListRequest constructs an http.Request for the EventTypesList method
-func NewEventTypesListRequest(server string, params *EventTypesListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/event-types/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ExternalCustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_customer_id", *params.ExternalCustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.RootEvents != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "root_events", *params.RootEvents, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ParentId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "parent_id", *params.ParentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Source != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "source", *params.Source, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewEventTypesUpdateRequest calls the generic EventTypesUpdate builder with application/json body
-func NewEventTypesUpdateRequest(server string, id string, body EventTypesUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewEventTypesUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewEventTypesUpdateRequestWithBody constructs an http.Request for the EventTypesUpdate method, with any body, and a specified content type
-func NewEventTypesUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/event-types/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewEventsListRequest constructs an http.Request for the EventsList method
-func NewEventsListRequest(server string, params *EventsListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/events/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Filter != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "filter", *params.Filter, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.StartTimestamp != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start_timestamp", *params.StartTimestamp, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.EndTimestamp != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "end_timestamp", *params.EndTimestamp, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ExternalCustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_customer_id", *params.ExternalCustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.MeterId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "meter_id", *params.MeterId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Name != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "name", *params.Name, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Source != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "source", *params.Source, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ParentId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "parent_id", *params.ParentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Depth != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "depth", *params.Depth, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Metadata != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("deepObject", true, "metadata", *params.Metadata, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewEventsIngestRequest calls the generic EventsIngest builder with application/json body
-func NewEventsIngestRequest(server string, body EventsIngestJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewEventsIngestRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewEventsIngestRequestWithBody constructs an http.Request for the EventsIngest method, with any body, and a specified content type
-func NewEventsIngestRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/events/ingest")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewEventsListNamesRequest constructs an http.Request for the EventsListNames method
-func NewEventsListNamesRequest(server string, params *EventsListNamesParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/events/names")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ExternalCustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_customer_id", *params.ExternalCustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Source != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "source", *params.Source, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewEventsGetRequest constructs an http.Request for the EventsGet method
-func NewEventsGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/events/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewFilesListRequest constructs an http.Request for the FilesList method
-func NewFilesListRequest(server string, params *FilesListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/files/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Ids != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "ids", *params.Ids, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewFilesCreateRequest calls the generic FilesCreate builder with application/json body
-func NewFilesCreateRequest(server string, body FilesCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewFilesCreateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewFilesCreateRequestWithBody constructs an http.Request for the FilesCreate method, with any body, and a specified content type
-func NewFilesCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/files/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewFilesDeleteRequest constructs an http.Request for the FilesDelete method
-func NewFilesDeleteRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/files/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewFilesUpdateRequest calls the generic FilesUpdate builder with application/json body
-func NewFilesUpdateRequest(server string, id string, body FilesUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewFilesUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewFilesUpdateRequestWithBody constructs an http.Request for the FilesUpdate method, with any body, and a specified content type
-func NewFilesUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/files/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewFilesUploadedRequest calls the generic FilesUploaded builder with application/json body
-func NewFilesUploadedRequest(server string, id string, body FilesUploadedJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewFilesUploadedRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewFilesUploadedRequestWithBody constructs an http.Request for the FilesUploaded method, with any body, and a specified content type
-func NewFilesUploadedRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/files/%s/uploaded", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewLicenseKeysListRequest constructs an http.Request for the LicenseKeysList method
-func NewLicenseKeysListRequest(server string, params *LicenseKeysListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.BenefitId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "benefit_id", *params.BenefitId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Status != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "status", *params.Status, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewLicenseKeysActivateRequest calls the generic LicenseKeysActivate builder with application/json body
-func NewLicenseKeysActivateRequest(server string, body LicenseKeysActivateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewLicenseKeysActivateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewLicenseKeysActivateRequestWithBody constructs an http.Request for the LicenseKeysActivate method, with any body, and a specified content type
-func NewLicenseKeysActivateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/activate")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewLicenseKeysDeactivateRequest calls the generic LicenseKeysDeactivate builder with application/json body
-func NewLicenseKeysDeactivateRequest(server string, body LicenseKeysDeactivateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewLicenseKeysDeactivateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewLicenseKeysDeactivateRequestWithBody constructs an http.Request for the LicenseKeysDeactivate method, with any body, and a specified content type
-func NewLicenseKeysDeactivateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/deactivate")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewLicenseKeysValidateRequest calls the generic LicenseKeysValidate builder with application/json body
-func NewLicenseKeysValidateRequest(server string, body LicenseKeysValidateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewLicenseKeysValidateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewLicenseKeysValidateRequestWithBody constructs an http.Request for the LicenseKeysValidate method, with any body, and a specified content type
-func NewLicenseKeysValidateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/validate")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewLicenseKeysGetRequest constructs an http.Request for the LicenseKeysGet method
-func NewLicenseKeysGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewLicenseKeysUpdateRequest calls the generic LicenseKeysUpdate builder with application/json body
-func NewLicenseKeysUpdateRequest(server string, id string, body LicenseKeysUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewLicenseKeysUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewLicenseKeysUpdateRequestWithBody constructs an http.Request for the LicenseKeysUpdate method, with any body, and a specified content type
-func NewLicenseKeysUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewLicenseKeysGetActivationRequest constructs an http.Request for the LicenseKeysGetActivation method
-func NewLicenseKeysGetActivationRequest(server string, id string, activationId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	var pathParam1 string
-
-	pathParam1, err = runtime.StyleParamWithOptions("simple", false, "activation_id", activationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/%s/activations/%s", pathParam0, pathParam1)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewLicenseKeysRotateRequest constructs an http.Request for the LicenseKeysRotate method
-func NewLicenseKeysRotateRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/license-keys/%s/rotate", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewMetersListRequest constructs an http.Request for the MetersList method
-func NewMetersListRequest(server string, params *MetersListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/meters/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Query != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "query", *params.Query, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.IsArchived != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "is_archived", *params.IsArchived, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Metadata != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("deepObject", true, "metadata", *params.Metadata, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewMetersCreateRequest calls the generic MetersCreate builder with application/json body
-func NewMetersCreateRequest(server string, body MetersCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewMetersCreateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewMetersCreateRequestWithBody constructs an http.Request for the MetersCreate method, with any body, and a specified content type
-func NewMetersCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/meters/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewMetersGetRequest constructs an http.Request for the MetersGet method
-func NewMetersGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/meters/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewMetersUpdateRequest calls the generic MetersUpdate builder with application/json body
-func NewMetersUpdateRequest(server string, id string, body MetersUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewMetersUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewMetersUpdateRequestWithBody constructs an http.Request for the MetersUpdate method, with any body, and a specified content type
-func NewMetersUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/meters/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewMetersQuantitiesRequest constructs an http.Request for the MetersQuantities method
-func NewMetersQuantitiesRequest(server string, id string, params *MetersQuantitiesParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/meters/%s/quantities", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start_timestamp", params.StartTimestamp, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "date-time"}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "end_timestamp", params.EndTimestamp, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "date-time"}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "interval", params.Interval, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if params.Timezone != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "timezone", *params.Timezone, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ExternalCustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_customer_id", *params.ExternalCustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerAggregationFunction != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_aggregation_function", *params.CustomerAggregationFunction, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Metadata != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("deepObject", true, "metadata", *params.Metadata, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewMetricsGetRequest constructs an http.Request for the MetricsGet method
-func NewMetricsGetRequest(server string, params *MetricsGetParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/metrics/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "start_date", params.StartDate, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "date"}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "end_date", params.EndDate, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "date"}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if params.Timezone != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "timezone", *params.Timezone, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "interval", params.Interval, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ProductId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "product_id", *params.ProductId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.BillingType != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "billing_type", *params.BillingType, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Metrics != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "metrics", *params.Metrics, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewMetricsLimitsRequest constructs an http.Request for the MetricsLimits method
-func NewMetricsLimitsRequest(server string) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/metrics/limits")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOauth2AuthorizeRequest constructs an http.Request for the Oauth2Authorize method
-func NewOauth2AuthorizeRequest(server string) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/authorize")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOauth2IntrospectTokenRequestWithFormdataBody calls the generic Oauth2IntrospectToken builder with application/x-www-form-urlencoded body
-func NewOauth2IntrospectTokenRequestWithFormdataBody(server string, body Oauth2IntrospectTokenFormdataRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	bodyStr, err := runtime.MarshalForm(body, nil)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = strings.NewReader(bodyStr.Encode())
-	return NewOauth2IntrospectTokenRequestWithBody(server, "application/x-www-form-urlencoded", bodyReader)
-}
-
-// NewOauth2IntrospectTokenRequestWithBody constructs an http.Request for the Oauth2IntrospectToken method, with any body, and a specified content type
-func NewOauth2IntrospectTokenRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/introspect")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOauth2ClientsOauth2CreateClientRequest calls the generic Oauth2ClientsOauth2CreateClient builder with application/json body
-func NewOauth2ClientsOauth2CreateClientRequest(server string, body Oauth2ClientsOauth2CreateClientJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewOauth2ClientsOauth2CreateClientRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewOauth2ClientsOauth2CreateClientRequestWithBody constructs an http.Request for the Oauth2ClientsOauth2CreateClient method, with any body, and a specified content type
-func NewOauth2ClientsOauth2CreateClientRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/register")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOauth2ClientsOauth2DeleteClientRequest constructs an http.Request for the Oauth2ClientsOauth2DeleteClient method
-func NewOauth2ClientsOauth2DeleteClientRequest(server string, clientId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "client_id", clientId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/register/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodDelete, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOauth2ClientsOauth2GetClientRequest constructs an http.Request for the Oauth2ClientsOauth2GetClient method
-func NewOauth2ClientsOauth2GetClientRequest(server string, clientId string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "client_id", clientId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/register/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOauth2ClientsOauth2UpdateClientRequest calls the generic Oauth2ClientsOauth2UpdateClient builder with application/json body
-func NewOauth2ClientsOauth2UpdateClientRequest(server string, clientId string, body Oauth2ClientsOauth2UpdateClientJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewOauth2ClientsOauth2UpdateClientRequestWithBody(server, clientId, "application/json", bodyReader)
-}
-
-// NewOauth2ClientsOauth2UpdateClientRequestWithBody constructs an http.Request for the Oauth2ClientsOauth2UpdateClient method, with any body, and a specified content type
-func NewOauth2ClientsOauth2UpdateClientRequestWithBody(server string, clientId string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "client_id", clientId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/register/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPut, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOauth2RevokeTokenRequestWithFormdataBody calls the generic Oauth2RevokeToken builder with application/x-www-form-urlencoded body
-func NewOauth2RevokeTokenRequestWithFormdataBody(server string, body Oauth2RevokeTokenFormdataRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	bodyStr, err := runtime.MarshalForm(body, nil)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = strings.NewReader(bodyStr.Encode())
-	return NewOauth2RevokeTokenRequestWithBody(server, "application/x-www-form-urlencoded", bodyReader)
-}
-
-// NewOauth2RevokeTokenRequestWithBody constructs an http.Request for the Oauth2RevokeToken method, with any body, and a specified content type
-func NewOauth2RevokeTokenRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/revoke")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOauth2RequestTokenRequestWithFormdataBody calls the generic Oauth2RequestToken builder with application/x-www-form-urlencoded body
-func NewOauth2RequestTokenRequestWithFormdataBody(server string, body Oauth2RequestTokenFormdataRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	bodyStr, err := runtime.MarshalForm(body, nil)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = strings.NewReader(bodyStr.Encode())
-	return NewOauth2RequestTokenRequestWithBody(server, "application/x-www-form-urlencoded", bodyReader)
-}
-
-// NewOauth2RequestTokenRequestWithBody constructs an http.Request for the Oauth2RequestToken method, with any body, and a specified content type
-func NewOauth2RequestTokenRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/token")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOauth2UserinfoRequest constructs an http.Request for the Oauth2Userinfo method
-func NewOauth2UserinfoRequest(server string) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/oauth2/userinfo")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrdersListRequest constructs an http.Request for the OrdersList method
-func NewOrdersListRequest(server string, params *OrdersListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ProductId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "product_id", *params.ProductId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ProductBillingType != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "product_billing_type", *params.ProductBillingType, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.DiscountId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "discount_id", *params.DiscountId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ExternalCustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "external_customer_id", *params.ExternalCustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CheckoutId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "checkout_id", *params.CheckoutId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.SubscriptionId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "subscription_id", *params.SubscriptionId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Status != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "status", *params.Status, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CreatedAfter != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "created_after", *params.CreatedAfter, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CreatedBefore != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "created_before", *params.CreatedBefore, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Metadata != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("deepObject", true, "metadata", *params.Metadata, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrdersCreateRequest calls the generic OrdersCreate builder with application/json body
-func NewOrdersCreateRequest(server string, body OrdersCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewOrdersCreateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewOrdersCreateRequestWithBody constructs an http.Request for the OrdersCreate method, with any body, and a specified content type
-func NewOrdersCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOrdersExportRequest constructs an http.Request for the OrdersExport method
-func NewOrdersExportRequest(server string, params *OrdersExportParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/export")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.ProductId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "product_id", *params.ProductId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Status != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "status", *params.Status, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CreatedAfter != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "created_after", *params.CreatedAfter, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CreatedBefore != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "created_before", *params.CreatedBefore, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Timezone != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "timezone", *params.Timezone, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Columns != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "columns", *params.Columns, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrdersGetRequest constructs an http.Request for the OrdersGet method
-func NewOrdersGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrdersUpdateRequest calls the generic OrdersUpdate builder with application/json body
-func NewOrdersUpdateRequest(server string, id string, body OrdersUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewOrdersUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewOrdersUpdateRequestWithBody constructs an http.Request for the OrdersUpdate method, with any body, and a specified content type
-func NewOrdersUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOrdersFinalizeRequest calls the generic OrdersFinalize builder with application/json body
-func NewOrdersFinalizeRequest(server string, id string, body OrdersFinalizeJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewOrdersFinalizeRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewOrdersFinalizeRequestWithBody constructs an http.Request for the OrdersFinalize method, with any body, and a specified content type
-func NewOrdersFinalizeRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/%s/finalize", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOrdersInvoiceRequest constructs an http.Request for the OrdersInvoice method
-func NewOrdersInvoiceRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/%s/invoice", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrdersGenerateInvoiceRequest constructs an http.Request for the OrdersGenerateInvoice method
-func NewOrdersGenerateInvoiceRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/%s/invoice", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrdersReceiptRequest constructs an http.Request for the OrdersReceipt method
-func NewOrdersReceiptRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/orders/%s/receipt", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrganizationsListRequest constructs an http.Request for the OrganizationsList method
-func NewOrganizationsListRequest(server string, params *OrganizationsListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/organizations/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Slug != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "slug", *params.Slug, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrganizationsCreateRequest calls the generic OrganizationsCreate builder with application/json body
-func NewOrganizationsCreateRequest(server string, body OrganizationsCreateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewOrganizationsCreateRequestWithBody(server, "application/json", bodyReader)
-}
-
-// NewOrganizationsCreateRequestWithBody constructs an http.Request for the OrganizationsCreate method, with any body, and a specified content type
-func NewOrganizationsCreateRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/organizations/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewOrganizationsGetRequest constructs an http.Request for the OrganizationsGet method
-func NewOrganizationsGetRequest(server string, id string) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/organizations/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	return req, nil
-}
-
-// NewOrganizationsUpdateRequest calls the generic OrganizationsUpdate builder with application/json body
-func NewOrganizationsUpdateRequest(server string, id string, body OrganizationsUpdateJSONRequestBody) (*http.Request, error) {
-	var bodyReader io.Reader
-	buf, err := json.Marshal(body)
-	if err != nil {
-		return nil, err
-	}
-	bodyReader = bytes.NewReader(buf)
-	return NewOrganizationsUpdateRequestWithBody(server, id, "application/json", bodyReader)
-}
-
-// NewOrganizationsUpdateRequestWithBody constructs an http.Request for the OrganizationsUpdate method, with any body, and a specified content type
-func NewOrganizationsUpdateRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: "uuid4"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/organizations/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodPatch, queryURL.String(), body)
-	if err != nil {
-		return nil, err
-	}
-
-	req.Header.Add("Content-Type", contentType)
-
-	return req, nil
-}
-
-// NewPaymentsListRequest constructs an http.Request for the PaymentsList method
-func NewPaymentsListRequest(server string, params *PaymentsListParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/v1/payments/")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.OrganizationId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "organization_id", *params.OrganizationId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CheckoutId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "checkout_id", *params.CheckoutId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.OrderId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "order_id", *params.OrderId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerId != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_id", *params.CustomerId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Status != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "status", *params.Status, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Method != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "method", *params.Method, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.CustomerEmail != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "customer_email", *params.CustomerEmail, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "array", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Sorting != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "sorting", *params.Sorting, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {

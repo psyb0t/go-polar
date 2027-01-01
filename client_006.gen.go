@@ -11,7 +11,10918 @@ import (
 	"net/http"
 	"net/url"
 	"strings"
+
+	openapi_types "github.com/oapi-codegen/runtime/types"
 )
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MetersQuantitiesResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MetricsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *MetricsResponse
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r MetricsGetResponse) GetJSON200() *MetricsResponse {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r MetricsGetResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r MetricsGetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MetricsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MetricsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MetricsGetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type MetricsLimitsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *MetricsLimits
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r MetricsLimitsResponse) GetJSON200() *MetricsLimits {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r MetricsLimitsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r MetricsLimitsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r MetricsLimitsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r MetricsLimitsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2AuthorizeResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Oauth2Authorize200JSONResponseBody
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2AuthorizeResponse) GetJSON200() *Oauth2Authorize200JSONResponseBody {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2AuthorizeResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2AuthorizeResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2AuthorizeResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2AuthorizeResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2IntrospectTokenResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *IntrospectTokenResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2IntrospectTokenResponse) GetJSON200() *IntrospectTokenResponse {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2IntrospectTokenResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2IntrospectTokenResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2IntrospectTokenResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2IntrospectTokenResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2ClientsOauth2CreateClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *json.RawMessage
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2ClientsOauth2CreateClientResponse) GetJSON200() *json.RawMessage {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r Oauth2ClientsOauth2CreateClientResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2ClientsOauth2CreateClientResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2ClientsOauth2CreateClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2ClientsOauth2CreateClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2ClientsOauth2CreateClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2ClientsOauth2DeleteClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r Oauth2ClientsOauth2DeleteClientResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2ClientsOauth2DeleteClientResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2ClientsOauth2DeleteClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2ClientsOauth2DeleteClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2ClientsOauth2DeleteClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2ClientsOauth2GetClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *json.RawMessage
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2ClientsOauth2GetClientResponse) GetJSON200() *json.RawMessage {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r Oauth2ClientsOauth2GetClientResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2ClientsOauth2GetClientResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2ClientsOauth2GetClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2ClientsOauth2GetClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2ClientsOauth2GetClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2ClientsOauth2UpdateClientResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *json.RawMessage
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2ClientsOauth2UpdateClientResponse) GetJSON200() *json.RawMessage {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r Oauth2ClientsOauth2UpdateClientResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2ClientsOauth2UpdateClientResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2ClientsOauth2UpdateClientResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2ClientsOauth2UpdateClientResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2ClientsOauth2UpdateClientResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2RevokeTokenResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *RevokeTokenResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2RevokeTokenResponse) GetJSON200() *RevokeTokenResponse {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2RevokeTokenResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2RevokeTokenResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2RevokeTokenResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2RevokeTokenResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2RequestTokenResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *TokenResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2RequestTokenResponse) GetJSON200() *TokenResponse {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2RequestTokenResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2RequestTokenResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2RequestTokenResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2RequestTokenResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type Oauth2UserinfoResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Oauth2Userinfo200JSONResponseBody
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r Oauth2UserinfoResponse) GetJSON200() *Oauth2Userinfo200JSONResponseBody {
+	return r.JSON200
+}
+
+// GetBody returns the raw response body bytes
+func (r Oauth2UserinfoResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r Oauth2UserinfoResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r Oauth2UserinfoResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r Oauth2UserinfoResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceOrder
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrdersListResponse) GetJSON200() *ListResourceOrder {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersListResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersCreateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *Order
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *OffSessionChargesNotEnabled
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r OrdersCreateResponse) GetJSON201() *Order {
+	return r.JSON201
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrdersCreateResponse) GetJSON403() *OffSessionChargesNotEnabled {
+	return r.JSON403
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersCreateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersCreateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersCreateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersCreateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersCreateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersExportResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersExportResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersExportResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersExportResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersExportResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersExportResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Order
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrdersGetResponse) GetJSON200() *Order {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrdersGetResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersGetResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersGetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersGetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersUpdateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Order
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrdersUpdateResponse) GetJSON200() *Order {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrdersUpdateResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersUpdateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersUpdateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersUpdateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersUpdateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersUpdateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersFinalizeResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Order
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *OrdersFinalize402JSONResponseBody
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *OrdersFinalize403JSONResponseBody
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON412 the response for an HTTP 412 `application/json` response
+	JSON412 *OrderNotDraft
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrdersFinalizeResponse) GetJSON200() *Order {
+	return r.JSON200
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r OrdersFinalizeResponse) GetJSON402() *OrdersFinalize402JSONResponseBody {
+	return r.JSON402
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrdersFinalizeResponse) GetJSON403() *OrdersFinalize403JSONResponseBody {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrdersFinalizeResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON412 returns the response for an HTTP 412 `application/json` response
+func (r OrdersFinalizeResponse) GetJSON412() *OrderNotDraft {
+	return r.JSON412
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersFinalizeResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersFinalizeResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersFinalizeResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersFinalizeResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersFinalizeResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersInvoiceResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *OrderInvoice
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrdersInvoiceResponse) GetJSON200() *OrderInvoice {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrdersInvoiceResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersInvoiceResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersInvoiceResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersInvoiceResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersInvoiceResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersInvoiceResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersGenerateInvoiceResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON202 the response for an HTTP 202 `application/json` response
+	JSON202 *json.RawMessage
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *OrderNotEligibleForInvoice
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *MissingInvoiceBillingDetails
+}
+
+// GetJSON202 returns the response for an HTTP 202 `application/json` response
+func (r OrdersGenerateInvoiceResponse) GetJSON202() *json.RawMessage {
+	return r.JSON202
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrdersGenerateInvoiceResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r OrdersGenerateInvoiceResponse) GetJSON409() *OrderNotEligibleForInvoice {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersGenerateInvoiceResponse) GetJSON422() *MissingInvoiceBillingDetails {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersGenerateInvoiceResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersGenerateInvoiceResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersGenerateInvoiceResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersGenerateInvoiceResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrdersReceiptResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *OrderReceipt
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrdersReceiptResponse) GetJSON200() *OrderReceipt {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrdersReceiptResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrdersReceiptResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrdersReceiptResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrdersReceiptResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrdersReceiptResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrdersReceiptResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceOrganization
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsListResponse) GetJSON200() *ListResourceOrganization {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsListResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsCreateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *Organization
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *CannotCreateOrganizationError
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r OrganizationsCreateResponse) GetJSON201() *Organization {
+	return r.JSON201
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrganizationsCreateResponse) GetJSON403() *CannotCreateOrganizationError {
+	return r.JSON403
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsCreateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsCreateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsCreateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsCreateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsCreateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsGetExternalResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Organization
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *AmbiguousExternalOrganizationID
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsGetExternalResponse) GetJSON200() *Organization {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationsGetExternalResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r OrganizationsGetExternalResponse) GetJSON409() *AmbiguousExternalOrganizationID {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsGetExternalResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsGetExternalResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsGetExternalResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsGetExternalResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsGetExternalResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsUpdateExternalResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Organization
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *OrganizationsUpdateExternal403JSONResponseBody
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *OrganizationsUpdateExternal409JSONResponseBody
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsUpdateExternalResponse) GetJSON200() *Organization {
+	return r.JSON200
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrganizationsUpdateExternalResponse) GetJSON403() *OrganizationsUpdateExternal403JSONResponseBody {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationsUpdateExternalResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r OrganizationsUpdateExternalResponse) GetJSON409() *OrganizationsUpdateExternal409JSONResponseBody {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsUpdateExternalResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsUpdateExternalResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsUpdateExternalResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsUpdateExternalResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsUpdateExternalResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Organization
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsGetResponse) GetJSON200() *Organization {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationsGetResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsGetResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsGetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsGetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsUpdateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Organization
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *OrganizationsUpdate403JSONResponseBody
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *OrganizationsUpdate409JSONResponseBody
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsUpdateResponse) GetJSON200() *Organization {
+	return r.JSON200
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrganizationsUpdateResponse) GetJSON403() *OrganizationsUpdate403JSONResponseBody {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationsUpdateResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r OrganizationsUpdateResponse) GetJSON409() *OrganizationsUpdate409JSONResponseBody {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsUpdateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsUpdateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsUpdateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsUpdateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsUpdateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationDomainsListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceOrganizationDomain
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationDomainsListResponse) GetJSON200() *ListResourceOrganizationDomain {
+	return r.JSON200
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrganizationDomainsListResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationDomainsListResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationDomainsListResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationDomainsListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationDomainsListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationDomainsListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationDomainsListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationDomainsCreateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *OrganizationDomain
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *OrganizationDomainAlreadyExists
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r OrganizationDomainsCreateResponse) GetJSON201() *OrganizationDomain {
+	return r.JSON201
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrganizationDomainsCreateResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationDomainsCreateResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r OrganizationDomainsCreateResponse) GetJSON409() *OrganizationDomainAlreadyExists {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationDomainsCreateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationDomainsCreateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationDomainsCreateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationDomainsCreateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationDomainsCreateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationDomainsDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *OrganizationDomainRequiredBySSO
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrganizationDomainsDeleteResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationDomainsDeleteResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r OrganizationDomainsDeleteResponse) GetJSON409() *OrganizationDomainRequiredBySSO {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationDomainsDeleteResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationDomainsDeleteResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationDomainsDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationDomainsDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationDomainsDeleteResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationDomainsVerifyResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *OrganizationDomain
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *OrganizationDomainVerificationFailed
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *OrganizationDomainVerifiedElsewhere
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationDomainsVerifyResponse) GetJSON200() *OrganizationDomain {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r OrganizationDomainsVerifyResponse) GetJSON400() *OrganizationDomainVerificationFailed {
+	return r.JSON400
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r OrganizationDomainsVerifyResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationDomainsVerifyResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r OrganizationDomainsVerifyResponse) GetJSON409() *OrganizationDomainVerifiedElsewhere {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationDomainsVerifyResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationDomainsVerifyResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationDomainsVerifyResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationDomainsVerifyResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationDomainsVerifyResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsRemoveEmbedHostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *OrganizationEmbedHosts
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsRemoveEmbedHostResponse) GetJSON200() *OrganizationEmbedHosts {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationsRemoveEmbedHostResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsRemoveEmbedHostResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsRemoveEmbedHostResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsRemoveEmbedHostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsRemoveEmbedHostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsRemoveEmbedHostResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsListEmbedHostsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *OrganizationEmbedHosts
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsListEmbedHostsResponse) GetJSON200() *OrganizationEmbedHosts {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationsListEmbedHostsResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsListEmbedHostsResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsListEmbedHostsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsListEmbedHostsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsListEmbedHostsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsListEmbedHostsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type OrganizationsAddEmbedHostsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *OrganizationEmbedHosts
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r OrganizationsAddEmbedHostsResponse) GetJSON200() *OrganizationEmbedHosts {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r OrganizationsAddEmbedHostsResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r OrganizationsAddEmbedHostsResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r OrganizationsAddEmbedHostsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r OrganizationsAddEmbedHostsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r OrganizationsAddEmbedHostsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r OrganizationsAddEmbedHostsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PaymentsListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourcePayment
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PaymentsListResponse) GetJSON200() *ListResourcePayment {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PaymentsListResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PaymentsListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PaymentsListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PaymentsListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PaymentsListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PaymentsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Payment
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PaymentsGetResponse) GetJSON200() *Payment {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PaymentsGetResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PaymentsGetResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PaymentsGetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PaymentsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PaymentsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PaymentsGetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksListDeliveriesResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceWebhookDelivery
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PlatformWebhooksListDeliveriesResponse) GetJSON200() *ListResourceWebhookDelivery {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksListDeliveriesResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksListDeliveriesResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksListDeliveriesResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksListDeliveriesResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksListDeliveriesResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksListEndpointsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourcePlatformWebhookEndpoint
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PlatformWebhooksListEndpointsResponse) GetJSON200() *ListResourcePlatformWebhookEndpoint {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksListEndpointsResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksListEndpointsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksListEndpointsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksListEndpointsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksListEndpointsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksCreateEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *PlatformWebhookEndpointWithSecret
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r PlatformWebhooksCreateEndpointResponse) GetJSON201() *PlatformWebhookEndpointWithSecret {
+	return r.JSON201
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksCreateEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksCreateEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksCreateEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksCreateEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksCreateEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksDeleteEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PlatformWebhooksDeleteEndpointResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksDeleteEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksDeleteEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksDeleteEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksDeleteEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksDeleteEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksGetEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *PlatformWebhookEndpoint
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PlatformWebhooksGetEndpointResponse) GetJSON200() *PlatformWebhookEndpoint {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PlatformWebhooksGetEndpointResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksGetEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksGetEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksGetEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksGetEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksGetEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksUpdateEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *PlatformWebhookEndpoint
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PlatformWebhooksUpdateEndpointResponse) GetJSON200() *PlatformWebhookEndpoint {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PlatformWebhooksUpdateEndpointResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksUpdateEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksUpdateEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksUpdateEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksUpdateEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksUpdateEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksResetEndpointSecretResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *PlatformWebhookEndpointWithSecret
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r PlatformWebhooksResetEndpointSecretResponse) GetJSON200() *PlatformWebhookEndpointWithSecret {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PlatformWebhooksResetEndpointSecretResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksResetEndpointSecretResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksResetEndpointSecretResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksResetEndpointSecretResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksResetEndpointSecretResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksResetEndpointSecretResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type PlatformWebhooksRedeliverEventResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON202 the response for an HTTP 202 `application/json` response
+	JSON202 *json.RawMessage
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON202 returns the response for an HTTP 202 `application/json` response
+func (r PlatformWebhooksRedeliverEventResponse) GetJSON202() *json.RawMessage {
+	return r.JSON202
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r PlatformWebhooksRedeliverEventResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r PlatformWebhooksRedeliverEventResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r PlatformWebhooksRedeliverEventResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r PlatformWebhooksRedeliverEventResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r PlatformWebhooksRedeliverEventResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r PlatformWebhooksRedeliverEventResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type ProductsListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceProduct
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r ProductsListResponse) GetJSON200() *ListResourceProduct {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r ProductsListResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r ProductsListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r ProductsListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r ProductsListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r ProductsListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type ProductsCreateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *Product
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r ProductsCreateResponse) GetJSON201() *Product {
+	return r.JSON201
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r ProductsCreateResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r ProductsCreateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r ProductsCreateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r ProductsCreateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r ProductsCreateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r ProductsCreateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type ProductsGetExternalResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Product
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *AmbiguousExternalProductID
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r ProductsGetExternalResponse) GetJSON200() *Product {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r ProductsGetExternalResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r ProductsGetExternalResponse) GetJSON409() *AmbiguousExternalProductID {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r ProductsGetExternalResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r ProductsGetExternalResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r ProductsGetExternalResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r ProductsGetExternalResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r ProductsGetExternalResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type ProductsDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ProductNotDeletable
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r ProductsDeleteResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r ProductsDeleteResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r ProductsDeleteResponse) GetJSON409() *ProductNotDeletable {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r ProductsDeleteResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r ProductsDeleteResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r ProductsDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r ProductsDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r ProductsDeleteResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type ProductsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Product
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r ProductsGetResponse) GetJSON200() *Product {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r ProductsGetResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r ProductsGetResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r ProductsGetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r ProductsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r ProductsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r ProductsGetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type ProductsUpdateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Product
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r ProductsUpdateResponse) GetJSON200() *Product {
+	return r.JSON200
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r ProductsUpdateResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r ProductsUpdateResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r ProductsUpdateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r ProductsUpdateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r ProductsUpdateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r ProductsUpdateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r ProductsUpdateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type ProductsUpdateBenefitsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Product
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *NotPermitted
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r ProductsUpdateBenefitsResponse) GetJSON200() *Product {
+	return r.JSON200
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r ProductsUpdateBenefitsResponse) GetJSON403() *NotPermitted {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r ProductsUpdateBenefitsResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r ProductsUpdateBenefitsResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r ProductsUpdateBenefitsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r ProductsUpdateBenefitsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r ProductsUpdateBenefitsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r ProductsUpdateBenefitsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type RefundsListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceRefund
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r RefundsListResponse) GetJSON200() *ListResourceRefund {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r RefundsListResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r RefundsListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r RefundsListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r RefundsListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r RefundsListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type RefundsCreateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *Refund
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *RefundedAlready
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *RefundPaymentAlreadyRefundedByStripe
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r RefundsCreateResponse) GetJSON201() *Refund {
+	return r.JSON201
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r RefundsCreateResponse) GetJSON403() *RefundedAlready {
+	return r.JSON403
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r RefundsCreateResponse) GetJSON409() *RefundPaymentAlreadyRefundedByStripe {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r RefundsCreateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r RefundsCreateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r RefundsCreateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r RefundsCreateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r RefundsCreateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type SubscriptionsListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceSubscription
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r SubscriptionsListResponse) GetJSON200() *ListResourceSubscription {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r SubscriptionsListResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r SubscriptionsListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r SubscriptionsListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r SubscriptionsListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r SubscriptionsListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type SubscriptionsCreateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *Subscription
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *SubscriptionsCreate409JSONResponseBody
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r SubscriptionsCreateResponse) GetJSON201() *Subscription {
+	return r.JSON201
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r SubscriptionsCreateResponse) GetJSON409() *SubscriptionsCreate409JSONResponseBody {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r SubscriptionsCreateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r SubscriptionsCreateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r SubscriptionsCreateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r SubscriptionsCreateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r SubscriptionsCreateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type SubscriptionsRevokeResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Subscription
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *AlreadyCanceledSubscription
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *SubscriptionLocked
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r SubscriptionsRevokeResponse) GetJSON200() *Subscription {
+	return r.JSON200
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r SubscriptionsRevokeResponse) GetJSON403() *AlreadyCanceledSubscription {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r SubscriptionsRevokeResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r SubscriptionsRevokeResponse) GetJSON409() *SubscriptionLocked {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r SubscriptionsRevokeResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r SubscriptionsRevokeResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r SubscriptionsRevokeResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r SubscriptionsRevokeResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r SubscriptionsRevokeResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type SubscriptionsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Subscription
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r SubscriptionsGetResponse) GetJSON200() *Subscription {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r SubscriptionsGetResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r SubscriptionsGetResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r SubscriptionsGetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r SubscriptionsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r SubscriptionsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r SubscriptionsGetResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type SubscriptionsUpdateResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *Subscription
+	// JSON402 the response for an HTTP 402 `application/json` response
+	JSON402 *SubscriptionsUpdate402JSONResponseBody
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *SubscriptionsUpdate403JSONResponseBody
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *SubscriptionsUpdate409JSONResponseBody
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r SubscriptionsUpdateResponse) GetJSON200() *Subscription {
+	return r.JSON200
+}
+
+// GetJSON402 returns the response for an HTTP 402 `application/json` response
+func (r SubscriptionsUpdateResponse) GetJSON402() *SubscriptionsUpdate402JSONResponseBody {
+	return r.JSON402
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r SubscriptionsUpdateResponse) GetJSON403() *SubscriptionsUpdate403JSONResponseBody {
+	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r SubscriptionsUpdateResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r SubscriptionsUpdateResponse) GetJSON409() *SubscriptionsUpdate409JSONResponseBody {
+	return r.JSON409
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r SubscriptionsUpdateResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r SubscriptionsUpdateResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r SubscriptionsUpdateResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r SubscriptionsUpdateResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r SubscriptionsUpdateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksListWebhookDeliveriesResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceWebhookDelivery
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r WebhooksListWebhookDeliveriesResponse) GetJSON200() *ListResourceWebhookDelivery {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksListWebhookDeliveriesResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksListWebhookDeliveriesResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksListWebhookDeliveriesResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksListWebhookDeliveriesResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksListWebhookDeliveriesResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksListWebhookEndpointsResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *ListResourceWebhookEndpoint
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r WebhooksListWebhookEndpointsResponse) GetJSON200() *ListResourceWebhookEndpoint {
+	return r.JSON200
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksListWebhookEndpointsResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksListWebhookEndpointsResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksListWebhookEndpointsResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksListWebhookEndpointsResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksListWebhookEndpointsResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksCreateWebhookEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON201 the response for an HTTP 201 `application/json` response
+	JSON201 *WebhookEndpointWithSecret
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON201 returns the response for an HTTP 201 `application/json` response
+func (r WebhooksCreateWebhookEndpointResponse) GetJSON201() *WebhookEndpointWithSecret {
+	return r.JSON201
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksCreateWebhookEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksCreateWebhookEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksCreateWebhookEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksCreateWebhookEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksCreateWebhookEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksDeleteWebhookEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r WebhooksDeleteWebhookEndpointResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksDeleteWebhookEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksDeleteWebhookEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksDeleteWebhookEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksDeleteWebhookEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksDeleteWebhookEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksGetWebhookEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *WebhookEndpoint
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r WebhooksGetWebhookEndpointResponse) GetJSON200() *WebhookEndpoint {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r WebhooksGetWebhookEndpointResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksGetWebhookEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksGetWebhookEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksGetWebhookEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksGetWebhookEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksGetWebhookEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksUpdateWebhookEndpointResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *WebhookEndpoint
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r WebhooksUpdateWebhookEndpointResponse) GetJSON200() *WebhookEndpoint {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r WebhooksUpdateWebhookEndpointResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksUpdateWebhookEndpointResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksUpdateWebhookEndpointResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksUpdateWebhookEndpointResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksUpdateWebhookEndpointResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksUpdateWebhookEndpointResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksResetWebhookEndpointSecretResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *WebhookEndpointWithSecret
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r WebhooksResetWebhookEndpointSecretResponse) GetJSON200() *WebhookEndpointWithSecret {
+	return r.JSON200
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r WebhooksResetWebhookEndpointSecretResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksResetWebhookEndpointSecretResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksResetWebhookEndpointSecretResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksResetWebhookEndpointSecretResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksResetWebhookEndpointSecretResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksResetWebhookEndpointSecretResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type WebhooksRedeliverWebhookEventResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON202 the response for an HTTP 202 `application/json` response
+	JSON202 *json.RawMessage
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ResourceNotFound
+	// JSON422 the response for an HTTP 422 `application/json` response
+	JSON422 *HTTPValidationError
+}
+
+// GetJSON202 returns the response for an HTTP 202 `application/json` response
+func (r WebhooksRedeliverWebhookEventResponse) GetJSON202() *json.RawMessage {
+	return r.JSON202
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r WebhooksRedeliverWebhookEventResponse) GetJSON404() *ResourceNotFound {
+	return r.JSON404
+}
+
+// GetJSON422 returns the response for an HTTP 422 `application/json` response
+func (r WebhooksRedeliverWebhookEventResponse) GetJSON422() *HTTPValidationError {
+	return r.JSON422
+}
+
+// GetBody returns the raw response body bytes
+func (r WebhooksRedeliverWebhookEventResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r WebhooksRedeliverWebhookEventResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r WebhooksRedeliverWebhookEventResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r WebhooksRedeliverWebhookEventResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+// BenefitGrantsListWithResponse List Benefit Grants
+//
+// List benefit grants across all benefits accessible to the authenticated subject.
+//
+// **Scopes**: `benefits:read` `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/benefit-grants/ (the `BenefitGrantsList` operationId).
+func (c *ClientWithResponses) BenefitGrantsListWithResponse(ctx context.Context, params *BenefitGrantsListParams, reqEditors ...RequestEditorFn) (*BenefitGrantsListResponse, error) {
+	rsp, err := c.BenefitGrantsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitGrantsListResponse(rsp)
+}
+
+// BenefitGrantsCreateWithBodyWithResponse Create Benefit Grant
+//
+// Manually grant a benefit to a customer or one of their members.
+//
+// Use either Polar IDs for every reference or external IDs for every reference.
+// Fulfillment is asynchronous: the returned grant may not yet be granted.
+// Meter-credit benefits cannot be granted manually.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/benefit-grants/ (the `BenefitGrantsCreate` operationId).
+func (c *ClientWithResponses) BenefitGrantsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BenefitGrantsCreateResponse, error) {
+	rsp, err := c.BenefitGrantsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitGrantsCreateResponse(rsp)
+}
+
+// BenefitGrantsCreateWithResponse Create Benefit Grant
+//
+// Manually grant a benefit to a customer or one of their members.
+//
+// Use either Polar IDs for every reference or external IDs for every reference.
+// Fulfillment is asynchronous: the returned grant may not yet be granted.
+// Meter-credit benefits cannot be granted manually.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/benefit-grants/ (the `BenefitGrantsCreate` operationId).
+func (c *ClientWithResponses) BenefitGrantsCreateWithResponse(ctx context.Context, body BenefitGrantsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BenefitGrantsCreateResponse, error) {
+	rsp, err := c.BenefitGrantsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitGrantsCreateResponse(rsp)
+}
+
+// BenefitGrantsRevokeWithResponse Revoke Benefit Grant
+//
+// Manually revoke a benefit grant, including grants from purchases.
+//
+// Revocation is asynchronous. Once manually revoked, this grant cannot be
+// reactivated by renewal or fulfillment retries. Other grants may still
+// provide access to the benefit. To undo a manual revocation, update the grant.
+// Repeating this request is safe.
+//
+// **Scopes**: `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/benefit-grants/{id} (the `BenefitGrantsRevoke` operationId).
+func (c *ClientWithResponses) BenefitGrantsRevokeWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*BenefitGrantsRevokeResponse, error) {
+	rsp, err := c.BenefitGrantsRevoke(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitGrantsRevokeResponse(rsp)
+}
+
+// BenefitGrantsUpdateWithBodyWithResponse Update Benefit Grant
+//
+// Undo a manual revocation by setting `manually_revoked_at` to `None`.
+//
+// The grant keeps its original recipient and purchase, if any.
+// Fulfillment is asynchronous. Repeating this request is safe.
+// A purchase-scoped benefit is re-granted if the purchase still provides access.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/benefit-grants/{id} (the `BenefitGrantsUpdate` operationId).
+func (c *ClientWithResponses) BenefitGrantsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BenefitGrantsUpdateResponse, error) {
+	rsp, err := c.BenefitGrantsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitGrantsUpdateResponse(rsp)
+}
+
+// BenefitGrantsUpdateWithResponse Update Benefit Grant
+//
+// Undo a manual revocation by setting `manually_revoked_at` to `None`.
+//
+// The grant keeps its original recipient and purchase, if any.
+// Fulfillment is asynchronous. Repeating this request is safe.
+// A purchase-scoped benefit is re-granted if the purchase still provides access.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/benefit-grants/{id} (the `BenefitGrantsUpdate` operationId).
+func (c *ClientWithResponses) BenefitGrantsUpdateWithResponse(ctx context.Context, id string, body BenefitGrantsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BenefitGrantsUpdateResponse, error) {
+	rsp, err := c.BenefitGrantsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitGrantsUpdateResponse(rsp)
+}
+
+// BenefitsListWithResponse List Benefits
+//
+// List benefits.
+//
+// **Scopes**: `benefits:read` `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/benefits/ (the `BenefitsList` operationId).
+func (c *ClientWithResponses) BenefitsListWithResponse(ctx context.Context, params *BenefitsListParams, reqEditors ...RequestEditorFn) (*BenefitsListResponse, error) {
+	rsp, err := c.BenefitsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsListResponse(rsp)
+}
+
+// BenefitsCreateWithBodyWithResponse Create Benefit
+//
+// Create a benefit, for example license keys, file downloads or Discord access.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/benefits/ (the `BenefitsCreate` operationId).
+func (c *ClientWithResponses) BenefitsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BenefitsCreateResponse, error) {
+	rsp, err := c.BenefitsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsCreateResponse(rsp)
+}
+
+// BenefitsCreateWithResponse Create Benefit
+//
+// Create a benefit, for example license keys, file downloads or Discord access.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/benefits/ (the `BenefitsCreate` operationId).
+func (c *ClientWithResponses) BenefitsCreateWithResponse(ctx context.Context, body BenefitsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*BenefitsCreateResponse, error) {
+	rsp, err := c.BenefitsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsCreateResponse(rsp)
+}
+
+// BenefitsGetExternalWithResponse Get Benefit by External ID
+//
+// Get a benefit by external ID.
+//
+// **Scopes**: `benefits:read` `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/benefits/external/{external_id} (the `BenefitsGetExternal` operationId).
+func (c *ClientWithResponses) BenefitsGetExternalWithResponse(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*BenefitsGetExternalResponse, error) {
+	rsp, err := c.BenefitsGetExternal(ctx, externalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsGetExternalResponse(rsp)
+}
+
+// BenefitsDeleteWithResponse Delete Benefit
+//
+// Delete a benefit.
+//
+// > [!WARNING]
+// > Every grants associated with the benefit will be revoked.
+// > Users will lose access to the benefit.
+//
+// **Scopes**: `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/benefits/{id} (the `BenefitsDelete` operationId).
+func (c *ClientWithResponses) BenefitsDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*BenefitsDeleteResponse, error) {
+	rsp, err := c.BenefitsDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsDeleteResponse(rsp)
+}
+
+// BenefitsGetWithResponse Get Benefit
+//
+// Get a benefit by ID.
+//
+// **Scopes**: `benefits:read` `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/benefits/{id} (the `BenefitsGet` operationId).
+func (c *ClientWithResponses) BenefitsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*BenefitsGetResponse, error) {
+	rsp, err := c.BenefitsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsGetResponse(rsp)
+}
+
+// BenefitsUpdateWithBodyWithResponse Update Benefit
+//
+// Update a benefit.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/benefits/{id} (the `BenefitsUpdate` operationId).
+func (c *ClientWithResponses) BenefitsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BenefitsUpdateResponse, error) {
+	rsp, err := c.BenefitsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsUpdateResponse(rsp)
+}
+
+// BenefitsUpdateWithResponse Update Benefit
+//
+// Update a benefit.
+//
+// **Scopes**: `benefits:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/benefits/{id} (the `BenefitsUpdate` operationId).
+func (c *ClientWithResponses) BenefitsUpdateWithResponse(ctx context.Context, id string, body BenefitsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*BenefitsUpdateResponse, error) {
+	rsp, err := c.BenefitsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsUpdateResponse(rsp)
+}
+
+// BenefitsFilesWithResponse List Benefit Files
+//
+// List the downloadable files for a benefit with their download statistics.
+//
+// **Scopes**: `benefits:read` `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/benefits/{id}/files (the `BenefitsFiles` operationId).
+func (c *ClientWithResponses) BenefitsFilesWithResponse(ctx context.Context, id string, params *BenefitsFilesParams, reqEditors ...RequestEditorFn) (*BenefitsFilesResponse, error) {
+	rsp, err := c.BenefitsFiles(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsFilesResponse(rsp)
+}
+
+// BenefitsGrantsWithResponse List Benefit Grants
+//
+// List the individual grants for a benefit.
+//
+// It's especially useful to check if a user has been granted a benefit.
+//
+// **Scopes**: `benefits:read` `benefits:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/benefits/{id}/grants (the `BenefitsGrants` operationId).
+func (c *ClientWithResponses) BenefitsGrantsWithResponse(ctx context.Context, id string, params *BenefitsGrantsParams, reqEditors ...RequestEditorFn) (*BenefitsGrantsResponse, error) {
+	rsp, err := c.BenefitsGrants(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseBenefitsGrantsResponse(rsp)
+}
+
+// CheckoutLinksListWithResponse List Checkout Links
+//
+// List checkout links.
+//
+// **Scopes**: `checkout_links:read` `checkout_links:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/checkout-links/ (the `CheckoutLinksList` operationId).
+func (c *ClientWithResponses) CheckoutLinksListWithResponse(ctx context.Context, params *CheckoutLinksListParams, reqEditors ...RequestEditorFn) (*CheckoutLinksListResponse, error) {
+	rsp, err := c.CheckoutLinksList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutLinksListResponse(rsp)
+}
+
+// CheckoutLinksCreateWithBodyWithResponse Create Checkout Link
+//
+// Create a checkout link.
+//
+// **Scopes**: `checkout_links:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/checkout-links/ (the `CheckoutLinksCreate` operationId).
+func (c *ClientWithResponses) CheckoutLinksCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckoutLinksCreateResponse, error) {
+	rsp, err := c.CheckoutLinksCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutLinksCreateResponse(rsp)
+}
+
+// CheckoutLinksCreateWithResponse Create Checkout Link
+//
+// Create a checkout link.
+//
+// **Scopes**: `checkout_links:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/checkout-links/ (the `CheckoutLinksCreate` operationId).
+func (c *ClientWithResponses) CheckoutLinksCreateWithResponse(ctx context.Context, body CheckoutLinksCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckoutLinksCreateResponse, error) {
+	rsp, err := c.CheckoutLinksCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutLinksCreateResponse(rsp)
+}
+
+// CheckoutLinksDeleteWithResponse Delete Checkout Link
+//
+// Delete a checkout link.
+//
+// **Scopes**: `checkout_links:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/checkout-links/{id} (the `CheckoutLinksDelete` operationId).
+func (c *ClientWithResponses) CheckoutLinksDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CheckoutLinksDeleteResponse, error) {
+	rsp, err := c.CheckoutLinksDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutLinksDeleteResponse(rsp)
+}
+
+// CheckoutLinksGetWithResponse Get Checkout Link
+//
+// Get a checkout link by ID.
+//
+// **Scopes**: `checkout_links:read` `checkout_links:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/checkout-links/{id} (the `CheckoutLinksGet` operationId).
+func (c *ClientWithResponses) CheckoutLinksGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CheckoutLinksGetResponse, error) {
+	rsp, err := c.CheckoutLinksGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutLinksGetResponse(rsp)
+}
+
+// CheckoutLinksUpdateWithBodyWithResponse Update Checkout Link
+//
+// Update a checkout link.
+//
+// **Scopes**: `checkout_links:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/checkout-links/{id} (the `CheckoutLinksUpdate` operationId).
+func (c *ClientWithResponses) CheckoutLinksUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckoutLinksUpdateResponse, error) {
+	rsp, err := c.CheckoutLinksUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutLinksUpdateResponse(rsp)
+}
+
+// CheckoutLinksUpdateWithResponse Update Checkout Link
+//
+// Update a checkout link.
+//
+// **Scopes**: `checkout_links:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/checkout-links/{id} (the `CheckoutLinksUpdate` operationId).
+func (c *ClientWithResponses) CheckoutLinksUpdateWithResponse(ctx context.Context, id string, body CheckoutLinksUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckoutLinksUpdateResponse, error) {
+	rsp, err := c.CheckoutLinksUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutLinksUpdateResponse(rsp)
+}
+
+// CheckoutsListWithResponse List Checkout Sessions
+//
+// List checkout sessions.
+//
+// **Scopes**: `checkouts:read` `checkouts:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/checkouts/ (the `CheckoutsList` operationId).
+func (c *ClientWithResponses) CheckoutsListWithResponse(ctx context.Context, params *CheckoutsListParams, reqEditors ...RequestEditorFn) (*CheckoutsListResponse, error) {
+	rsp, err := c.CheckoutsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsListResponse(rsp)
+}
+
+// CheckoutsCreateWithBodyWithResponse Create Checkout Session
+//
+// Create a checkout session.
+//
+// **Scopes**: `checkouts:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/checkouts/ (the `CheckoutsCreate` operationId).
+func (c *ClientWithResponses) CheckoutsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckoutsCreateResponse, error) {
+	rsp, err := c.CheckoutsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsCreateResponse(rsp)
+}
+
+// CheckoutsCreateWithResponse Create Checkout Session
+//
+// Create a checkout session.
+//
+// **Scopes**: `checkouts:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/checkouts/ (the `CheckoutsCreate` operationId).
+func (c *ClientWithResponses) CheckoutsCreateWithResponse(ctx context.Context, body CheckoutsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckoutsCreateResponse, error) {
+	rsp, err := c.CheckoutsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsCreateResponse(rsp)
+}
+
+// CheckoutsClientGetWithResponse Get Checkout Session from Client
+//
+// Get a checkout session by client secret.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/checkouts/client/{client_secret} (the `CheckoutsClientGet` operationId).
+func (c *ClientWithResponses) CheckoutsClientGetWithResponse(ctx context.Context, clientSecret string, reqEditors ...RequestEditorFn) (*CheckoutsClientGetResponse, error) {
+	rsp, err := c.CheckoutsClientGet(ctx, clientSecret, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsClientGetResponse(rsp)
+}
+
+// CheckoutsClientUpdateWithBodyWithResponse Update Checkout Session from Client
+//
+// Update a checkout session by client secret.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/checkouts/client/{client_secret} (the `CheckoutsClientUpdate` operationId).
+func (c *ClientWithResponses) CheckoutsClientUpdateWithBodyWithResponse(ctx context.Context, clientSecret string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckoutsClientUpdateResponse, error) {
+	rsp, err := c.CheckoutsClientUpdateWithBody(ctx, clientSecret, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsClientUpdateResponse(rsp)
+}
+
+// CheckoutsClientUpdateWithResponse Update Checkout Session from Client
+//
+// Update a checkout session by client secret.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/checkouts/client/{client_secret} (the `CheckoutsClientUpdate` operationId).
+func (c *ClientWithResponses) CheckoutsClientUpdateWithResponse(ctx context.Context, clientSecret string, body CheckoutsClientUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckoutsClientUpdateResponse, error) {
+	rsp, err := c.CheckoutsClientUpdate(ctx, clientSecret, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsClientUpdateResponse(rsp)
+}
+
+// CheckoutsClientConfirmWithBodyWithResponse Confirm Checkout Session from Client
+//
+// Confirm a checkout session by client secret.
+//
+// Orders and subscriptions will be processed.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/checkouts/client/{client_secret}/confirm (the `CheckoutsClientConfirm` operationId).
+func (c *ClientWithResponses) CheckoutsClientConfirmWithBodyWithResponse(ctx context.Context, clientSecret string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckoutsClientConfirmResponse, error) {
+	rsp, err := c.CheckoutsClientConfirmWithBody(ctx, clientSecret, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsClientConfirmResponse(rsp)
+}
+
+// CheckoutsClientConfirmWithResponse Confirm Checkout Session from Client
+//
+// Confirm a checkout session by client secret.
+//
+// Orders and subscriptions will be processed.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/checkouts/client/{client_secret}/confirm (the `CheckoutsClientConfirm` operationId).
+func (c *ClientWithResponses) CheckoutsClientConfirmWithResponse(ctx context.Context, clientSecret string, body CheckoutsClientConfirmJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckoutsClientConfirmResponse, error) {
+	rsp, err := c.CheckoutsClientConfirm(ctx, clientSecret, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsClientConfirmResponse(rsp)
+}
+
+// CheckoutsGetWithResponse Get Checkout Session
+//
+// Get a checkout session by ID.
+//
+// **Scopes**: `checkouts:read` `checkouts:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/checkouts/{id} (the `CheckoutsGet` operationId).
+func (c *ClientWithResponses) CheckoutsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CheckoutsGetResponse, error) {
+	rsp, err := c.CheckoutsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsGetResponse(rsp)
+}
+
+// CheckoutsUpdateWithBodyWithResponse Update Checkout Session
+//
+// Update a checkout session.
+//
+// **Scopes**: `checkouts:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/checkouts/{id} (the `CheckoutsUpdate` operationId).
+func (c *ClientWithResponses) CheckoutsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckoutsUpdateResponse, error) {
+	rsp, err := c.CheckoutsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsUpdateResponse(rsp)
+}
+
+// CheckoutsUpdateWithResponse Update Checkout Session
+//
+// Update a checkout session.
+//
+// **Scopes**: `checkouts:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/checkouts/{id} (the `CheckoutsUpdate` operationId).
+func (c *ClientWithResponses) CheckoutsUpdateWithResponse(ctx context.Context, id string, body CheckoutsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckoutsUpdateResponse, error) {
+	rsp, err := c.CheckoutsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCheckoutsUpdateResponse(rsp)
+}
+
+// CustomFieldsListWithResponse List Custom Fields
+//
+// List custom fields.
+//
+// **Scopes**: `custom_fields:read` `custom_fields:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/custom-fields/ (the `CustomFieldsList` operationId).
+func (c *ClientWithResponses) CustomFieldsListWithResponse(ctx context.Context, params *CustomFieldsListParams, reqEditors ...RequestEditorFn) (*CustomFieldsListResponse, error) {
+	rsp, err := c.CustomFieldsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomFieldsListResponse(rsp)
+}
+
+// CustomFieldsCreateWithBodyWithResponse Create Custom Field
+//
+// Create a custom field.
+//
+// **Scopes**: `custom_fields:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/custom-fields/ (the `CustomFieldsCreate` operationId).
+func (c *ClientWithResponses) CustomFieldsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomFieldsCreateResponse, error) {
+	rsp, err := c.CustomFieldsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomFieldsCreateResponse(rsp)
+}
+
+// CustomFieldsCreateWithResponse Create Custom Field
+//
+// Create a custom field.
+//
+// **Scopes**: `custom_fields:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/custom-fields/ (the `CustomFieldsCreate` operationId).
+func (c *ClientWithResponses) CustomFieldsCreateWithResponse(ctx context.Context, body CustomFieldsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomFieldsCreateResponse, error) {
+	rsp, err := c.CustomFieldsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomFieldsCreateResponse(rsp)
+}
+
+// CustomFieldsDeleteWithResponse Delete Custom Field
+//
+// Delete a custom field.
+//
+// **Scopes**: `custom_fields:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/custom-fields/{id} (the `CustomFieldsDelete` operationId).
+func (c *ClientWithResponses) CustomFieldsDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomFieldsDeleteResponse, error) {
+	rsp, err := c.CustomFieldsDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomFieldsDeleteResponse(rsp)
+}
+
+// CustomFieldsGetWithResponse Get Custom Field
+//
+// Get a custom field by ID.
+//
+// **Scopes**: `custom_fields:read` `custom_fields:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/custom-fields/{id} (the `CustomFieldsGet` operationId).
+func (c *ClientWithResponses) CustomFieldsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomFieldsGetResponse, error) {
+	rsp, err := c.CustomFieldsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomFieldsGetResponse(rsp)
+}
+
+// CustomFieldsUpdateWithBodyWithResponse Update Custom Field
+//
+// Update a custom field.
+//
+// **Scopes**: `custom_fields:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/custom-fields/{id} (the `CustomFieldsUpdate` operationId).
+func (c *ClientWithResponses) CustomFieldsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomFieldsUpdateResponse, error) {
+	rsp, err := c.CustomFieldsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomFieldsUpdateResponse(rsp)
+}
+
+// CustomFieldsUpdateWithResponse Update Custom Field
+//
+// Update a custom field.
+//
+// **Scopes**: `custom_fields:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/custom-fields/{id} (the `CustomFieldsUpdate` operationId).
+func (c *ClientWithResponses) CustomFieldsUpdateWithResponse(ctx context.Context, id string, body CustomFieldsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomFieldsUpdateResponse, error) {
+	rsp, err := c.CustomFieldsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomFieldsUpdateResponse(rsp)
+}
+
+// CustomerMetersListWithResponse List Customer Meters
+//
+// List customer meters.
+//
+// **Scopes**: `customer_meters:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-meters/ (the `CustomerMetersList` operationId).
+func (c *ClientWithResponses) CustomerMetersListWithResponse(ctx context.Context, params *CustomerMetersListParams, reqEditors ...RequestEditorFn) (*CustomerMetersListResponse, error) {
+	rsp, err := c.CustomerMetersList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerMetersListResponse(rsp)
+}
+
+// CustomerMetersCreditsWithBodyWithResponse Credit Customer Meter
+//
+// Manually grant credits on a customer meter.
+//
+// Returns the `meter.credited` event. The customer meter balance is updated
+// before the response is returned, unless the meter is being updated
+// concurrently, in which case it catches up shortly after.
+//
+// **Scopes**: `customers:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-meters/credits (the `CustomerMetersCredits` operationId).
+func (c *ClientWithResponses) CustomerMetersCreditsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerMetersCreditsResponse, error) {
+	rsp, err := c.CustomerMetersCreditsWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerMetersCreditsResponse(rsp)
+}
+
+// CustomerMetersCreditsWithResponse Credit Customer Meter
+//
+// Manually grant credits on a customer meter.
+//
+// Returns the `meter.credited` event. The customer meter balance is updated
+// before the response is returned, unless the meter is being updated
+// concurrently, in which case it catches up shortly after.
+//
+// **Scopes**: `customers:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-meters/credits (the `CustomerMetersCredits` operationId).
+func (c *ClientWithResponses) CustomerMetersCreditsWithResponse(ctx context.Context, body CustomerMetersCreditsJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerMetersCreditsResponse, error) {
+	rsp, err := c.CustomerMetersCredits(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerMetersCreditsResponse(rsp)
+}
+
+// CustomerMetersReverseCreditWithResponse Reverse Customer Meter Credit
+//
+// Reverse a manual credit, removing the units the customer hasn't used yet.
+//
+// Works once per credit, within 7 days and in the current billing period.
+// Returns a `meter.credited` event with negative units and
+// `parent_id` set to the reversed credit.
+//
+// **Scopes**: `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-meters/credits/{id}/reverse (the `CustomerMetersReverseCredit` operationId).
+func (c *ClientWithResponses) CustomerMetersReverseCreditWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerMetersReverseCreditResponse, error) {
+	rsp, err := c.CustomerMetersReverseCredit(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerMetersReverseCreditResponse(rsp)
+}
+
+// CustomerMetersGetWithResponse Get Customer Meter
+//
+// Get a customer meter by ID.
+//
+// **Scopes**: `customer_meters:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-meters/{id} (the `CustomerMetersGet` operationId).
+func (c *ClientWithResponses) CustomerMetersGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerMetersGetResponse, error) {
+	rsp, err := c.CustomerMetersGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerMetersGetResponse(rsp)
+}
+
+// CustomerPortalBenefitGrantsListWithResponse List Benefit Grants
+//
+// List benefits grants of the authenticated customer.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/benefit-grants/ (the `CustomerPortalBenefitGrantsList` operationId).
+func (c *ClientWithResponses) CustomerPortalBenefitGrantsListWithResponse(ctx context.Context, params *CustomerPortalBenefitGrantsListParams, reqEditors ...RequestEditorFn) (*CustomerPortalBenefitGrantsListResponse, error) {
+	rsp, err := c.CustomerPortalBenefitGrantsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalBenefitGrantsListResponse(rsp)
+}
+
+// CustomerPortalBenefitGrantsGetWithResponse Get Benefit Grant
+//
+// Get a benefit grant by ID for the authenticated customer.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/benefit-grants/{id} (the `CustomerPortalBenefitGrantsGet` operationId).
+func (c *ClientWithResponses) CustomerPortalBenefitGrantsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalBenefitGrantsGetResponse, error) {
+	rsp, err := c.CustomerPortalBenefitGrantsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalBenefitGrantsGetResponse(rsp)
+}
+
+// CustomerPortalBenefitGrantsUpdateWithBodyWithResponse Update Benefit Grant
+//
+// Update a benefit grant for the authenticated customer.
+//
+// **Scopes**: `customer_portal:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/benefit-grants/{id} (the `CustomerPortalBenefitGrantsUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalBenefitGrantsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalBenefitGrantsUpdateResponse, error) {
+	rsp, err := c.CustomerPortalBenefitGrantsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalBenefitGrantsUpdateResponse(rsp)
+}
+
+// CustomerPortalBenefitGrantsUpdateWithResponse Update Benefit Grant
+//
+// Update a benefit grant for the authenticated customer.
+//
+// **Scopes**: `customer_portal:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/benefit-grants/{id} (the `CustomerPortalBenefitGrantsUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalBenefitGrantsUpdateWithResponse(ctx context.Context, id string, body CustomerPortalBenefitGrantsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalBenefitGrantsUpdateResponse, error) {
+	rsp, err := c.CustomerPortalBenefitGrantsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalBenefitGrantsUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomerSessionIntrospectWithResponse Introspect Customer Session
+//
+// Introspect the current session and return its information.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/customer-session/introspect (the `CustomerPortalCustomerSessionIntrospect` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomerSessionIntrospectWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*CustomerPortalCustomerSessionIntrospectResponse, error) {
+	rsp, err := c.CustomerPortalCustomerSessionIntrospect(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomerSessionIntrospectResponse(rsp)
+}
+
+// CustomerPortalCustomerSessionGetAuthenticatedUserWithResponse Get Authenticated Portal User
+//
+// Get information about the currently authenticated portal user.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/customer-session/user (the `CustomerPortalCustomerSessionGetAuthenticatedUser` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomerSessionGetAuthenticatedUserWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*CustomerPortalCustomerSessionGetAuthenticatedUserResponse, error) {
+	rsp, err := c.CustomerPortalCustomerSessionGetAuthenticatedUser(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomerSessionGetAuthenticatedUserResponse(rsp)
+}
+
+// CustomerPortalCustomersGetWithResponse Get Customer
+//
+// Get authenticated customer.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/customers/me (the `CustomerPortalCustomersGet` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersGetResponse, error) {
+	rsp, err := c.CustomerPortalCustomersGet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersGetResponse(rsp)
+}
+
+// CustomerPortalCustomersUpdateWithBodyWithResponse Update Customer
+//
+// Update authenticated customer.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/customers/me (the `CustomerPortalCustomersUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersUpdateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersUpdateResponse, error) {
+	rsp, err := c.CustomerPortalCustomersUpdateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomersUpdateWithResponse Update Customer
+//
+// Update authenticated customer.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/customers/me (the `CustomerPortalCustomersUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersUpdateWithResponse(ctx context.Context, body CustomerPortalCustomersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersUpdateResponse, error) {
+	rsp, err := c.CustomerPortalCustomersUpdate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomersCheckEmailUpdateWithResponse Check Email Change Token
+//
+// Check if an email change verification token is still valid.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/customers/me/email-update/check (the `CustomerPortalCustomersCheckEmailUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersCheckEmailUpdateWithResponse(ctx context.Context, params *CustomerPortalCustomersCheckEmailUpdateParams, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersCheckEmailUpdateResponse, error) {
+	rsp, err := c.CustomerPortalCustomersCheckEmailUpdate(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersCheckEmailUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomersRequestEmailUpdateWithBodyWithResponse Request Email Change
+//
+// Request an email change for the authenticated customer.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/email-update/request (the `CustomerPortalCustomersRequestEmailUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersRequestEmailUpdateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersRequestEmailUpdateResponse, error) {
+	rsp, err := c.CustomerPortalCustomersRequestEmailUpdateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersRequestEmailUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomersRequestEmailUpdateWithResponse Request Email Change
+//
+// Request an email change for the authenticated customer.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/email-update/request (the `CustomerPortalCustomersRequestEmailUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersRequestEmailUpdateWithResponse(ctx context.Context, body CustomerPortalCustomersRequestEmailUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersRequestEmailUpdateResponse, error) {
+	rsp, err := c.CustomerPortalCustomersRequestEmailUpdate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersRequestEmailUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomersVerifyEmailUpdateWithBodyWithResponse Verify Email Change
+//
+// Verify an email change using the token from the verification email.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/email-update/verify (the `CustomerPortalCustomersVerifyEmailUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersVerifyEmailUpdateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersVerifyEmailUpdateResponse, error) {
+	rsp, err := c.CustomerPortalCustomersVerifyEmailUpdateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersVerifyEmailUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomersVerifyEmailUpdateWithResponse Verify Email Change
+//
+// Verify an email change using the token from the verification email.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/email-update/verify (the `CustomerPortalCustomersVerifyEmailUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersVerifyEmailUpdateWithResponse(ctx context.Context, body CustomerPortalCustomersVerifyEmailUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersVerifyEmailUpdateResponse, error) {
+	rsp, err := c.CustomerPortalCustomersVerifyEmailUpdate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersVerifyEmailUpdateResponse(rsp)
+}
+
+// CustomerPortalCustomersListPaymentMethodsWithResponse List Customer Payment Methods
+//
+// Get saved payment methods of the authenticated customer.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/customers/me/payment-methods (the `CustomerPortalCustomersListPaymentMethods` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersListPaymentMethodsWithResponse(ctx context.Context, params *CustomerPortalCustomersListPaymentMethodsParams, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersListPaymentMethodsResponse, error) {
+	rsp, err := c.CustomerPortalCustomersListPaymentMethods(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersListPaymentMethodsResponse(rsp)
+}
+
+// CustomerPortalCustomersAddPaymentMethodWithBodyWithResponse Add Customer Payment Method
+//
+// Add a payment method to the authenticated customer.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/payment-methods (the `CustomerPortalCustomersAddPaymentMethod` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersAddPaymentMethodWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersAddPaymentMethodResponse, error) {
+	rsp, err := c.CustomerPortalCustomersAddPaymentMethodWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersAddPaymentMethodResponse(rsp)
+}
+
+// CustomerPortalCustomersAddPaymentMethodWithResponse Add Customer Payment Method
+//
+// Add a payment method to the authenticated customer.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/payment-methods (the `CustomerPortalCustomersAddPaymentMethod` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersAddPaymentMethodWithResponse(ctx context.Context, body CustomerPortalCustomersAddPaymentMethodJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersAddPaymentMethodResponse, error) {
+	rsp, err := c.CustomerPortalCustomersAddPaymentMethod(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersAddPaymentMethodResponse(rsp)
+}
+
+// CustomerPortalCustomersConfirmPaymentMethodWithBodyWithResponse Confirm Customer Payment Method
+//
+// Confirm a payment method for the authenticated customer.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/payment-methods/confirm (the `CustomerPortalCustomersConfirmPaymentMethod` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersConfirmPaymentMethodWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersConfirmPaymentMethodResponse, error) {
+	rsp, err := c.CustomerPortalCustomersConfirmPaymentMethodWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersConfirmPaymentMethodResponse(rsp)
+}
+
+// CustomerPortalCustomersConfirmPaymentMethodWithResponse Confirm Customer Payment Method
+//
+// Confirm a payment method for the authenticated customer.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/customers/me/payment-methods/confirm (the `CustomerPortalCustomersConfirmPaymentMethod` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersConfirmPaymentMethodWithResponse(ctx context.Context, body CustomerPortalCustomersConfirmPaymentMethodJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersConfirmPaymentMethodResponse, error) {
+	rsp, err := c.CustomerPortalCustomersConfirmPaymentMethod(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersConfirmPaymentMethodResponse(rsp)
+}
+
+// CustomerPortalCustomersDeletePaymentMethodWithResponse Delete Customer Payment Method
+//
+// Delete a payment method from the authenticated customer.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customer-portal/customers/me/payment-methods/{id} (the `CustomerPortalCustomersDeletePaymentMethod` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomersDeletePaymentMethodWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalCustomersDeletePaymentMethodResponse, error) {
+	rsp, err := c.CustomerPortalCustomersDeletePaymentMethod(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomersDeletePaymentMethodResponse(rsp)
+}
+
+// CustomerPortalDownloadablesListWithResponse List Downloadables
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/downloadables/ (the `CustomerPortalDownloadablesList` operationId).
+func (c *ClientWithResponses) CustomerPortalDownloadablesListWithResponse(ctx context.Context, params *CustomerPortalDownloadablesListParams, reqEditors ...RequestEditorFn) (*CustomerPortalDownloadablesListResponse, error) {
+	rsp, err := c.CustomerPortalDownloadablesList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalDownloadablesListResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysListWithResponse List License Keys
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/license-keys/ (the `CustomerPortalLicenseKeysList` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysListWithResponse(ctx context.Context, params *CustomerPortalLicenseKeysListParams, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysListResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysListResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysActivateWithBodyWithResponse Activate License Key
+//
+// Activate a license key instance.
+//
+// > This endpoint doesn't require authentication and can be safely used on a public
+// > client, like a desktop application or a mobile app.
+// > If you plan to validate a license key on a server, use the `/v1/license-keys/activate`
+// > endpoint instead.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/license-keys/activate (the `CustomerPortalLicenseKeysActivate` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysActivateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysActivateResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysActivateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysActivateResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysActivateWithResponse Activate License Key
+//
+// Activate a license key instance.
+//
+// > This endpoint doesn't require authentication and can be safely used on a public
+// > client, like a desktop application or a mobile app.
+// > If you plan to validate a license key on a server, use the `/v1/license-keys/activate`
+// > endpoint instead.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/license-keys/activate (the `CustomerPortalLicenseKeysActivate` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysActivateWithResponse(ctx context.Context, body CustomerPortalLicenseKeysActivateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysActivateResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysActivate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysActivateResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysDeactivateWithBodyWithResponse Deactivate License Key
+//
+// Deactivate a license key instance.
+//
+// > This endpoint doesn't require authentication and can be safely used on a public
+// > client, like a desktop application or a mobile app.
+// > If you plan to validate a license key on a server, use the `/v1/license-keys/deactivate`
+// > endpoint instead.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/license-keys/deactivate (the `CustomerPortalLicenseKeysDeactivate` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysDeactivateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysDeactivateResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysDeactivateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysDeactivateResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysDeactivateWithResponse Deactivate License Key
+//
+// Deactivate a license key instance.
+//
+// > This endpoint doesn't require authentication and can be safely used on a public
+// > client, like a desktop application or a mobile app.
+// > If you plan to validate a license key on a server, use the `/v1/license-keys/deactivate`
+// > endpoint instead.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/license-keys/deactivate (the `CustomerPortalLicenseKeysDeactivate` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysDeactivateWithResponse(ctx context.Context, body CustomerPortalLicenseKeysDeactivateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysDeactivateResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysDeactivate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysDeactivateResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysValidateWithBodyWithResponse Validate License Key
+//
+// Validate a license key.
+//
+// > This endpoint doesn't require authentication and can be safely used on a public
+// > client, like a desktop application or a mobile app.
+// > If you plan to validate a license key on a server, use the `/v1/license-keys/validate`
+// > endpoint instead.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/license-keys/validate (the `CustomerPortalLicenseKeysValidate` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysValidateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysValidateResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysValidateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysValidateResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysValidateWithResponse Validate License Key
+//
+// Validate a license key.
+//
+// > This endpoint doesn't require authentication and can be safely used on a public
+// > client, like a desktop application or a mobile app.
+// > If you plan to validate a license key on a server, use the `/v1/license-keys/validate`
+// > endpoint instead.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/license-keys/validate (the `CustomerPortalLicenseKeysValidate` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysValidateWithResponse(ctx context.Context, body CustomerPortalLicenseKeysValidateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysValidateResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysValidate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysValidateResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysGetWithResponse Get License Key
+//
+// Get a license key.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/license-keys/{id} (the `CustomerPortalLicenseKeysGet` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysGetResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysGetResponse(rsp)
+}
+
+// CustomerPortalLicenseKeysRotateWithResponse Rotate License Key
+//
+// Rotate a license key.
+//
+// Generates a new key string for the same license key record. The previous
+// key string immediately stops validating. Status, usage, limits, expiry,
+// and activations are preserved.
+//
+// **Scopes**: `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/license-keys/{id}/rotate (the `CustomerPortalLicenseKeysRotate` operationId).
+func (c *ClientWithResponses) CustomerPortalLicenseKeysRotateWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalLicenseKeysRotateResponse, error) {
+	rsp, err := c.CustomerPortalLicenseKeysRotate(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalLicenseKeysRotateResponse(rsp)
+}
+
+// CustomerPortalMembersListMembersWithResponse List Members
+//
+// List all members of the customer's team.
+//
+// Only available to owners and billing managers of team customers.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/members (the `CustomerPortalMembersListMembers` operationId).
+func (c *ClientWithResponses) CustomerPortalMembersListMembersWithResponse(ctx context.Context, params *CustomerPortalMembersListMembersParams, reqEditors ...RequestEditorFn) (*CustomerPortalMembersListMembersResponse, error) {
+	rsp, err := c.CustomerPortalMembersListMembers(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalMembersListMembersResponse(rsp)
+}
+
+// CustomerPortalMembersAddMemberWithBodyWithResponse Add Member
+//
+// Add a new member to the customer's team.
+//
+// Only available to owners and billing managers of team customers.
+//
+// Rules:
+// - Cannot add a member with the owner role (there must be exactly one owner)
+// - If a member with this email already exists, the existing member is returned
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/members (the `CustomerPortalMembersAddMember` operationId).
+func (c *ClientWithResponses) CustomerPortalMembersAddMemberWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalMembersAddMemberResponse, error) {
+	rsp, err := c.CustomerPortalMembersAddMemberWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalMembersAddMemberResponse(rsp)
+}
+
+// CustomerPortalMembersAddMemberWithResponse Add Member
+//
+// Add a new member to the customer's team.
+//
+// Only available to owners and billing managers of team customers.
+//
+// Rules:
+// - Cannot add a member with the owner role (there must be exactly one owner)
+// - If a member with this email already exists, the existing member is returned
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/members (the `CustomerPortalMembersAddMember` operationId).
+func (c *ClientWithResponses) CustomerPortalMembersAddMemberWithResponse(ctx context.Context, body CustomerPortalMembersAddMemberJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalMembersAddMemberResponse, error) {
+	rsp, err := c.CustomerPortalMembersAddMember(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalMembersAddMemberResponse(rsp)
+}
+
+// CustomerPortalMembersRemoveMemberWithResponse Remove Member
+//
+// Remove a member from the team.
+//
+// Only available to owners and billing managers of team customers.
+//
+// Rules:
+// - Cannot remove yourself
+// - Cannot remove the only owner
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customer-portal/members/{id} (the `CustomerPortalMembersRemoveMember` operationId).
+func (c *ClientWithResponses) CustomerPortalMembersRemoveMemberWithResponse(ctx context.Context, id openapi_types.UUID, reqEditors ...RequestEditorFn) (*CustomerPortalMembersRemoveMemberResponse, error) {
+	rsp, err := c.CustomerPortalMembersRemoveMember(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalMembersRemoveMemberResponse(rsp)
+}
+
+// CustomerPortalMembersUpdateMemberWithBodyWithResponse Update Member
+//
+// Update a member's name or role.
+//
+// Only available to owners and billing managers of team customers.
+//
+// Rules:
+// - Cannot modify your own role (to prevent self-demotion)
+// - Customer must have exactly one owner at all times
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/members/{id} (the `CustomerPortalMembersUpdateMember` operationId).
+func (c *ClientWithResponses) CustomerPortalMembersUpdateMemberWithBodyWithResponse(ctx context.Context, id openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalMembersUpdateMemberResponse, error) {
+	rsp, err := c.CustomerPortalMembersUpdateMemberWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalMembersUpdateMemberResponse(rsp)
+}
+
+// CustomerPortalMembersUpdateMemberWithResponse Update Member
+//
+// Update a member's name or role.
+//
+// Only available to owners and billing managers of team customers.
+//
+// Rules:
+// - Cannot modify your own role (to prevent self-demotion)
+// - Customer must have exactly one owner at all times
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/members/{id} (the `CustomerPortalMembersUpdateMember` operationId).
+func (c *ClientWithResponses) CustomerPortalMembersUpdateMemberWithResponse(ctx context.Context, id openapi_types.UUID, body CustomerPortalMembersUpdateMemberJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalMembersUpdateMemberResponse, error) {
+	rsp, err := c.CustomerPortalMembersUpdateMember(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalMembersUpdateMemberResponse(rsp)
+}
+
+// CustomerPortalCustomerMetersListWithResponse List Meters
+//
+// List meters of the authenticated customer.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/meters/ (the `CustomerPortalCustomerMetersList` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomerMetersListWithResponse(ctx context.Context, params *CustomerPortalCustomerMetersListParams, reqEditors ...RequestEditorFn) (*CustomerPortalCustomerMetersListResponse, error) {
+	rsp, err := c.CustomerPortalCustomerMetersList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomerMetersListResponse(rsp)
+}
+
+// CustomerPortalCustomerMetersGetWithResponse Get Customer Meter
+//
+// Get a meter by ID for the authenticated customer.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/meters/{id} (the `CustomerPortalCustomerMetersGet` operationId).
+func (c *ClientWithResponses) CustomerPortalCustomerMetersGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalCustomerMetersGetResponse, error) {
+	rsp, err := c.CustomerPortalCustomerMetersGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalCustomerMetersGetResponse(rsp)
+}
+
+// CustomerPortalOrdersListWithResponse List Orders
+//
+// List orders of the authenticated customer.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/orders/ (the `CustomerPortalOrdersList` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersListWithResponse(ctx context.Context, params *CustomerPortalOrdersListParams, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersListResponse, error) {
+	rsp, err := c.CustomerPortalOrdersList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersListResponse(rsp)
+}
+
+// CustomerPortalOrdersCreateWithBodyWithResponse Create Order
+//
+// Prepare a draft order for the first paid period of an ended trial.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/orders/ (the `CustomerPortalOrdersCreate` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersCreateResponse, error) {
+	rsp, err := c.CustomerPortalOrdersCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersCreateResponse(rsp)
+}
+
+// CustomerPortalOrdersCreateWithResponse Create Order
+//
+// Prepare a draft order for the first paid period of an ended trial.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/orders/ (the `CustomerPortalOrdersCreate` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersCreateWithResponse(ctx context.Context, body CustomerPortalOrdersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersCreateResponse, error) {
+	rsp, err := c.CustomerPortalOrdersCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersCreateResponse(rsp)
+}
+
+// CustomerPortalOrdersGetWithResponse Get Order
+//
+// Get an order. Payment recovery tokens return only the amount, currency and payment status.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/orders/{id} (the `CustomerPortalOrdersGet` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersGetResponse, error) {
+	rsp, err := c.CustomerPortalOrdersGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersGetResponse(rsp)
+}
+
+// CustomerPortalOrdersUpdateWithBodyWithResponse Update Order
+//
+// Update an order for the authenticated customer.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/orders/{id} (the `CustomerPortalOrdersUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersUpdateResponse, error) {
+	rsp, err := c.CustomerPortalOrdersUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersUpdateResponse(rsp)
+}
+
+// CustomerPortalOrdersUpdateWithResponse Update Order
+//
+// Update an order for the authenticated customer.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/orders/{id} (the `CustomerPortalOrdersUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersUpdateWithResponse(ctx context.Context, id string, body CustomerPortalOrdersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersUpdateResponse, error) {
+	rsp, err := c.CustomerPortalOrdersUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersUpdateResponse(rsp)
+}
+
+// CustomerPortalOrdersInvoiceWithResponse Get Order Invoice
+//
+// Get an order's invoice data.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/orders/{id}/invoice (the `CustomerPortalOrdersInvoice` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersInvoiceWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersInvoiceResponse, error) {
+	rsp, err := c.CustomerPortalOrdersInvoice(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersInvoiceResponse(rsp)
+}
+
+// CustomerPortalOrdersGenerateInvoiceWithResponse Generate Order Invoice
+//
+// Trigger generation of an order's invoice.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/orders/{id}/invoice (the `CustomerPortalOrdersGenerateInvoice` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersGenerateInvoiceWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersGenerateInvoiceResponse, error) {
+	rsp, err := c.CustomerPortalOrdersGenerateInvoice(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersGenerateInvoiceResponse(rsp)
+}
+
+// CustomerPortalOrdersPayWithBodyWithResponse Pay Order
+//
+// Submit payment for asynchronous settlement.
+//
+// A payment recovery token accepts only a replacement shared_payment_token_id
+// and returns the same limited fields as the recovery order lookup.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/orders/{id}/pay (the `CustomerPortalOrdersPay` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersPayWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersPayResponse, error) {
+	rsp, err := c.CustomerPortalOrdersPayWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersPayResponse(rsp)
+}
+
+// CustomerPortalOrdersPayWithResponse Pay Order
+//
+// Submit payment for asynchronous settlement.
+//
+// A payment recovery token accepts only a replacement shared_payment_token_id
+// and returns the same limited fields as the recovery order lookup.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/orders/{id}/pay (the `CustomerPortalOrdersPay` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersPayWithResponse(ctx context.Context, id string, body CustomerPortalOrdersPayJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersPayResponse, error) {
+	rsp, err := c.CustomerPortalOrdersPay(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersPayResponse(rsp)
+}
+
+// CustomerPortalOrdersReceiptWithResponse Get Order Receipt
+//
+// Get a presigned URL to download an order's receipt PDF.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/orders/{id}/receipt (the `CustomerPortalOrdersReceipt` operationId).
+func (c *ClientWithResponses) CustomerPortalOrdersReceiptWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalOrdersReceiptResponse, error) {
+	rsp, err := c.CustomerPortalOrdersReceipt(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrdersReceiptResponse(rsp)
+}
+
+// CustomerPortalOrganizationsGetWithResponse Get Organization
+//
+// Get a customer portal's organization by slug.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/organizations/{slug} (the `CustomerPortalOrganizationsGet` operationId).
+func (c *ClientWithResponses) CustomerPortalOrganizationsGetWithResponse(ctx context.Context, slug string, reqEditors ...RequestEditorFn) (*CustomerPortalOrganizationsGetResponse, error) {
+	rsp, err := c.CustomerPortalOrganizationsGet(ctx, slug, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalOrganizationsGetResponse(rsp)
+}
+
+// CustomerPortalSeatsListSeatsWithResponse List Seats
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/seats (the `CustomerPortalSeatsListSeats` operationId).
+func (c *ClientWithResponses) CustomerPortalSeatsListSeatsWithResponse(ctx context.Context, params *CustomerPortalSeatsListSeatsParams, reqEditors ...RequestEditorFn) (*CustomerPortalSeatsListSeatsResponse, error) {
+	rsp, err := c.CustomerPortalSeatsListSeats(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSeatsListSeatsResponse(rsp)
+}
+
+// CustomerPortalSeatsAssignSeatWithBodyWithResponse Assign Seat
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/seats (the `CustomerPortalSeatsAssignSeat` operationId).
+func (c *ClientWithResponses) CustomerPortalSeatsAssignSeatWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalSeatsAssignSeatResponse, error) {
+	rsp, err := c.CustomerPortalSeatsAssignSeatWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSeatsAssignSeatResponse(rsp)
+}
+
+// CustomerPortalSeatsAssignSeatWithResponse Assign Seat
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/seats (the `CustomerPortalSeatsAssignSeat` operationId).
+func (c *ClientWithResponses) CustomerPortalSeatsAssignSeatWithResponse(ctx context.Context, body CustomerPortalSeatsAssignSeatJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalSeatsAssignSeatResponse, error) {
+	rsp, err := c.CustomerPortalSeatsAssignSeat(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSeatsAssignSeatResponse(rsp)
+}
+
+// CustomerPortalSeatsListClaimedSubscriptionsWithResponse List Claimed Subscriptions
+//
+// List all subscriptions where the authenticated customer has claimed a seat.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/seats/subscriptions (the `CustomerPortalSeatsListClaimedSubscriptions` operationId).
+func (c *ClientWithResponses) CustomerPortalSeatsListClaimedSubscriptionsWithResponse(ctx context.Context, params *CustomerPortalSeatsListClaimedSubscriptionsParams, reqEditors ...RequestEditorFn) (*CustomerPortalSeatsListClaimedSubscriptionsResponse, error) {
+	rsp, err := c.CustomerPortalSeatsListClaimedSubscriptions(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSeatsListClaimedSubscriptionsResponse(rsp)
+}
+
+// CustomerPortalSeatsRevokeSeatWithResponse Revoke Seat
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customer-portal/seats/{seat_id} (the `CustomerPortalSeatsRevokeSeat` operationId).
+func (c *ClientWithResponses) CustomerPortalSeatsRevokeSeatWithResponse(ctx context.Context, seatId string, reqEditors ...RequestEditorFn) (*CustomerPortalSeatsRevokeSeatResponse, error) {
+	rsp, err := c.CustomerPortalSeatsRevokeSeat(ctx, seatId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSeatsRevokeSeatResponse(rsp)
+}
+
+// CustomerPortalSeatsResendInvitationWithResponse Resend Invitation
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-portal/seats/{seat_id}/resend (the `CustomerPortalSeatsResendInvitation` operationId).
+func (c *ClientWithResponses) CustomerPortalSeatsResendInvitationWithResponse(ctx context.Context, seatId string, reqEditors ...RequestEditorFn) (*CustomerPortalSeatsResendInvitationResponse, error) {
+	rsp, err := c.CustomerPortalSeatsResendInvitation(ctx, seatId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSeatsResendInvitationResponse(rsp)
+}
+
+// CustomerPortalSubscriptionsListWithResponse List Subscriptions
+//
+// List subscriptions of the authenticated customer.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/subscriptions/ (the `CustomerPortalSubscriptionsList` operationId).
+func (c *ClientWithResponses) CustomerPortalSubscriptionsListWithResponse(ctx context.Context, params *CustomerPortalSubscriptionsListParams, reqEditors ...RequestEditorFn) (*CustomerPortalSubscriptionsListResponse, error) {
+	rsp, err := c.CustomerPortalSubscriptionsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSubscriptionsListResponse(rsp)
+}
+
+// CustomerPortalSubscriptionsCancelWithResponse Cancel Subscription
+//
+// Cancel a subscription of the authenticated customer.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customer-portal/subscriptions/{id} (the `CustomerPortalSubscriptionsCancel` operationId).
+func (c *ClientWithResponses) CustomerPortalSubscriptionsCancelWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalSubscriptionsCancelResponse, error) {
+	rsp, err := c.CustomerPortalSubscriptionsCancel(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSubscriptionsCancelResponse(rsp)
+}
+
+// CustomerPortalSubscriptionsGetWithResponse Get Subscription
+//
+// Get a subscription for the authenticated customer.
+//
+// **Scopes**: `customer_portal:read` `customer_portal:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-portal/subscriptions/{id} (the `CustomerPortalSubscriptionsGet` operationId).
+func (c *ClientWithResponses) CustomerPortalSubscriptionsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomerPortalSubscriptionsGetResponse, error) {
+	rsp, err := c.CustomerPortalSubscriptionsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSubscriptionsGetResponse(rsp)
+}
+
+// CustomerPortalSubscriptionsUpdateWithBodyWithResponse Update Subscription
+//
+// Update a subscription of the authenticated customer.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/subscriptions/{id} (the `CustomerPortalSubscriptionsUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalSubscriptionsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerPortalSubscriptionsUpdateResponse, error) {
+	rsp, err := c.CustomerPortalSubscriptionsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSubscriptionsUpdateResponse(rsp)
+}
+
+// CustomerPortalSubscriptionsUpdateWithResponse Update Subscription
+//
+// Update a subscription of the authenticated customer.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customer-portal/subscriptions/{id} (the `CustomerPortalSubscriptionsUpdate` operationId).
+func (c *ClientWithResponses) CustomerPortalSubscriptionsUpdateWithResponse(ctx context.Context, id string, body CustomerPortalSubscriptionsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerPortalSubscriptionsUpdateResponse, error) {
+	rsp, err := c.CustomerPortalSubscriptionsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerPortalSubscriptionsUpdateResponse(rsp)
+}
+
+// CustomerSeatsListSeatsWithResponse List Seats
+//
+// List seats for a subscription or order.
+//
+// **Scopes**: `customer_seats:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-seats (the `CustomerSeatsListSeats` operationId).
+func (c *ClientWithResponses) CustomerSeatsListSeatsWithResponse(ctx context.Context, params *CustomerSeatsListSeatsParams, reqEditors ...RequestEditorFn) (*CustomerSeatsListSeatsResponse, error) {
+	rsp, err := c.CustomerSeatsListSeats(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsListSeatsResponse(rsp)
+}
+
+// CustomerSeatsAssignSeatWithBodyWithResponse Assign Seat
+//
+// Assign a seat for a subscription or order.
+//
+// **Scopes**: `customer_seats:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-seats (the `CustomerSeatsAssignSeat` operationId).
+func (c *ClientWithResponses) CustomerSeatsAssignSeatWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerSeatsAssignSeatResponse, error) {
+	rsp, err := c.CustomerSeatsAssignSeatWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsAssignSeatResponse(rsp)
+}
+
+// CustomerSeatsAssignSeatWithResponse Assign Seat
+//
+// Assign a seat for a subscription or order.
+//
+// **Scopes**: `customer_seats:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-seats (the `CustomerSeatsAssignSeat` operationId).
+func (c *ClientWithResponses) CustomerSeatsAssignSeatWithResponse(ctx context.Context, body CustomerSeatsAssignSeatJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerSeatsAssignSeatResponse, error) {
+	rsp, err := c.CustomerSeatsAssignSeat(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsAssignSeatResponse(rsp)
+}
+
+// CustomerSeatsClaimSeatWithBodyWithResponse Claim Seat
+//
+// Claim a customer seat with an invitation token.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-seats/claim (the `CustomerSeatsClaimSeat` operationId).
+func (c *ClientWithResponses) CustomerSeatsClaimSeatWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerSeatsClaimSeatResponse, error) {
+	rsp, err := c.CustomerSeatsClaimSeatWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsClaimSeatResponse(rsp)
+}
+
+// CustomerSeatsClaimSeatWithResponse Claim Seat
+//
+// Claim a customer seat with an invitation token.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-seats/claim (the `CustomerSeatsClaimSeat` operationId).
+func (c *ClientWithResponses) CustomerSeatsClaimSeatWithResponse(ctx context.Context, body CustomerSeatsClaimSeatJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerSeatsClaimSeatResponse, error) {
+	rsp, err := c.CustomerSeatsClaimSeat(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsClaimSeatResponse(rsp)
+}
+
+// CustomerSeatsGetClaimInfoWithResponse Get Claim Info
+//
+// Get claim information for a customer seat invitation.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customer-seats/claim/{invitation_token} (the `CustomerSeatsGetClaimInfo` operationId).
+func (c *ClientWithResponses) CustomerSeatsGetClaimInfoWithResponse(ctx context.Context, invitationToken string, reqEditors ...RequestEditorFn) (*CustomerSeatsGetClaimInfoResponse, error) {
+	rsp, err := c.CustomerSeatsGetClaimInfo(ctx, invitationToken, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsGetClaimInfoResponse(rsp)
+}
+
+// CustomerSeatsRevokeSeatWithResponse Revoke Seat
+//
+// Revoke a customer seat.
+//
+// **Scopes**: `customer_seats:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customer-seats/{seat_id} (the `CustomerSeatsRevokeSeat` operationId).
+func (c *ClientWithResponses) CustomerSeatsRevokeSeatWithResponse(ctx context.Context, seatId string, reqEditors ...RequestEditorFn) (*CustomerSeatsRevokeSeatResponse, error) {
+	rsp, err := c.CustomerSeatsRevokeSeat(ctx, seatId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsRevokeSeatResponse(rsp)
+}
+
+// CustomerSeatsResendInvitationWithResponse Resend Invitation
+//
+// Resend an invitation for a pending customer seat.
+//
+// **Scopes**: `customer_seats:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-seats/{seat_id}/resend (the `CustomerSeatsResendInvitation` operationId).
+func (c *ClientWithResponses) CustomerSeatsResendInvitationWithResponse(ctx context.Context, seatId string, reqEditors ...RequestEditorFn) (*CustomerSeatsResendInvitationResponse, error) {
+	rsp, err := c.CustomerSeatsResendInvitation(ctx, seatId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSeatsResendInvitationResponse(rsp)
+}
+
+// CustomerSessionsCreateWithBodyWithResponse Create Customer Session
+//
+// Create a customer session.
+//
+// Pass `member_id` or `external_member_id` to create a member session for a
+// specific member of a team customer. If you omit both, Polar creates a member
+// session for the customer's owner.
+//
+// **Scopes**: `customer_sessions:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-sessions/ (the `CustomerSessionsCreate` operationId).
+func (c *ClientWithResponses) CustomerSessionsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomerSessionsCreateResponse, error) {
+	rsp, err := c.CustomerSessionsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSessionsCreateResponse(rsp)
+}
+
+// CustomerSessionsCreateWithResponse Create Customer Session
+//
+// Create a customer session.
+//
+// Pass `member_id` or `external_member_id` to create a member session for a
+// specific member of a team customer. If you omit both, Polar creates a member
+// session for the customer's owner.
+//
+// **Scopes**: `customer_sessions:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customer-sessions/ (the `CustomerSessionsCreate` operationId).
+func (c *ClientWithResponses) CustomerSessionsCreateWithResponse(ctx context.Context, body CustomerSessionsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomerSessionsCreateResponse, error) {
+	rsp, err := c.CustomerSessionsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomerSessionsCreateResponse(rsp)
+}
+
+// CustomersListWithResponse List Customers
+//
+// List customers.
+//
+// **Scopes**: `customers:read` `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/ (the `CustomersList` operationId).
+func (c *ClientWithResponses) CustomersListWithResponse(ctx context.Context, params *CustomersListParams, reqEditors ...RequestEditorFn) (*CustomersListResponse, error) {
+	rsp, err := c.CustomersList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersListResponse(rsp)
+}
+
+// CustomersCreateWithBodyWithResponse Create Customer
+//
+// Create a customer.
+//
+// Set `external_id` to the customer's ID in your system to look it up by that ID.
+//
+// **Scopes**: `customers:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customers/ (the `CustomersCreate` operationId).
+func (c *ClientWithResponses) CustomersCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomersCreateResponse, error) {
+	rsp, err := c.CustomersCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersCreateResponse(rsp)
+}
+
+// CustomersCreateWithResponse Create Customer
+//
+// Create a customer.
+//
+// Set `external_id` to the customer's ID in your system to look it up by that ID.
+//
+// **Scopes**: `customers:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customers/ (the `CustomersCreate` operationId).
+func (c *ClientWithResponses) CustomersCreateWithResponse(ctx context.Context, body CustomersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomersCreateResponse, error) {
+	rsp, err := c.CustomersCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersCreateResponse(rsp)
+}
+
+// CustomersDeleteExternalWithResponse Delete Customer by External ID
+//
+// Delete a customer by external ID.
+//
+// Immediately cancels any active subscriptions and revokes any active benefits.
+//
+// Set `anonymize=true` to also anonymize PII for GDPR compliance.
+//
+// **Scopes**: `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customers/external/{external_id} (the `CustomersDeleteExternal` operationId).
+func (c *ClientWithResponses) CustomersDeleteExternalWithResponse(ctx context.Context, externalId string, params *CustomersDeleteExternalParams, reqEditors ...RequestEditorFn) (*CustomersDeleteExternalResponse, error) {
+	rsp, err := c.CustomersDeleteExternal(ctx, externalId, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersDeleteExternalResponse(rsp)
+}
+
+// CustomersGetExternalWithResponse Get Customer by External ID
+//
+// Get a customer by external ID.
+//
+// **Scopes**: `customers:read` `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/external/{external_id} (the `CustomersGetExternal` operationId).
+func (c *ClientWithResponses) CustomersGetExternalWithResponse(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*CustomersGetExternalResponse, error) {
+	rsp, err := c.CustomersGetExternal(ctx, externalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersGetExternalResponse(rsp)
+}
+
+// CustomersUpdateExternalWithBodyWithResponse Update Customer by External ID
+//
+// Update a customer by external ID.
+//
+// **Scopes**: `customers:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/external/{external_id} (the `CustomersUpdateExternal` operationId).
+func (c *ClientWithResponses) CustomersUpdateExternalWithBodyWithResponse(ctx context.Context, externalId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomersUpdateExternalResponse, error) {
+	rsp, err := c.CustomersUpdateExternalWithBody(ctx, externalId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersUpdateExternalResponse(rsp)
+}
+
+// CustomersUpdateExternalWithResponse Update Customer by External ID
+//
+// Update a customer by external ID.
+//
+// **Scopes**: `customers:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/external/{external_id} (the `CustomersUpdateExternal` operationId).
+func (c *ClientWithResponses) CustomersUpdateExternalWithResponse(ctx context.Context, externalId string, body CustomersUpdateExternalJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomersUpdateExternalResponse, error) {
+	rsp, err := c.CustomersUpdateExternal(ctx, externalId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersUpdateExternalResponse(rsp)
+}
+
+// CustomersMembersListExternalWithResponse List Members by Customer External ID
+//
+// List the members of a customer identified by its external ID.
+//
+// **Scopes**: `members:read` `members:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/external/{external_id}/members (the `CustomersMembersListExternal` operationId).
+func (c *ClientWithResponses) CustomersMembersListExternalWithResponse(ctx context.Context, externalId string, params *CustomersMembersListExternalParams, reqEditors ...RequestEditorFn) (*CustomersMembersListExternalResponse, error) {
+	rsp, err := c.CustomersMembersListExternal(ctx, externalId, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersListExternalResponse(rsp)
+}
+
+// CustomersMembersCreateExternalWithBodyWithResponse Create Member by Customer External ID
+//
+// Create a new member for a customer identified by its external ID.
+//
+// **Scopes**: `members:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customers/external/{external_id}/members (the `CustomersMembersCreateExternal` operationId).
+func (c *ClientWithResponses) CustomersMembersCreateExternalWithBodyWithResponse(ctx context.Context, externalId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomersMembersCreateExternalResponse, error) {
+	rsp, err := c.CustomersMembersCreateExternalWithBody(ctx, externalId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersCreateExternalResponse(rsp)
+}
+
+// CustomersMembersCreateExternalWithResponse Create Member by Customer External ID
+//
+// Create a new member for a customer identified by its external ID.
+//
+// **Scopes**: `members:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customers/external/{external_id}/members (the `CustomersMembersCreateExternal` operationId).
+func (c *ClientWithResponses) CustomersMembersCreateExternalWithResponse(ctx context.Context, externalId string, body CustomersMembersCreateExternalJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomersMembersCreateExternalResponse, error) {
+	rsp, err := c.CustomersMembersCreateExternal(ctx, externalId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersCreateExternalResponse(rsp)
+}
+
+// CustomersMembersDeleteExternalWithResponse Delete Member by External ID
+//
+// Delete a member by external ID for a customer identified by its external ID.
+//
+// **Scopes**: `members:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customers/external/{external_id}/members/{member_external_id} (the `CustomersMembersDeleteExternal` operationId).
+func (c *ClientWithResponses) CustomersMembersDeleteExternalWithResponse(ctx context.Context, externalId string, memberExternalId string, reqEditors ...RequestEditorFn) (*CustomersMembersDeleteExternalResponse, error) {
+	rsp, err := c.CustomersMembersDeleteExternal(ctx, externalId, memberExternalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersDeleteExternalResponse(rsp)
+}
+
+// CustomersMembersGetExternalWithResponse Get Member by External ID
+//
+// Get a member by external ID for a customer identified by its external ID.
+//
+// **Scopes**: `members:read` `members:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/external/{external_id}/members/{member_external_id} (the `CustomersMembersGetExternal` operationId).
+func (c *ClientWithResponses) CustomersMembersGetExternalWithResponse(ctx context.Context, externalId string, memberExternalId string, reqEditors ...RequestEditorFn) (*CustomersMembersGetExternalResponse, error) {
+	rsp, err := c.CustomersMembersGetExternal(ctx, externalId, memberExternalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersGetExternalResponse(rsp)
+}
+
+// CustomersMembersUpdateExternalWithBodyWithResponse Update Member by External ID
+//
+// Update a member by external ID for a customer identified by its external ID.
+//
+// **Scopes**: `members:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/external/{external_id}/members/{member_external_id} (the `CustomersMembersUpdateExternal` operationId).
+func (c *ClientWithResponses) CustomersMembersUpdateExternalWithBodyWithResponse(ctx context.Context, externalId string, memberExternalId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomersMembersUpdateExternalResponse, error) {
+	rsp, err := c.CustomersMembersUpdateExternalWithBody(ctx, externalId, memberExternalId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersUpdateExternalResponse(rsp)
+}
+
+// CustomersMembersUpdateExternalWithResponse Update Member by External ID
+//
+// Update a member by external ID for a customer identified by its external ID.
+//
+// **Scopes**: `members:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/external/{external_id}/members/{member_external_id} (the `CustomersMembersUpdateExternal` operationId).
+func (c *ClientWithResponses) CustomersMembersUpdateExternalWithResponse(ctx context.Context, externalId string, memberExternalId string, body CustomersMembersUpdateExternalJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomersMembersUpdateExternalResponse, error) {
+	rsp, err := c.CustomersMembersUpdateExternal(ctx, externalId, memberExternalId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersUpdateExternalResponse(rsp)
+}
+
+// CustomersListPaymentMethodsExternalWithResponse List Customer Payment Methods by External ID
+//
+// Get saved payment methods of a customer by external ID.
+//
+// **Scopes**: `customers:read` `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/external/{external_id}/payment-methods (the `CustomersListPaymentMethodsExternal` operationId).
+func (c *ClientWithResponses) CustomersListPaymentMethodsExternalWithResponse(ctx context.Context, externalId string, params *CustomersListPaymentMethodsExternalParams, reqEditors ...RequestEditorFn) (*CustomersListPaymentMethodsExternalResponse, error) {
+	rsp, err := c.CustomersListPaymentMethodsExternal(ctx, externalId, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersListPaymentMethodsExternalResponse(rsp)
+}
+
+// CustomersGetStateExternalWithResponse Get Customer State by External ID
+//
+// Get a customer state by external ID.
+//
+// The customer state includes information about
+// the customer's active subscriptions and benefits.
+//
+// It's the ideal endpoint to use when you need to get a full overview
+// of a customer's status.
+//
+// **Scopes**: `customers:read` `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/external/{external_id}/state (the `CustomersGetStateExternal` operationId).
+func (c *ClientWithResponses) CustomersGetStateExternalWithResponse(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*CustomersGetStateExternalResponse, error) {
+	rsp, err := c.CustomersGetStateExternal(ctx, externalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersGetStateExternalResponse(rsp)
+}
+
+// CustomersDeleteWithResponse Delete Customer
+//
+// Delete a customer.
+//
+// This action cannot be undone and will immediately:
+// - Cancel any active subscriptions for the customer
+// - Revoke all their benefits
+// - Clear any `external_id`
+//
+// Use it only in the context of deleting a user within your
+// own service. Otherwise, use more granular API endpoints to cancel
+// a specific subscription or revoke certain benefits.
+//
+// Note: The customers information will nonetheless be retained for historic
+// orders and subscriptions.
+//
+// Set `anonymize=true` to also anonymize PII for GDPR compliance.
+//
+// **Scopes**: `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customers/{id} (the `CustomersDelete` operationId).
+func (c *ClientWithResponses) CustomersDeleteWithResponse(ctx context.Context, id string, params *CustomersDeleteParams, reqEditors ...RequestEditorFn) (*CustomersDeleteResponse, error) {
+	rsp, err := c.CustomersDelete(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersDeleteResponse(rsp)
+}
+
+// CustomersGetWithResponse Get Customer
+//
+// Get a customer by ID.
+//
+// **Scopes**: `customers:read` `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/{id} (the `CustomersGet` operationId).
+func (c *ClientWithResponses) CustomersGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomersGetResponse, error) {
+	rsp, err := c.CustomersGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersGetResponse(rsp)
+}
+
+// CustomersUpdateWithBodyWithResponse Update Customer
+//
+// Update a customer.
+//
+// **Scopes**: `customers:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/{id} (the `CustomersUpdate` operationId).
+func (c *ClientWithResponses) CustomersUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomersUpdateResponse, error) {
+	rsp, err := c.CustomersUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersUpdateResponse(rsp)
+}
+
+// CustomersUpdateWithResponse Update Customer
+//
+// Update a customer.
+//
+// **Scopes**: `customers:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/{id} (the `CustomersUpdate` operationId).
+func (c *ClientWithResponses) CustomersUpdateWithResponse(ctx context.Context, id string, body CustomersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomersUpdateResponse, error) {
+	rsp, err := c.CustomersUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersUpdateResponse(rsp)
+}
+
+// CustomersMembersListWithResponse List Members
+//
+// List the members of a customer.
+//
+// **Scopes**: `members:read` `members:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/{id}/members (the `CustomersMembersList` operationId).
+func (c *ClientWithResponses) CustomersMembersListWithResponse(ctx context.Context, id string, params *CustomersMembersListParams, reqEditors ...RequestEditorFn) (*CustomersMembersListResponse, error) {
+	rsp, err := c.CustomersMembersList(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersListResponse(rsp)
+}
+
+// CustomersMembersCreateWithBodyWithResponse Create Member
+//
+// Create a new member for a customer.
+//
+// Only B2B customers with the member management feature enabled can add members.
+// The authenticated user or organization must have access to the customer's organization.
+//
+// **Scopes**: `members:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customers/{id}/members (the `CustomersMembersCreate` operationId).
+func (c *ClientWithResponses) CustomersMembersCreateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomersMembersCreateResponse, error) {
+	rsp, err := c.CustomersMembersCreateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersCreateResponse(rsp)
+}
+
+// CustomersMembersCreateWithResponse Create Member
+//
+// Create a new member for a customer.
+//
+// Only B2B customers with the member management feature enabled can add members.
+// The authenticated user or organization must have access to the customer's organization.
+//
+// **Scopes**: `members:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/customers/{id}/members (the `CustomersMembersCreate` operationId).
+func (c *ClientWithResponses) CustomersMembersCreateWithResponse(ctx context.Context, id string, body CustomersMembersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomersMembersCreateResponse, error) {
+	rsp, err := c.CustomersMembersCreate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersCreateResponse(rsp)
+}
+
+// CustomersMembersDeleteWithResponse Delete Member
+//
+// Delete a member of a customer.
+//
+// **Scopes**: `members:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/customers/{id}/members/{member_id} (the `CustomersMembersDelete` operationId).
+func (c *ClientWithResponses) CustomersMembersDeleteWithResponse(ctx context.Context, id string, memberId openapi_types.UUID, reqEditors ...RequestEditorFn) (*CustomersMembersDeleteResponse, error) {
+	rsp, err := c.CustomersMembersDelete(ctx, id, memberId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersDeleteResponse(rsp)
+}
+
+// CustomersMembersGetWithResponse Get Member
+//
+// Get a member of a customer by its ID.
+//
+// **Scopes**: `members:read` `members:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/{id}/members/{member_id} (the `CustomersMembersGet` operationId).
+func (c *ClientWithResponses) CustomersMembersGetWithResponse(ctx context.Context, id string, memberId openapi_types.UUID, reqEditors ...RequestEditorFn) (*CustomersMembersGetResponse, error) {
+	rsp, err := c.CustomersMembersGet(ctx, id, memberId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersGetResponse(rsp)
+}
+
+// CustomersMembersUpdateWithBodyWithResponse Update Member
+//
+// Update a member of a customer.
+//
+// Only name, email and role can be updated.
+//
+// **Scopes**: `members:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/{id}/members/{member_id} (the `CustomersMembersUpdate` operationId).
+func (c *ClientWithResponses) CustomersMembersUpdateWithBodyWithResponse(ctx context.Context, id string, memberId openapi_types.UUID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CustomersMembersUpdateResponse, error) {
+	rsp, err := c.CustomersMembersUpdateWithBody(ctx, id, memberId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersUpdateResponse(rsp)
+}
+
+// CustomersMembersUpdateWithResponse Update Member
+//
+// Update a member of a customer.
+//
+// Only name, email and role can be updated.
+//
+// **Scopes**: `members:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/customers/{id}/members/{member_id} (the `CustomersMembersUpdate` operationId).
+func (c *ClientWithResponses) CustomersMembersUpdateWithResponse(ctx context.Context, id string, memberId openapi_types.UUID, body CustomersMembersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*CustomersMembersUpdateResponse, error) {
+	rsp, err := c.CustomersMembersUpdate(ctx, id, memberId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersMembersUpdateResponse(rsp)
+}
+
+// CustomersListPaymentMethodsWithResponse List Customer Payment Methods
+//
+// Get saved payment methods of a customer.
+//
+// **Scopes**: `customers:read` `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/{id}/payment-methods (the `CustomersListPaymentMethods` operationId).
+func (c *ClientWithResponses) CustomersListPaymentMethodsWithResponse(ctx context.Context, id string, params *CustomersListPaymentMethodsParams, reqEditors ...RequestEditorFn) (*CustomersListPaymentMethodsResponse, error) {
+	rsp, err := c.CustomersListPaymentMethods(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersListPaymentMethodsResponse(rsp)
+}
+
+// CustomersGetStateWithResponse Get Customer State
+//
+// Get a customer state by ID.
+//
+// The customer state includes information about
+// the customer's active subscriptions and benefits.
+//
+// It's the ideal endpoint to use when you need to get a full overview
+// of a customer's status.
+//
+// **Scopes**: `customers:read` `customers:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/customers/{id}/state (the `CustomersGetState` operationId).
+func (c *ClientWithResponses) CustomersGetStateWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*CustomersGetStateResponse, error) {
+	rsp, err := c.CustomersGetState(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseCustomersGetStateResponse(rsp)
+}
+
+// DiscountsListWithResponse List Discounts
+//
+// List discounts.
+//
+// **Scopes**: `discounts:read` `discounts:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/discounts/ (the `DiscountsList` operationId).
+func (c *ClientWithResponses) DiscountsListWithResponse(ctx context.Context, params *DiscountsListParams, reqEditors ...RequestEditorFn) (*DiscountsListResponse, error) {
+	rsp, err := c.DiscountsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDiscountsListResponse(rsp)
+}
+
+// DiscountsCreateWithBodyWithResponse Create Discount
+//
+// Create a discount.
+//
+// **Scopes**: `discounts:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/discounts/ (the `DiscountsCreate` operationId).
+func (c *ClientWithResponses) DiscountsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DiscountsCreateResponse, error) {
+	rsp, err := c.DiscountsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDiscountsCreateResponse(rsp)
+}
+
+// DiscountsCreateWithResponse Create Discount
+//
+// Create a discount.
+//
+// **Scopes**: `discounts:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/discounts/ (the `DiscountsCreate` operationId).
+func (c *ClientWithResponses) DiscountsCreateWithResponse(ctx context.Context, body DiscountsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*DiscountsCreateResponse, error) {
+	rsp, err := c.DiscountsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDiscountsCreateResponse(rsp)
+}
+
+// DiscountsDeleteWithResponse Delete Discount
+//
+// Delete a discount.
+//
+// **Scopes**: `discounts:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/discounts/{id} (the `DiscountsDelete` operationId).
+func (c *ClientWithResponses) DiscountsDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DiscountsDeleteResponse, error) {
+	rsp, err := c.DiscountsDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDiscountsDeleteResponse(rsp)
+}
+
+// DiscountsGetWithResponse Get Discount
+//
+// Get a discount by ID.
+//
+// **Scopes**: `discounts:read` `discounts:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/discounts/{id} (the `DiscountsGet` operationId).
+func (c *ClientWithResponses) DiscountsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DiscountsGetResponse, error) {
+	rsp, err := c.DiscountsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDiscountsGetResponse(rsp)
+}
+
+// DiscountsUpdateWithBodyWithResponse Update Discount
+//
+// Update a discount.
+//
+// **Scopes**: `discounts:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/discounts/{id} (the `DiscountsUpdate` operationId).
+func (c *ClientWithResponses) DiscountsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DiscountsUpdateResponse, error) {
+	rsp, err := c.DiscountsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDiscountsUpdateResponse(rsp)
+}
+
+// DiscountsUpdateWithResponse Update Discount
+//
+// Update a discount.
+//
+// **Scopes**: `discounts:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/discounts/{id} (the `DiscountsUpdate` operationId).
+func (c *ClientWithResponses) DiscountsUpdateWithResponse(ctx context.Context, id string, body DiscountsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*DiscountsUpdateResponse, error) {
+	rsp, err := c.DiscountsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDiscountsUpdateResponse(rsp)
+}
+
+// DisputesListWithResponse List Disputes
+//
+// List disputes.
+//
+// **Scopes**: `disputes:read` `disputes:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/disputes/ (the `DisputesList` operationId).
+func (c *ClientWithResponses) DisputesListWithResponse(ctx context.Context, params *DisputesListParams, reqEditors ...RequestEditorFn) (*DisputesListResponse, error) {
+	rsp, err := c.DisputesList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDisputesListResponse(rsp)
+}
+
+// DisputesGetWithResponse Get Dispute
+//
+// Get a dispute by ID.
+//
+// **Scopes**: `disputes:read` `disputes:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/disputes/{id} (the `DisputesGet` operationId).
+func (c *ClientWithResponses) DisputesGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DisputesGetResponse, error) {
+	rsp, err := c.DisputesGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDisputesGetResponse(rsp)
+}
+
+// DisputesAcceptWithResponse Accept Dispute
+//
+// Accept a dispute, conceding the chargeback.
+//
+// Closes the dispute with the processor (settling it as `lost`) and records
+// the merchant's decision on the dispute's support case.
+//
+// **Scopes**: `disputes:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/disputes/{id}/accept (the `DisputesAccept` operationId).
+func (c *ClientWithResponses) DisputesAcceptWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DisputesAcceptResponse, error) {
+	rsp, err := c.DisputesAccept(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDisputesAcceptResponse(rsp)
+}
+
+// EventTypesListWithResponse List Event Types
+//
+// List event types with aggregated statistics.
+//
+// **Scopes**: `events:read` `events:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/event-types/ (the `EventTypesList` operationId).
+func (c *ClientWithResponses) EventTypesListWithResponse(ctx context.Context, params *EventTypesListParams, reqEditors ...RequestEditorFn) (*EventTypesListResponse, error) {
+	rsp, err := c.EventTypesList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventTypesListResponse(rsp)
+}
+
+// EventTypesUpdateWithBodyWithResponse Update Event Type
+//
+// Update an event type's label.
+//
+// **Scopes**: `events:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/event-types/{id} (the `EventTypesUpdate` operationId).
+func (c *ClientWithResponses) EventTypesUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EventTypesUpdateResponse, error) {
+	rsp, err := c.EventTypesUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventTypesUpdateResponse(rsp)
+}
+
+// EventTypesUpdateWithResponse Update Event Type
+//
+// Update an event type's label.
+//
+// **Scopes**: `events:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/event-types/{id} (the `EventTypesUpdate` operationId).
+func (c *ClientWithResponses) EventTypesUpdateWithResponse(ctx context.Context, id string, body EventTypesUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*EventTypesUpdateResponse, error) {
+	rsp, err := c.EventTypesUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventTypesUpdateResponse(rsp)
+}
+
+// EventsListWithResponse List Events
+//
+// List events.
+//
+// **Scopes**: `events:read` `events:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/events/ (the `EventsList` operationId).
+func (c *ClientWithResponses) EventsListWithResponse(ctx context.Context, params *EventsListParams, reqEditors ...RequestEditorFn) (*EventsListResponse, error) {
+	rsp, err := c.EventsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventsListResponse(rsp)
+}
+
+// EventsIngestWithBodyWithResponse Ingest Events
+//
+// Ingest batch of events.
+//
+// **Scopes**: `events:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/events/ingest (the `EventsIngest` operationId).
+func (c *ClientWithResponses) EventsIngestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EventsIngestResponse2, error) {
+	rsp, err := c.EventsIngestWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventsIngestResponse2(rsp)
+}
+
+// EventsIngestWithResponse Ingest Events
+//
+// Ingest batch of events.
+//
+// **Scopes**: `events:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/events/ingest (the `EventsIngest` operationId).
+func (c *ClientWithResponses) EventsIngestWithResponse(ctx context.Context, body EventsIngestJSONRequestBody, reqEditors ...RequestEditorFn) (*EventsIngestResponse2, error) {
+	rsp, err := c.EventsIngest(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventsIngestResponse2(rsp)
+}
+
+// EventsListNamesWithResponse List Event Names
+//
+// List event names.
+//
+// **Scopes**: `events:read` `events:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/events/names (the `EventsListNames` operationId).
+func (c *ClientWithResponses) EventsListNamesWithResponse(ctx context.Context, params *EventsListNamesParams, reqEditors ...RequestEditorFn) (*EventsListNamesResponse, error) {
+	rsp, err := c.EventsListNames(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventsListNamesResponse(rsp)
+}
+
+// EventsGetWithResponse Get Event
+//
+// Get an event by ID.
+//
+// **Scopes**: `events:read` `events:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/events/{id} (the `EventsGet` operationId).
+func (c *ClientWithResponses) EventsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*EventsGetResponse, error) {
+	rsp, err := c.EventsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseEventsGetResponse(rsp)
+}
+
+// FilesListWithResponse List Files
+//
+// List files.
+//
+// **Scopes**: `files:read` `files:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/files/ (the `FilesList` operationId).
+func (c *ClientWithResponses) FilesListWithResponse(ctx context.Context, params *FilesListParams, reqEditors ...RequestEditorFn) (*FilesListResponse, error) {
+	rsp, err := c.FilesList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesListResponse(rsp)
+}
+
+// FilesCreateWithBodyWithResponse Create File
+//
+// Create a file.
+//
+// **Scopes**: `files:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/files/ (the `FilesCreate` operationId).
+func (c *ClientWithResponses) FilesCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FilesCreateResponse, error) {
+	rsp, err := c.FilesCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesCreateResponse(rsp)
+}
+
+// FilesCreateWithResponse Create File
+//
+// Create a file.
+//
+// **Scopes**: `files:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/files/ (the `FilesCreate` operationId).
+func (c *ClientWithResponses) FilesCreateWithResponse(ctx context.Context, body FilesCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*FilesCreateResponse, error) {
+	rsp, err := c.FilesCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesCreateResponse(rsp)
+}
+
+// FilesDeleteWithResponse Delete File
+//
+// Delete a file.
+//
+// **Scopes**: `files:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/files/{id} (the `FilesDelete` operationId).
+func (c *ClientWithResponses) FilesDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*FilesDeleteResponse, error) {
+	rsp, err := c.FilesDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesDeleteResponse(rsp)
+}
+
+// FilesUpdateWithBodyWithResponse Update File
+//
+// Update a file.
+//
+// **Scopes**: `files:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/files/{id} (the `FilesUpdate` operationId).
+func (c *ClientWithResponses) FilesUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FilesUpdateResponse, error) {
+	rsp, err := c.FilesUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesUpdateResponse(rsp)
+}
+
+// FilesUpdateWithResponse Update File
+//
+// Update a file.
+//
+// **Scopes**: `files:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/files/{id} (the `FilesUpdate` operationId).
+func (c *ClientWithResponses) FilesUpdateWithResponse(ctx context.Context, id string, body FilesUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*FilesUpdateResponse, error) {
+	rsp, err := c.FilesUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesUpdateResponse(rsp)
+}
+
+// FilesUploadedWithBodyWithResponse Complete File Upload
+//
+// Complete a file upload.
+//
+// **Scopes**: `files:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/files/{id}/uploaded (the `FilesUploaded` operationId).
+func (c *ClientWithResponses) FilesUploadedWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FilesUploadedResponse, error) {
+	rsp, err := c.FilesUploadedWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesUploadedResponse(rsp)
+}
+
+// FilesUploadedWithResponse Complete File Upload
+//
+// Complete a file upload.
+//
+// **Scopes**: `files:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/files/{id}/uploaded (the `FilesUploaded` operationId).
+func (c *ClientWithResponses) FilesUploadedWithResponse(ctx context.Context, id string, body FilesUploadedJSONRequestBody, reqEditors ...RequestEditorFn) (*FilesUploadedResponse, error) {
+	rsp, err := c.FilesUploaded(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseFilesUploadedResponse(rsp)
+}
+
+// LicenseKeysListWithResponse List License Keys
+//
+// Get license keys connected to the given organization & filters.
+//
+// **Scopes**: `license_keys:read` `license_keys:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/license-keys/ (the `LicenseKeysList` operationId).
+func (c *ClientWithResponses) LicenseKeysListWithResponse(ctx context.Context, params *LicenseKeysListParams, reqEditors ...RequestEditorFn) (*LicenseKeysListResponse, error) {
+	rsp, err := c.LicenseKeysList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysListResponse(rsp)
+}
+
+// LicenseKeysActivateWithBodyWithResponse Activate License Key
+//
+// Activate a license key instance.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/license-keys/activate (the `LicenseKeysActivate` operationId).
+func (c *ClientWithResponses) LicenseKeysActivateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*LicenseKeysActivateResponse, error) {
+	rsp, err := c.LicenseKeysActivateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysActivateResponse(rsp)
+}
+
+// LicenseKeysActivateWithResponse Activate License Key
+//
+// Activate a license key instance.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/license-keys/activate (the `LicenseKeysActivate` operationId).
+func (c *ClientWithResponses) LicenseKeysActivateWithResponse(ctx context.Context, body LicenseKeysActivateJSONRequestBody, reqEditors ...RequestEditorFn) (*LicenseKeysActivateResponse, error) {
+	rsp, err := c.LicenseKeysActivate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysActivateResponse(rsp)
+}
+
+// LicenseKeysDeactivateWithBodyWithResponse Deactivate License Key
+//
+// Deactivate a license key instance.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/license-keys/deactivate (the `LicenseKeysDeactivate` operationId).
+func (c *ClientWithResponses) LicenseKeysDeactivateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*LicenseKeysDeactivateResponse, error) {
+	rsp, err := c.LicenseKeysDeactivateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysDeactivateResponse(rsp)
+}
+
+// LicenseKeysDeactivateWithResponse Deactivate License Key
+//
+// Deactivate a license key instance.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/license-keys/deactivate (the `LicenseKeysDeactivate` operationId).
+func (c *ClientWithResponses) LicenseKeysDeactivateWithResponse(ctx context.Context, body LicenseKeysDeactivateJSONRequestBody, reqEditors ...RequestEditorFn) (*LicenseKeysDeactivateResponse, error) {
+	rsp, err := c.LicenseKeysDeactivate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysDeactivateResponse(rsp)
+}
+
+// LicenseKeysValidateWithBodyWithResponse Validate License Key
+//
+// Validate a license key.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/license-keys/validate (the `LicenseKeysValidate` operationId).
+func (c *ClientWithResponses) LicenseKeysValidateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*LicenseKeysValidateResponse, error) {
+	rsp, err := c.LicenseKeysValidateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysValidateResponse(rsp)
+}
+
+// LicenseKeysValidateWithResponse Validate License Key
+//
+// Validate a license key.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/license-keys/validate (the `LicenseKeysValidate` operationId).
+func (c *ClientWithResponses) LicenseKeysValidateWithResponse(ctx context.Context, body LicenseKeysValidateJSONRequestBody, reqEditors ...RequestEditorFn) (*LicenseKeysValidateResponse, error) {
+	rsp, err := c.LicenseKeysValidate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysValidateResponse(rsp)
+}
+
+// LicenseKeysGetWithResponse Get License Key
+//
+// Get a license key.
+//
+// **Scopes**: `license_keys:read` `license_keys:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/license-keys/{id} (the `LicenseKeysGet` operationId).
+func (c *ClientWithResponses) LicenseKeysGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*LicenseKeysGetResponse, error) {
+	rsp, err := c.LicenseKeysGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysGetResponse(rsp)
+}
+
+// LicenseKeysUpdateWithBodyWithResponse Update License Key
+//
+// Update a license key.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/license-keys/{id} (the `LicenseKeysUpdate` operationId).
+func (c *ClientWithResponses) LicenseKeysUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*LicenseKeysUpdateResponse, error) {
+	rsp, err := c.LicenseKeysUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysUpdateResponse(rsp)
+}
+
+// LicenseKeysUpdateWithResponse Update License Key
+//
+// Update a license key.
+//
+// **Scopes**: `license_keys:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/license-keys/{id} (the `LicenseKeysUpdate` operationId).
+func (c *ClientWithResponses) LicenseKeysUpdateWithResponse(ctx context.Context, id string, body LicenseKeysUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*LicenseKeysUpdateResponse, error) {
+	rsp, err := c.LicenseKeysUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysUpdateResponse(rsp)
+}
+
+// LicenseKeysGetActivationWithResponse Get Activation
+//
+// Get a license key activation.
+//
+// **Scopes**: `license_keys:read` `license_keys:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/license-keys/{id}/activations/{activation_id} (the `LicenseKeysGetActivation` operationId).
+func (c *ClientWithResponses) LicenseKeysGetActivationWithResponse(ctx context.Context, id string, activationId string, reqEditors ...RequestEditorFn) (*LicenseKeysGetActivationResponse, error) {
+	rsp, err := c.LicenseKeysGetActivation(ctx, id, activationId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysGetActivationResponse(rsp)
+}
+
+// LicenseKeysRotateWithResponse Rotate License Key
+//
+// Rotate a license key.
+//
+// Generates a new key string for the same license key record. The previous
+// key string immediately stops validating. Status, usage, limits, expiry,
+// and activations are preserved.
+//
+// **Scopes**: `license_keys:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/license-keys/{id}/rotate (the `LicenseKeysRotate` operationId).
+func (c *ClientWithResponses) LicenseKeysRotateWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*LicenseKeysRotateResponse, error) {
+	rsp, err := c.LicenseKeysRotate(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseLicenseKeysRotateResponse(rsp)
+}
+
+// MetersListWithResponse List Meters
+//
+// List meters.
+//
+// **Scopes**: `meters:read` `meters:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/meters/ (the `MetersList` operationId).
+func (c *ClientWithResponses) MetersListWithResponse(ctx context.Context, params *MetersListParams, reqEditors ...RequestEditorFn) (*MetersListResponse, error) {
+	rsp, err := c.MetersList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersListResponse(rsp)
+}
+
+// MetersCreateWithBodyWithResponse Create Meter
+//
+// Create a meter.
+//
+// **Scopes**: `meters:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/meters/ (the `MetersCreate` operationId).
+func (c *ClientWithResponses) MetersCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MetersCreateResponse, error) {
+	rsp, err := c.MetersCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersCreateResponse(rsp)
+}
+
+// MetersCreateWithResponse Create Meter
+//
+// Create a meter.
+//
+// **Scopes**: `meters:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/meters/ (the `MetersCreate` operationId).
+func (c *ClientWithResponses) MetersCreateWithResponse(ctx context.Context, body MetersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*MetersCreateResponse, error) {
+	rsp, err := c.MetersCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersCreateResponse(rsp)
+}
+
+// MetersGetExternalWithResponse Get Meter by External ID
+//
+// Get a meter by external ID.
+//
+// **Scopes**: `meters:read` `meters:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/meters/external/{external_id} (the `MetersGetExternal` operationId).
+func (c *ClientWithResponses) MetersGetExternalWithResponse(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*MetersGetExternalResponse, error) {
+	rsp, err := c.MetersGetExternal(ctx, externalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersGetExternalResponse(rsp)
+}
+
+// MetersGetWithResponse Get Meter
+//
+// Get a meter by ID.
+//
+// **Scopes**: `meters:read` `meters:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/meters/{id} (the `MetersGet` operationId).
+func (c *ClientWithResponses) MetersGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*MetersGetResponse, error) {
+	rsp, err := c.MetersGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersGetResponse(rsp)
+}
+
+// MetersUpdateWithBodyWithResponse Update Meter
+//
+// Update a meter.
+//
+// **Scopes**: `meters:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/meters/{id} (the `MetersUpdate` operationId).
+func (c *ClientWithResponses) MetersUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MetersUpdateResponse, error) {
+	rsp, err := c.MetersUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersUpdateResponse(rsp)
+}
+
+// MetersUpdateWithResponse Update Meter
+//
+// Update a meter.
+//
+// **Scopes**: `meters:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/meters/{id} (the `MetersUpdate` operationId).
+func (c *ClientWithResponses) MetersUpdateWithResponse(ctx context.Context, id string, body MetersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*MetersUpdateResponse, error) {
+	rsp, err := c.MetersUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersUpdateResponse(rsp)
+}
+
+// MetersQuantitiesWithResponse Get Meter Quantities
+//
+// Get quantities of a meter over a time period.
+//
+// **Scopes**: `meters:read` `meters:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/meters/{id}/quantities (the `MetersQuantities` operationId).
+func (c *ClientWithResponses) MetersQuantitiesWithResponse(ctx context.Context, id string, params *MetersQuantitiesParams, reqEditors ...RequestEditorFn) (*MetersQuantitiesResponse, error) {
+	rsp, err := c.MetersQuantities(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetersQuantitiesResponse(rsp)
+}
+
+// MetricsGetWithResponse Get Metrics
+//
+// Get metrics about your orders and subscriptions.
+//
+// Currency values are output in cents.
+//
+// **Scopes**: `metrics:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/metrics/ (the `MetricsGet` operationId).
+func (c *ClientWithResponses) MetricsGetWithResponse(ctx context.Context, params *MetricsGetParams, reqEditors ...RequestEditorFn) (*MetricsGetResponse, error) {
+	rsp, err := c.MetricsGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetricsGetResponse(rsp)
+}
+
+// MetricsLimitsWithResponse Get Metrics Limits
+//
+// Get the interval limits for the metrics endpoint.
+//
+// **Scopes**: `metrics:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/metrics/limits (the `MetricsLimits` operationId).
+func (c *ClientWithResponses) MetricsLimitsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*MetricsLimitsResponse, error) {
+	rsp, err := c.MetricsLimits(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseMetricsLimitsResponse(rsp)
+}
+
+// Oauth2AuthorizeWithResponse Authorize
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/oauth2/authorize (the `Oauth2Authorize` operationId).
+func (c *ClientWithResponses) Oauth2AuthorizeWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*Oauth2AuthorizeResponse, error) {
+	rsp, err := c.Oauth2Authorize(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2AuthorizeResponse(rsp)
+}
+
+// Oauth2IntrospectTokenWithBodyWithResponse Introspect Token
+//
+// Get information about an access token.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/introspect (the `Oauth2IntrospectToken` operationId).
+func (c *ClientWithResponses) Oauth2IntrospectTokenWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*Oauth2IntrospectTokenResponse, error) {
+	rsp, err := c.Oauth2IntrospectTokenWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2IntrospectTokenResponse(rsp)
+}
+
+// Oauth2IntrospectTokenWithFormdataBodyWithResponse Introspect Token
+//
+// Get information about an access token.
+//
+// Takes a body of the `application/x-www-form-urlencoded` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/introspect (the `Oauth2IntrospectToken` operationId).
+func (c *ClientWithResponses) Oauth2IntrospectTokenWithFormdataBodyWithResponse(ctx context.Context, body Oauth2IntrospectTokenFormdataRequestBody, reqEditors ...RequestEditorFn) (*Oauth2IntrospectTokenResponse, error) {
+	rsp, err := c.Oauth2IntrospectTokenWithFormdataBody(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2IntrospectTokenResponse(rsp)
+}
+
+// Oauth2ClientsOauth2CreateClientWithBodyWithResponse Create Client
+//
+// Create an OAuth2 client.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/register (the `Oauth2ClientsOauth2CreateClient` operationId).
+func (c *ClientWithResponses) Oauth2ClientsOauth2CreateClientWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*Oauth2ClientsOauth2CreateClientResponse, error) {
+	rsp, err := c.Oauth2ClientsOauth2CreateClientWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2ClientsOauth2CreateClientResponse(rsp)
+}
+
+// Oauth2ClientsOauth2CreateClientWithResponse Create Client
+//
+// Create an OAuth2 client.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/register (the `Oauth2ClientsOauth2CreateClient` operationId).
+func (c *ClientWithResponses) Oauth2ClientsOauth2CreateClientWithResponse(ctx context.Context, body Oauth2ClientsOauth2CreateClientJSONRequestBody, reqEditors ...RequestEditorFn) (*Oauth2ClientsOauth2CreateClientResponse, error) {
+	rsp, err := c.Oauth2ClientsOauth2CreateClient(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2ClientsOauth2CreateClientResponse(rsp)
+}
+
+// Oauth2ClientsOauth2DeleteClientWithResponse Delete Client
+//
+// Delete an OAuth2 client.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/oauth2/register/{client_id} (the `Oauth2ClientsOauth2DeleteClient` operationId).
+func (c *ClientWithResponses) Oauth2ClientsOauth2DeleteClientWithResponse(ctx context.Context, clientId string, reqEditors ...RequestEditorFn) (*Oauth2ClientsOauth2DeleteClientResponse, error) {
+	rsp, err := c.Oauth2ClientsOauth2DeleteClient(ctx, clientId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2ClientsOauth2DeleteClientResponse(rsp)
+}
+
+// Oauth2ClientsOauth2GetClientWithResponse Get Client
+//
+// Get an OAuth2 client by Client ID.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/oauth2/register/{client_id} (the `Oauth2ClientsOauth2GetClient` operationId).
+func (c *ClientWithResponses) Oauth2ClientsOauth2GetClientWithResponse(ctx context.Context, clientId string, reqEditors ...RequestEditorFn) (*Oauth2ClientsOauth2GetClientResponse, error) {
+	rsp, err := c.Oauth2ClientsOauth2GetClient(ctx, clientId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2ClientsOauth2GetClientResponse(rsp)
+}
+
+// Oauth2ClientsOauth2UpdateClientWithBodyWithResponse Update Client
+//
+// Update an OAuth2 client.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/oauth2/register/{client_id} (the `Oauth2ClientsOauth2UpdateClient` operationId).
+func (c *ClientWithResponses) Oauth2ClientsOauth2UpdateClientWithBodyWithResponse(ctx context.Context, clientId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*Oauth2ClientsOauth2UpdateClientResponse, error) {
+	rsp, err := c.Oauth2ClientsOauth2UpdateClientWithBody(ctx, clientId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2ClientsOauth2UpdateClientResponse(rsp)
+}
+
+// Oauth2ClientsOauth2UpdateClientWithResponse Update Client
+//
+// Update an OAuth2 client.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PUT /v1/oauth2/register/{client_id} (the `Oauth2ClientsOauth2UpdateClient` operationId).
+func (c *ClientWithResponses) Oauth2ClientsOauth2UpdateClientWithResponse(ctx context.Context, clientId string, body Oauth2ClientsOauth2UpdateClientJSONRequestBody, reqEditors ...RequestEditorFn) (*Oauth2ClientsOauth2UpdateClientResponse, error) {
+	rsp, err := c.Oauth2ClientsOauth2UpdateClient(ctx, clientId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2ClientsOauth2UpdateClientResponse(rsp)
+}
+
+// Oauth2RevokeTokenWithBodyWithResponse Revoke Token
+//
+// Revoke an access token or a refresh token.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/revoke (the `Oauth2RevokeToken` operationId).
+func (c *ClientWithResponses) Oauth2RevokeTokenWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*Oauth2RevokeTokenResponse, error) {
+	rsp, err := c.Oauth2RevokeTokenWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2RevokeTokenResponse(rsp)
+}
+
+// Oauth2RevokeTokenWithFormdataBodyWithResponse Revoke Token
+//
+// Revoke an access token or a refresh token.
+//
+// Takes a body of the `application/x-www-form-urlencoded` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/revoke (the `Oauth2RevokeToken` operationId).
+func (c *ClientWithResponses) Oauth2RevokeTokenWithFormdataBodyWithResponse(ctx context.Context, body Oauth2RevokeTokenFormdataRequestBody, reqEditors ...RequestEditorFn) (*Oauth2RevokeTokenResponse, error) {
+	rsp, err := c.Oauth2RevokeTokenWithFormdataBody(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2RevokeTokenResponse(rsp)
+}
+
+// Oauth2RequestTokenWithBodyWithResponse Request Token
+//
+// Request an access token using a valid grant.
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/token (the `Oauth2RequestToken` operationId).
+func (c *ClientWithResponses) Oauth2RequestTokenWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*Oauth2RequestTokenResponse, error) {
+	rsp, err := c.Oauth2RequestTokenWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2RequestTokenResponse(rsp)
+}
+
+// Oauth2RequestTokenWithFormdataBodyWithResponse Request Token
+//
+// Request an access token using a valid grant.
+//
+// Takes a body of the `application/x-www-form-urlencoded` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/oauth2/token (the `Oauth2RequestToken` operationId).
+func (c *ClientWithResponses) Oauth2RequestTokenWithFormdataBodyWithResponse(ctx context.Context, body Oauth2RequestTokenFormdataRequestBody, reqEditors ...RequestEditorFn) (*Oauth2RequestTokenResponse, error) {
+	rsp, err := c.Oauth2RequestTokenWithFormdataBody(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2RequestTokenResponse(rsp)
+}
+
+// Oauth2UserinfoWithResponse Get User Info
+//
+// Get information about the authenticated user.
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/oauth2/userinfo (the `Oauth2Userinfo` operationId).
+func (c *ClientWithResponses) Oauth2UserinfoWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*Oauth2UserinfoResponse, error) {
+	rsp, err := c.Oauth2Userinfo(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOauth2UserinfoResponse(rsp)
+}
+
+// OrdersListWithResponse List Orders
+//
+// List orders.
+//
+// **Scopes**: `orders:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/orders/ (the `OrdersList` operationId).
+func (c *ClientWithResponses) OrdersListWithResponse(ctx context.Context, params *OrdersListParams, reqEditors ...RequestEditorFn) (*OrdersListResponse, error) {
+	rsp, err := c.OrdersList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersListResponse(rsp)
+}
+
+// OrdersCreateWithBodyWithResponse Create Order
+//
+// Create a draft order for an off-session charge against a saved payment
+// method. The order is created with `status=draft` and no invoice number;
+// call `POST /v1/orders/{id}/finalize` to attempt the charge.
+//
+// Reference the customer by `customer_id` or `external_customer_id`, and the
+// product by `product_id` or `external_product_id`.
+//
+// The organization must have the `off_session_charges_enabled` feature flag.
+//
+// **Scopes**: `orders:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/orders/ (the `OrdersCreate` operationId).
+func (c *ClientWithResponses) OrdersCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrdersCreateResponse, error) {
+	rsp, err := c.OrdersCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersCreateResponse(rsp)
+}
+
+// OrdersCreateWithResponse Create Order
+//
+// Create a draft order for an off-session charge against a saved payment
+// method. The order is created with `status=draft` and no invoice number;
+// call `POST /v1/orders/{id}/finalize` to attempt the charge.
+//
+// Reference the customer by `customer_id` or `external_customer_id`, and the
+// product by `product_id` or `external_product_id`.
+//
+// The organization must have the `off_session_charges_enabled` feature flag.
+//
+// **Scopes**: `orders:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/orders/ (the `OrdersCreate` operationId).
+func (c *ClientWithResponses) OrdersCreateWithResponse(ctx context.Context, body OrdersCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*OrdersCreateResponse, error) {
+	rsp, err := c.OrdersCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersCreateResponse(rsp)
+}
+
+// OrdersExportWithResponse Export Orders
+//
+// Export orders as a CSV file.
+//
+// **Scopes**: `orders:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/orders/export (the `OrdersExport` operationId).
+func (c *ClientWithResponses) OrdersExportWithResponse(ctx context.Context, params *OrdersExportParams, reqEditors ...RequestEditorFn) (*OrdersExportResponse, error) {
+	rsp, err := c.OrdersExport(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersExportResponse(rsp)
+}
+
+// OrdersGetWithResponse Get Order
+//
+// Get an order by ID.
+//
+// **Scopes**: `orders:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/orders/{id} (the `OrdersGet` operationId).
+func (c *ClientWithResponses) OrdersGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*OrdersGetResponse, error) {
+	rsp, err := c.OrdersGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersGetResponse(rsp)
+}
+
+// OrdersUpdateWithBodyWithResponse Update Order
+//
+// Update an order.
+//
+// **Scopes**: `orders:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/orders/{id} (the `OrdersUpdate` operationId).
+func (c *ClientWithResponses) OrdersUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrdersUpdateResponse, error) {
+	rsp, err := c.OrdersUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersUpdateResponse(rsp)
+}
+
+// OrdersUpdateWithResponse Update Order
+//
+// Update an order.
+//
+// **Scopes**: `orders:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/orders/{id} (the `OrdersUpdate` operationId).
+func (c *ClientWithResponses) OrdersUpdateWithResponse(ctx context.Context, id string, body OrdersUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*OrdersUpdateResponse, error) {
+	rsp, err := c.OrdersUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersUpdateResponse(rsp)
+}
+
+// OrdersFinalizeWithBodyWithResponse Finalize Order
+//
+// Finalize a draft order and synchronously attempt an off-session charge.
+//
+// On success, the order transitions to `paid` and benefit grants fire
+// before the response returns. On failure (decline, missing payment method,
+// SCA challenge), the order stays in `draft` and a 4xx error is returned.
+//
+// If the charge requires customer authentication (`PaymentActionRequired`),
+// send the customer to `https://polar.sh/<org-slug>/portal/orders/<order-id>/pay`
+// (`https://sandbox.polar.sh/...` in the sandbox) to authenticate and pay it in
+// the customer portal.
+//
+// The request fails with 412 if the order is not in `draft` status.
+//
+// **Scopes**: `orders:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/orders/{id}/finalize (the `OrdersFinalize` operationId).
+func (c *ClientWithResponses) OrdersFinalizeWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrdersFinalizeResponse, error) {
+	rsp, err := c.OrdersFinalizeWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersFinalizeResponse(rsp)
+}
+
+// OrdersFinalizeWithResponse Finalize Order
+//
+// Finalize a draft order and synchronously attempt an off-session charge.
+//
+// On success, the order transitions to `paid` and benefit grants fire
+// before the response returns. On failure (decline, missing payment method,
+// SCA challenge), the order stays in `draft` and a 4xx error is returned.
+//
+// If the charge requires customer authentication (`PaymentActionRequired`),
+// send the customer to `https://polar.sh/<org-slug>/portal/orders/<order-id>/pay`
+// (`https://sandbox.polar.sh/...` in the sandbox) to authenticate and pay it in
+// the customer portal.
+//
+// The request fails with 412 if the order is not in `draft` status.
+//
+// **Scopes**: `orders:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/orders/{id}/finalize (the `OrdersFinalize` operationId).
+func (c *ClientWithResponses) OrdersFinalizeWithResponse(ctx context.Context, id string, body OrdersFinalizeJSONRequestBody, reqEditors ...RequestEditorFn) (*OrdersFinalizeResponse, error) {
+	rsp, err := c.OrdersFinalize(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersFinalizeResponse(rsp)
+}
+
+// OrdersInvoiceWithResponse Get Order Invoice
+//
+// Get an order's invoice data.
+//
+// **Scopes**: `orders:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/orders/{id}/invoice (the `OrdersInvoice` operationId).
+func (c *ClientWithResponses) OrdersInvoiceWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*OrdersInvoiceResponse, error) {
+	rsp, err := c.OrdersInvoice(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersInvoiceResponse(rsp)
+}
+
+// OrdersGenerateInvoiceWithResponse Generate Order Invoice
+//
+// Trigger generation of an order's invoice.
+//
+// **Scopes**: `orders:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/orders/{id}/invoice (the `OrdersGenerateInvoice` operationId).
+func (c *ClientWithResponses) OrdersGenerateInvoiceWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*OrdersGenerateInvoiceResponse, error) {
+	rsp, err := c.OrdersGenerateInvoice(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersGenerateInvoiceResponse(rsp)
+}
+
+// OrdersReceiptWithResponse Get Order Receipt
+//
+// Get a presigned URL to download an order's receipt PDF.
+//
+// **Scopes**: `orders:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/orders/{id}/receipt (the `OrdersReceipt` operationId).
+func (c *ClientWithResponses) OrdersReceiptWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*OrdersReceiptResponse, error) {
+	rsp, err := c.OrdersReceipt(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrdersReceiptResponse(rsp)
+}
+
+// OrganizationsListWithResponse List Organizations
+//
+// List organizations.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/organizations/ (the `OrganizationsList` operationId).
+func (c *ClientWithResponses) OrganizationsListWithResponse(ctx context.Context, params *OrganizationsListParams, reqEditors ...RequestEditorFn) (*OrganizationsListResponse, error) {
+	rsp, err := c.OrganizationsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsListResponse(rsp)
+}
+
+// OrganizationsCreateWithBodyWithResponse Create Organization
+//
+// Create an organization.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/organizations/ (the `OrganizationsCreate` operationId).
+func (c *ClientWithResponses) OrganizationsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrganizationsCreateResponse, error) {
+	rsp, err := c.OrganizationsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsCreateResponse(rsp)
+}
+
+// OrganizationsCreateWithResponse Create Organization
+//
+// Create an organization.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/organizations/ (the `OrganizationsCreate` operationId).
+func (c *ClientWithResponses) OrganizationsCreateWithResponse(ctx context.Context, body OrganizationsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*OrganizationsCreateResponse, error) {
+	rsp, err := c.OrganizationsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsCreateResponse(rsp)
+}
+
+// OrganizationsGetExternalWithResponse Get Organization by External ID
+//
+// Get an organization by external ID.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/organizations/external/{external_id} (the `OrganizationsGetExternal` operationId).
+func (c *ClientWithResponses) OrganizationsGetExternalWithResponse(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*OrganizationsGetExternalResponse, error) {
+	rsp, err := c.OrganizationsGetExternal(ctx, externalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsGetExternalResponse(rsp)
+}
+
+// OrganizationsUpdateExternalWithBodyWithResponse Update Organization by External ID
+//
+// Update an organization by external ID.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/organizations/external/{external_id} (the `OrganizationsUpdateExternal` operationId).
+func (c *ClientWithResponses) OrganizationsUpdateExternalWithBodyWithResponse(ctx context.Context, externalId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrganizationsUpdateExternalResponse, error) {
+	rsp, err := c.OrganizationsUpdateExternalWithBody(ctx, externalId, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsUpdateExternalResponse(rsp)
+}
+
+// OrganizationsUpdateExternalWithResponse Update Organization by External ID
+//
+// Update an organization by external ID.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/organizations/external/{external_id} (the `OrganizationsUpdateExternal` operationId).
+func (c *ClientWithResponses) OrganizationsUpdateExternalWithResponse(ctx context.Context, externalId string, body OrganizationsUpdateExternalJSONRequestBody, reqEditors ...RequestEditorFn) (*OrganizationsUpdateExternalResponse, error) {
+	rsp, err := c.OrganizationsUpdateExternal(ctx, externalId, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsUpdateExternalResponse(rsp)
+}
+
+// OrganizationsGetWithResponse Get Organization
+//
+// Get an organization by ID.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/organizations/{id} (the `OrganizationsGet` operationId).
+func (c *ClientWithResponses) OrganizationsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*OrganizationsGetResponse, error) {
+	rsp, err := c.OrganizationsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsGetResponse(rsp)
+}
+
+// OrganizationsUpdateWithBodyWithResponse Update Organization
+//
+// Update an organization.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/organizations/{id} (the `OrganizationsUpdate` operationId).
+func (c *ClientWithResponses) OrganizationsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrganizationsUpdateResponse, error) {
+	rsp, err := c.OrganizationsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsUpdateResponse(rsp)
+}
+
+// OrganizationsUpdateWithResponse Update Organization
+//
+// Update an organization.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/organizations/{id} (the `OrganizationsUpdate` operationId).
+func (c *ClientWithResponses) OrganizationsUpdateWithResponse(ctx context.Context, id string, body OrganizationsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*OrganizationsUpdateResponse, error) {
+	rsp, err := c.OrganizationsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsUpdateResponse(rsp)
+}
+
+// OrganizationDomainsListWithResponse List Organization Domains
+//
+// List the domains of an organization, verified or pending.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/organizations/{id}/domains/ (the `OrganizationDomainsList` operationId).
+func (c *ClientWithResponses) OrganizationDomainsListWithResponse(ctx context.Context, id string, params *OrganizationDomainsListParams, reqEditors ...RequestEditorFn) (*OrganizationDomainsListResponse, error) {
+	rsp, err := c.OrganizationDomainsList(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationDomainsListResponse(rsp)
+}
+
+// OrganizationDomainsCreateWithBodyWithResponse Create Organization Domain
+//
+// Add a domain to an organization, pending verification.
+//
+// Add a DNS TXT record with the returned `verification_record_name` and
+// `verification_record_value`, then verify the domain.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/organizations/{id}/domains/ (the `OrganizationDomainsCreate` operationId).
+func (c *ClientWithResponses) OrganizationDomainsCreateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrganizationDomainsCreateResponse, error) {
+	rsp, err := c.OrganizationDomainsCreateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationDomainsCreateResponse(rsp)
+}
+
+// OrganizationDomainsCreateWithResponse Create Organization Domain
+//
+// Add a domain to an organization, pending verification.
+//
+// Add a DNS TXT record with the returned `verification_record_name` and
+// `verification_record_value`, then verify the domain.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/organizations/{id}/domains/ (the `OrganizationDomainsCreate` operationId).
+func (c *ClientWithResponses) OrganizationDomainsCreateWithResponse(ctx context.Context, id string, body OrganizationDomainsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*OrganizationDomainsCreateResponse, error) {
+	rsp, err := c.OrganizationDomainsCreate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationDomainsCreateResponse(rsp)
+}
+
+// OrganizationDomainsDeleteWithResponse Delete Organization Domain
+//
+// Remove a domain from an organization.
+//
+// Apple Pay and Google Pay stop on its hosts. The domain stays in the embed
+// hosts.
+//
+// **Scopes**: `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/organizations/{id}/domains/{domain_id} (the `OrganizationDomainsDelete` operationId).
+func (c *ClientWithResponses) OrganizationDomainsDeleteWithResponse(ctx context.Context, id string, domainId openapi_types.UUID, reqEditors ...RequestEditorFn) (*OrganizationDomainsDeleteResponse, error) {
+	rsp, err := c.OrganizationDomainsDelete(ctx, id, domainId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationDomainsDeleteResponse(rsp)
+}
+
+// OrganizationDomainsVerifyWithResponse Verify Organization Domain
+//
+// Verify a domain by looking up its DNS TXT record.
+//
+// Adds the domain and its subdomains to the embed hosts. Once the organization
+// can take payments, Apple Pay and Google Pay work on them. DNS changes can
+// take a few minutes to propagate: retry on a 400. Verifying a verified domain
+// returns it unchanged.
+//
+// **Scopes**: `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/organizations/{id}/domains/{domain_id}/verify (the `OrganizationDomainsVerify` operationId).
+func (c *ClientWithResponses) OrganizationDomainsVerifyWithResponse(ctx context.Context, id string, domainId openapi_types.UUID, reqEditors ...RequestEditorFn) (*OrganizationDomainsVerifyResponse, error) {
+	rsp, err := c.OrganizationDomainsVerify(ctx, id, domainId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationDomainsVerifyResponse(rsp)
+}
+
+// OrganizationsRemoveEmbedHostWithResponse Remove Organization Embed Host
+//
+// Stop a host from embedding an organization's checkout.
+//
+// Embeds on that host stop working at once.
+//
+// **Scopes**: `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/organizations/{id}/embed-hosts (the `OrganizationsRemoveEmbedHost` operationId).
+func (c *ClientWithResponses) OrganizationsRemoveEmbedHostWithResponse(ctx context.Context, id string, params *OrganizationsRemoveEmbedHostParams, reqEditors ...RequestEditorFn) (*OrganizationsRemoveEmbedHostResponse, error) {
+	rsp, err := c.OrganizationsRemoveEmbedHost(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsRemoveEmbedHostResponse(rsp)
+}
+
+// OrganizationsListEmbedHostsWithResponse List Organization Embed Hosts
+//
+// List the hosts allowed to embed an organization's checkout.
+//
+// **Scopes**: `organizations:read` `organizations:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/organizations/{id}/embed-hosts (the `OrganizationsListEmbedHosts` operationId).
+func (c *ClientWithResponses) OrganizationsListEmbedHostsWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*OrganizationsListEmbedHostsResponse, error) {
+	rsp, err := c.OrganizationsListEmbedHosts(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsListEmbedHostsResponse(rsp)
+}
+
+// OrganizationsAddEmbedHostsWithBodyWithResponse Add Organization Embed Hosts
+//
+// Allow hosts to embed an organization's checkout.
+//
+// Hosts already on the list are left as they are.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/organizations/{id}/embed-hosts (the `OrganizationsAddEmbedHosts` operationId).
+func (c *ClientWithResponses) OrganizationsAddEmbedHostsWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*OrganizationsAddEmbedHostsResponse, error) {
+	rsp, err := c.OrganizationsAddEmbedHostsWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsAddEmbedHostsResponse(rsp)
+}
+
+// OrganizationsAddEmbedHostsWithResponse Add Organization Embed Hosts
+//
+// Allow hosts to embed an organization's checkout.
+//
+// Hosts already on the list are left as they are.
+//
+// **Scopes**: `organizations:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/organizations/{id}/embed-hosts (the `OrganizationsAddEmbedHosts` operationId).
+func (c *ClientWithResponses) OrganizationsAddEmbedHostsWithResponse(ctx context.Context, id string, body OrganizationsAddEmbedHostsJSONRequestBody, reqEditors ...RequestEditorFn) (*OrganizationsAddEmbedHostsResponse, error) {
+	rsp, err := c.OrganizationsAddEmbedHosts(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseOrganizationsAddEmbedHostsResponse(rsp)
+}
+
+// PaymentsListWithResponse List Payments
+//
+// List payments.
+//
+// **Scopes**: `payments:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/payments/ (the `PaymentsList` operationId).
+func (c *ClientWithResponses) PaymentsListWithResponse(ctx context.Context, params *PaymentsListParams, reqEditors ...RequestEditorFn) (*PaymentsListResponse, error) {
+	rsp, err := c.PaymentsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePaymentsListResponse(rsp)
+}
+
+// PaymentsGetWithResponse Get Payment
+//
+// Get a payment by ID.
+//
+// **Scopes**: `payments:read`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/payments/{id} (the `PaymentsGet` operationId).
+func (c *ClientWithResponses) PaymentsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*PaymentsGetResponse, error) {
+	rsp, err := c.PaymentsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePaymentsGetResponse(rsp)
+}
+
+// PlatformWebhooksListDeliveriesWithResponse List Deliveries
+//
+// List delivery attempts to platform-owned endpoints.
+//
+// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/platforms/webhooks/deliveries (the `PlatformWebhooksListDeliveries` operationId).
+func (c *ClientWithResponses) PlatformWebhooksListDeliveriesWithResponse(ctx context.Context, params *PlatformWebhooksListDeliveriesParams, reqEditors ...RequestEditorFn) (*PlatformWebhooksListDeliveriesResponse, error) {
+	rsp, err := c.PlatformWebhooksListDeliveries(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksListDeliveriesResponse(rsp)
+}
+
+// PlatformWebhooksListEndpointsWithResponse List Endpoints
+//
+// List webhook endpoints owned by the platform.
+//
+// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/platforms/webhooks/endpoints (the `PlatformWebhooksListEndpoints` operationId).
+func (c *ClientWithResponses) PlatformWebhooksListEndpointsWithResponse(ctx context.Context, params *PlatformWebhooksListEndpointsParams, reqEditors ...RequestEditorFn) (*PlatformWebhooksListEndpointsResponse, error) {
+	rsp, err := c.PlatformWebhooksListEndpoints(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksListEndpointsResponse(rsp)
+}
+
+// PlatformWebhooksCreateEndpointWithBodyWithResponse Create Endpoint
+//
+// Subscribe to events from all organizations managed by this platform.
+//
+// Save the signing secret. You can only retrieve it when creating the endpoint or rotating the secret.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/platforms/webhooks/endpoints (the `PlatformWebhooksCreateEndpoint` operationId).
+func (c *ClientWithResponses) PlatformWebhooksCreateEndpointWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PlatformWebhooksCreateEndpointResponse, error) {
+	rsp, err := c.PlatformWebhooksCreateEndpointWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksCreateEndpointResponse(rsp)
+}
+
+// PlatformWebhooksCreateEndpointWithResponse Create Endpoint
+//
+// Subscribe to events from all organizations managed by this platform.
+//
+// Save the signing secret. You can only retrieve it when creating the endpoint or rotating the secret.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/platforms/webhooks/endpoints (the `PlatformWebhooksCreateEndpoint` operationId).
+func (c *ClientWithResponses) PlatformWebhooksCreateEndpointWithResponse(ctx context.Context, body PlatformWebhooksCreateEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*PlatformWebhooksCreateEndpointResponse, error) {
+	rsp, err := c.PlatformWebhooksCreateEndpoint(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksCreateEndpointResponse(rsp)
+}
+
+// PlatformWebhooksDeleteEndpointWithResponse Delete Endpoint
+//
+// Delete a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksDeleteEndpoint` operationId).
+func (c *ClientWithResponses) PlatformWebhooksDeleteEndpointWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*PlatformWebhooksDeleteEndpointResponse, error) {
+	rsp, err := c.PlatformWebhooksDeleteEndpoint(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksDeleteEndpointResponse(rsp)
+}
+
+// PlatformWebhooksGetEndpointWithResponse Get Endpoint
+//
+// Get a platform webhook endpoint by ID.
+//
+// **Scopes**: `platform:webhooks:read` `platform:webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksGetEndpoint` operationId).
+func (c *ClientWithResponses) PlatformWebhooksGetEndpointWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*PlatformWebhooksGetEndpointResponse, error) {
+	rsp, err := c.PlatformWebhooksGetEndpoint(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksGetEndpointResponse(rsp)
+}
+
+// PlatformWebhooksUpdateEndpointWithBodyWithResponse Update Endpoint
+//
+// Update a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksUpdateEndpoint` operationId).
+func (c *ClientWithResponses) PlatformWebhooksUpdateEndpointWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PlatformWebhooksUpdateEndpointResponse, error) {
+	rsp, err := c.PlatformWebhooksUpdateEndpointWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksUpdateEndpointResponse(rsp)
+}
+
+// PlatformWebhooksUpdateEndpointWithResponse Update Endpoint
+//
+// Update a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id} (the `PlatformWebhooksUpdateEndpoint` operationId).
+func (c *ClientWithResponses) PlatformWebhooksUpdateEndpointWithResponse(ctx context.Context, id string, body PlatformWebhooksUpdateEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*PlatformWebhooksUpdateEndpointResponse, error) {
+	rsp, err := c.PlatformWebhooksUpdateEndpoint(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksUpdateEndpointResponse(rsp)
+}
+
+// PlatformWebhooksResetEndpointSecretWithResponse Reset Endpoint Secret
+//
+// Rotate the signing secret for a platform webhook endpoint.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/platforms/webhooks/endpoints/{id}/secret (the `PlatformWebhooksResetEndpointSecret` operationId).
+func (c *ClientWithResponses) PlatformWebhooksResetEndpointSecretWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*PlatformWebhooksResetEndpointSecretResponse, error) {
+	rsp, err := c.PlatformWebhooksResetEndpointSecret(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksResetEndpointSecretResponse(rsp)
+}
+
+// PlatformWebhooksRedeliverEventWithResponse Redeliver Event
+//
+// Schedule a platform webhook event for redelivery.
+//
+// **Scopes**: `platform:webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/platforms/webhooks/events/{id}/redeliver (the `PlatformWebhooksRedeliverEvent` operationId).
+func (c *ClientWithResponses) PlatformWebhooksRedeliverEventWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*PlatformWebhooksRedeliverEventResponse, error) {
+	rsp, err := c.PlatformWebhooksRedeliverEvent(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParsePlatformWebhooksRedeliverEventResponse(rsp)
+}
+
+// ProductsListWithResponse List Products
+//
+// List products.
+//
+// **Scopes**: `products:read` `products:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/products/ (the `ProductsList` operationId).
+func (c *ClientWithResponses) ProductsListWithResponse(ctx context.Context, params *ProductsListParams, reqEditors ...RequestEditorFn) (*ProductsListResponse, error) {
+	rsp, err := c.ProductsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsListResponse(rsp)
+}
+
+// ProductsCreateWithBodyWithResponse Create Product
+//
+// Create a product.
+//
+// **Scopes**: `products:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/products/ (the `ProductsCreate` operationId).
+func (c *ClientWithResponses) ProductsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ProductsCreateResponse, error) {
+	rsp, err := c.ProductsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsCreateResponse(rsp)
+}
+
+// ProductsCreateWithResponse Create Product
+//
+// Create a product.
+//
+// **Scopes**: `products:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/products/ (the `ProductsCreate` operationId).
+func (c *ClientWithResponses) ProductsCreateWithResponse(ctx context.Context, body ProductsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*ProductsCreateResponse, error) {
+	rsp, err := c.ProductsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsCreateResponse(rsp)
+}
+
+// ProductsGetExternalWithResponse Get Product by External ID
+//
+// Get a product by external ID.
+//
+// **Scopes**: `products:read` `products:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/products/external/{external_id} (the `ProductsGetExternal` operationId).
+func (c *ClientWithResponses) ProductsGetExternalWithResponse(ctx context.Context, externalId string, reqEditors ...RequestEditorFn) (*ProductsGetExternalResponse, error) {
+	rsp, err := c.ProductsGetExternal(ctx, externalId, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsGetExternalResponse(rsp)
+}
+
+// ProductsDeleteWithResponse Delete Product
+//
+// Delete a product.
+//
+// Only products without orders, subscriptions, trials or discounts can be deleted.
+// Products that are in use can only be archived.
+//
+// **Scopes**: `products:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/products/{id} (the `ProductsDelete` operationId).
+func (c *ClientWithResponses) ProductsDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*ProductsDeleteResponse, error) {
+	rsp, err := c.ProductsDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsDeleteResponse(rsp)
+}
+
+// ProductsGetWithResponse Get Product
+//
+// Get a product by ID.
+//
+// **Scopes**: `products:read` `products:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/products/{id} (the `ProductsGet` operationId).
+func (c *ClientWithResponses) ProductsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*ProductsGetResponse, error) {
+	rsp, err := c.ProductsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsGetResponse(rsp)
+}
+
+// ProductsUpdateWithBodyWithResponse Update Product
+//
+// Update a product.
+//
+// **Scopes**: `products:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/products/{id} (the `ProductsUpdate` operationId).
+func (c *ClientWithResponses) ProductsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ProductsUpdateResponse, error) {
+	rsp, err := c.ProductsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsUpdateResponse(rsp)
+}
+
+// ProductsUpdateWithResponse Update Product
+//
+// Update a product.
+//
+// **Scopes**: `products:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/products/{id} (the `ProductsUpdate` operationId).
+func (c *ClientWithResponses) ProductsUpdateWithResponse(ctx context.Context, id string, body ProductsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*ProductsUpdateResponse, error) {
+	rsp, err := c.ProductsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsUpdateResponse(rsp)
+}
+
+// ProductsUpdateBenefitsWithBodyWithResponse Update Product Benefits
+//
+// Update benefits granted by a product.
+//
+// **Scopes**: `products:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/products/{id}/benefits (the `ProductsUpdateBenefits` operationId).
+func (c *ClientWithResponses) ProductsUpdateBenefitsWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ProductsUpdateBenefitsResponse, error) {
+	rsp, err := c.ProductsUpdateBenefitsWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsUpdateBenefitsResponse(rsp)
+}
+
+// ProductsUpdateBenefitsWithResponse Update Product Benefits
+//
+// Update benefits granted by a product.
+//
+// **Scopes**: `products:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/products/{id}/benefits (the `ProductsUpdateBenefits` operationId).
+func (c *ClientWithResponses) ProductsUpdateBenefitsWithResponse(ctx context.Context, id string, body ProductsUpdateBenefitsJSONRequestBody, reqEditors ...RequestEditorFn) (*ProductsUpdateBenefitsResponse, error) {
+	rsp, err := c.ProductsUpdateBenefits(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseProductsUpdateBenefitsResponse(rsp)
+}
+
+// RefundsListWithResponse List Refunds
+//
+// List refunds.
+//
+// **Scopes**: `refunds:read` `refunds:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/refunds/ (the `RefundsList` operationId).
+func (c *ClientWithResponses) RefundsListWithResponse(ctx context.Context, params *RefundsListParams, reqEditors ...RequestEditorFn) (*RefundsListResponse, error) {
+	rsp, err := c.RefundsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseRefundsListResponse(rsp)
+}
+
+// RefundsCreateWithBodyWithResponse Create Refund
+//
+// Create a refund.
+//
+// **Scopes**: `refunds:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/refunds/ (the `RefundsCreate` operationId).
+func (c *ClientWithResponses) RefundsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RefundsCreateResponse, error) {
+	rsp, err := c.RefundsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseRefundsCreateResponse(rsp)
+}
+
+// RefundsCreateWithResponse Create Refund
+//
+// Create a refund.
+//
+// **Scopes**: `refunds:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/refunds/ (the `RefundsCreate` operationId).
+func (c *ClientWithResponses) RefundsCreateWithResponse(ctx context.Context, body RefundsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*RefundsCreateResponse, error) {
+	rsp, err := c.RefundsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseRefundsCreateResponse(rsp)
+}
+
+// SubscriptionsListWithResponse List Subscriptions
+//
+// List subscriptions.
+//
+// **Scopes**: `subscriptions:read` `subscriptions:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/subscriptions/ (the `SubscriptionsList` operationId).
+func (c *ClientWithResponses) SubscriptionsListWithResponse(ctx context.Context, params *SubscriptionsListParams, reqEditors ...RequestEditorFn) (*SubscriptionsListResponse, error) {
+	rsp, err := c.SubscriptionsList(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseSubscriptionsListResponse(rsp)
+}
+
+// SubscriptionsCreateWithBodyWithResponse Create Subscription
+//
+// Create a subscription programmatically.
+//
+// Supports free products and paid products with a trial that does not require
+// upfront payment setup. Paid subscriptions start with the product's configured
+// trial period. For other paid products, use the checkout flow.
+//
+// Reference the customer by Polar ID or external ID. Reference the product by
+// Polar ID, or by external ID together with an external customer ID.
+//
+// No initial order will be created and no confirmation email will be sent.
+//
+// **Scopes**: `subscriptions:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/subscriptions/ (the `SubscriptionsCreate` operationId).
+func (c *ClientWithResponses) SubscriptionsCreateWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubscriptionsCreateResponse, error) {
+	rsp, err := c.SubscriptionsCreateWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseSubscriptionsCreateResponse(rsp)
+}
+
+// SubscriptionsCreateWithResponse Create Subscription
+//
+// Create a subscription programmatically.
+//
+// Supports free products and paid products with a trial that does not require
+// upfront payment setup. Paid subscriptions start with the product's configured
+// trial period. For other paid products, use the checkout flow.
+//
+// Reference the customer by Polar ID or external ID. Reference the product by
+// Polar ID, or by external ID together with an external customer ID.
+//
+// No initial order will be created and no confirmation email will be sent.
+//
+// **Scopes**: `subscriptions:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/subscriptions/ (the `SubscriptionsCreate` operationId).
+func (c *ClientWithResponses) SubscriptionsCreateWithResponse(ctx context.Context, body SubscriptionsCreateJSONRequestBody, reqEditors ...RequestEditorFn) (*SubscriptionsCreateResponse, error) {
+	rsp, err := c.SubscriptionsCreate(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseSubscriptionsCreateResponse(rsp)
+}
+
+// SubscriptionsRevokeWithResponse Revoke Subscription
+//
+// Revoke a subscription, i.e cancel immediately.
+//
+// **Scopes**: `subscriptions:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/subscriptions/{id} (the `SubscriptionsRevoke` operationId).
+func (c *ClientWithResponses) SubscriptionsRevokeWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*SubscriptionsRevokeResponse, error) {
+	rsp, err := c.SubscriptionsRevoke(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseSubscriptionsRevokeResponse(rsp)
+}
+
+// SubscriptionsGetWithResponse Get Subscription
+//
+// Get a subscription by ID.
+//
+// **Scopes**: `subscriptions:read` `subscriptions:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/subscriptions/{id} (the `SubscriptionsGet` operationId).
+func (c *ClientWithResponses) SubscriptionsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*SubscriptionsGetResponse, error) {
+	rsp, err := c.SubscriptionsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseSubscriptionsGetResponse(rsp)
+}
+
+// SubscriptionsUpdateWithBodyWithResponse Update Subscription
+//
+// Update a subscription.
+//
+// **Scopes**: `subscriptions:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/subscriptions/{id} (the `SubscriptionsUpdate` operationId).
+func (c *ClientWithResponses) SubscriptionsUpdateWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubscriptionsUpdateResponse, error) {
+	rsp, err := c.SubscriptionsUpdateWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseSubscriptionsUpdateResponse(rsp)
+}
+
+// SubscriptionsUpdateWithResponse Update Subscription
+//
+// Update a subscription.
+//
+// **Scopes**: `subscriptions:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/subscriptions/{id} (the `SubscriptionsUpdate` operationId).
+func (c *ClientWithResponses) SubscriptionsUpdateWithResponse(ctx context.Context, id string, body SubscriptionsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*SubscriptionsUpdateResponse, error) {
+	rsp, err := c.SubscriptionsUpdate(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseSubscriptionsUpdateResponse(rsp)
+}
+
+// WebhooksListWebhookDeliveriesWithResponse List Webhook Deliveries
+//
+// List webhook deliveries.
+//
+// Deliveries are all the attempts to deliver a webhook event to an endpoint.
+//
+// **Scopes**: `webhooks:read` `webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/webhooks/deliveries (the `WebhooksListWebhookDeliveries` operationId).
+func (c *ClientWithResponses) WebhooksListWebhookDeliveriesWithResponse(ctx context.Context, params *WebhooksListWebhookDeliveriesParams, reqEditors ...RequestEditorFn) (*WebhooksListWebhookDeliveriesResponse, error) {
+	rsp, err := c.WebhooksListWebhookDeliveries(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksListWebhookDeliveriesResponse(rsp)
+}
+
+// WebhooksListWebhookEndpointsWithResponse List Webhook Endpoints
+//
+// List webhook endpoints.
+//
+// **Scopes**: `webhooks:read` `webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/webhooks/endpoints (the `WebhooksListWebhookEndpoints` operationId).
+func (c *ClientWithResponses) WebhooksListWebhookEndpointsWithResponse(ctx context.Context, params *WebhooksListWebhookEndpointsParams, reqEditors ...RequestEditorFn) (*WebhooksListWebhookEndpointsResponse, error) {
+	rsp, err := c.WebhooksListWebhookEndpoints(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksListWebhookEndpointsResponse(rsp)
+}
+
+// WebhooksCreateWebhookEndpointWithBodyWithResponse Create Webhook Endpoint
+//
+// Create a webhook endpoint.
+//
+// Save the signing secret now. You can only retrieve it when creating the endpoint or rotating the secret.
+//
+// **Scopes**: `webhooks:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/webhooks/endpoints (the `WebhooksCreateWebhookEndpoint` operationId).
+func (c *ClientWithResponses) WebhooksCreateWebhookEndpointWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*WebhooksCreateWebhookEndpointResponse, error) {
+	rsp, err := c.WebhooksCreateWebhookEndpointWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksCreateWebhookEndpointResponse(rsp)
+}
+
+// WebhooksCreateWebhookEndpointWithResponse Create Webhook Endpoint
+//
+// Create a webhook endpoint.
+//
+// Save the signing secret now. You can only retrieve it when creating the endpoint or rotating the secret.
+//
+// **Scopes**: `webhooks:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/webhooks/endpoints (the `WebhooksCreateWebhookEndpoint` operationId).
+func (c *ClientWithResponses) WebhooksCreateWebhookEndpointWithResponse(ctx context.Context, body WebhooksCreateWebhookEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*WebhooksCreateWebhookEndpointResponse, error) {
+	rsp, err := c.WebhooksCreateWebhookEndpoint(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksCreateWebhookEndpointResponse(rsp)
+}
+
+// WebhooksDeleteWebhookEndpointWithResponse Delete Webhook Endpoint
+//
+// Delete a webhook endpoint.
+//
+// **Scopes**: `webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with DELETE /v1/webhooks/endpoints/{id} (the `WebhooksDeleteWebhookEndpoint` operationId).
+func (c *ClientWithResponses) WebhooksDeleteWebhookEndpointWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*WebhooksDeleteWebhookEndpointResponse, error) {
+	rsp, err := c.WebhooksDeleteWebhookEndpoint(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksDeleteWebhookEndpointResponse(rsp)
+}
+
+// WebhooksGetWebhookEndpointWithResponse Get Webhook Endpoint
+//
+// Get a webhook endpoint by ID.
+//
+// **Scopes**: `webhooks:read` `webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/webhooks/endpoints/{id} (the `WebhooksGetWebhookEndpoint` operationId).
+func (c *ClientWithResponses) WebhooksGetWebhookEndpointWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*WebhooksGetWebhookEndpointResponse, error) {
+	rsp, err := c.WebhooksGetWebhookEndpoint(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksGetWebhookEndpointResponse(rsp)
+}
+
+// WebhooksUpdateWebhookEndpointWithBodyWithResponse Update Webhook Endpoint
+//
+// Update a webhook endpoint.
+//
+// **Scopes**: `webhooks:write`
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/webhooks/endpoints/{id} (the `WebhooksUpdateWebhookEndpoint` operationId).
+func (c *ClientWithResponses) WebhooksUpdateWebhookEndpointWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*WebhooksUpdateWebhookEndpointResponse, error) {
+	rsp, err := c.WebhooksUpdateWebhookEndpointWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksUpdateWebhookEndpointResponse(rsp)
+}
+
+// WebhooksUpdateWebhookEndpointWithResponse Update Webhook Endpoint
+//
+// Update a webhook endpoint.
+//
+// **Scopes**: `webhooks:write`
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/webhooks/endpoints/{id} (the `WebhooksUpdateWebhookEndpoint` operationId).
+func (c *ClientWithResponses) WebhooksUpdateWebhookEndpointWithResponse(ctx context.Context, id string, body WebhooksUpdateWebhookEndpointJSONRequestBody, reqEditors ...RequestEditorFn) (*WebhooksUpdateWebhookEndpointResponse, error) {
+	rsp, err := c.WebhooksUpdateWebhookEndpoint(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksUpdateWebhookEndpointResponse(rsp)
+}
+
+// WebhooksResetWebhookEndpointSecretWithResponse Reset Webhook Endpoint Secret
+//
+// Regenerate a webhook endpoint secret.
+//
+// Save the new signing secret now. You cannot retrieve it again.
+//
+// **Scopes**: `webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with PATCH /v1/webhooks/endpoints/{id}/secret (the `WebhooksResetWebhookEndpointSecret` operationId).
+func (c *ClientWithResponses) WebhooksResetWebhookEndpointSecretWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*WebhooksResetWebhookEndpointSecretResponse, error) {
+	rsp, err := c.WebhooksResetWebhookEndpointSecret(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksResetWebhookEndpointSecretResponse(rsp)
+}
+
+// WebhooksRedeliverWebhookEventWithResponse Redeliver Webhook Event
+//
+// Schedule the re-delivery of a webhook event.
+//
+// **Scopes**: `webhooks:write`
+//
+// Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/webhooks/events/{id}/redeliver (the `WebhooksRedeliverWebhookEvent` operationId).
+func (c *ClientWithResponses) WebhooksRedeliverWebhookEventWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*WebhooksRedeliverWebhookEventResponse, error) {
+	rsp, err := c.WebhooksRedeliverWebhookEvent(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseWebhooksRedeliverWebhookEventResponse(rsp)
+}
+
+// ParseBenefitGrantsListResponse parses an HTTP response from a BenefitGrantsListWithResponse call
+func ParseBenefitGrantsListResponse(rsp *http.Response) (*BenefitGrantsListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitGrantsListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceBenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitGrantsCreateResponse parses an HTTP response from a BenefitGrantsCreateWithResponse call
+func ParseBenefitGrantsCreateResponse(rsp *http.Response) (*BenefitGrantsCreateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitGrantsCreateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest BenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest BenefitGrantAlreadyExists
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitGrantsRevokeResponse parses an HTTP response from a BenefitGrantsRevokeWithResponse call
+func ParseBenefitGrantsRevokeResponse(rsp *http.Response) (*BenefitGrantsRevokeResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitGrantsRevokeResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest BenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitGrantsUpdateResponse parses an HTTP response from a BenefitGrantsUpdateWithResponse call
+func ParseBenefitGrantsUpdateResponse(rsp *http.Response) (*BenefitGrantsUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitGrantsUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest BenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest BenefitGrantAlreadyExists
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsListResponse parses an HTTP response from a BenefitsListWithResponse call
+func ParseBenefitsListResponse(rsp *http.Response) (*BenefitsListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceBenefit
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsCreateResponse parses an HTTP response from a BenefitsCreateWithResponse call
+func ParseBenefitsCreateResponse(rsp *http.Response) (*BenefitsCreateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsCreateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest Benefit
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsGetExternalResponse parses an HTTP response from a BenefitsGetExternalWithResponse call
+func ParseBenefitsGetExternalResponse(rsp *http.Response) (*BenefitsGetExternalResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsGetExternalResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Benefit
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest AmbiguousExternalBenefitID
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsDeleteResponse parses an HTTP response from a BenefitsDeleteWithResponse call
+func ParseBenefitsDeleteResponse(rsp *http.Response) (*BenefitsDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsGetResponse parses an HTTP response from a BenefitsGetWithResponse call
+func ParseBenefitsGetResponse(rsp *http.Response) (*BenefitsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Benefit
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsUpdateResponse parses an HTTP response from a BenefitsUpdateWithResponse call
+func ParseBenefitsUpdateResponse(rsp *http.Response) (*BenefitsUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Benefit
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsFilesResponse parses an HTTP response from a BenefitsFilesWithResponse call
+func ParseBenefitsFilesResponse(rsp *http.Response) (*BenefitsFilesResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsFilesResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceBenefitDownloadableFile
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseBenefitsGrantsResponse parses an HTTP response from a BenefitsGrantsWithResponse call
+func ParseBenefitsGrantsResponse(rsp *http.Response) (*BenefitsGrantsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &BenefitsGrantsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceBenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutLinksListResponse parses an HTTP response from a CheckoutLinksListWithResponse call
+func ParseCheckoutLinksListResponse(rsp *http.Response) (*CheckoutLinksListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutLinksListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCheckoutLink
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutLinksCreateResponse parses an HTTP response from a CheckoutLinksCreateWithResponse call
+func ParseCheckoutLinksCreateResponse(rsp *http.Response) (*CheckoutLinksCreateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutLinksCreateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest CheckoutLink
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutLinksDeleteResponse parses an HTTP response from a CheckoutLinksDeleteWithResponse call
+func ParseCheckoutLinksDeleteResponse(rsp *http.Response) (*CheckoutLinksDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutLinksDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutLinksGetResponse parses an HTTP response from a CheckoutLinksGetWithResponse call
+func ParseCheckoutLinksGetResponse(rsp *http.Response) (*CheckoutLinksGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutLinksGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CheckoutLink
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutLinksUpdateResponse parses an HTTP response from a CheckoutLinksUpdateWithResponse call
+func ParseCheckoutLinksUpdateResponse(rsp *http.Response) (*CheckoutLinksUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutLinksUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CheckoutLink
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutsListResponse parses an HTTP response from a CheckoutsListWithResponse call
+func ParseCheckoutsListResponse(rsp *http.Response) (*CheckoutsListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutsListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCheckout
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutsCreateResponse parses an HTTP response from a CheckoutsCreateWithResponse call
+func ParseCheckoutsCreateResponse(rsp *http.Response) (*CheckoutsCreateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutsCreateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest Checkout
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutsClientGetResponse parses an HTTP response from a CheckoutsClientGetWithResponse call
+func ParseCheckoutsClientGetResponse(rsp *http.Response) (*CheckoutsClientGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutsClientGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CheckoutPublic
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 410:
+		var dest ExpiredCheckoutError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON410 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutsClientUpdateResponse parses an HTTP response from a CheckoutsClientUpdateWithResponse call
+func ParseCheckoutsClientUpdateResponse(rsp *http.Response) (*CheckoutsClientUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutsClientUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CheckoutPublic
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest CheckoutForbiddenError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest CheckoutLocked
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 410:
+		var dest ExpiredCheckoutError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON410 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutsClientConfirmResponse parses an HTTP response from a CheckoutsClientConfirmWithResponse call
+func ParseCheckoutsClientConfirmResponse(rsp *http.Response) (*CheckoutsClientConfirmResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutsClientConfirmResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CheckoutPublicConfirmed
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest CheckoutPaymentError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest CheckoutForbiddenError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest CheckoutLocked
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 410:
+		var dest ExpiredCheckoutError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON410 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutsGetResponse parses an HTTP response from a CheckoutsGetWithResponse call
+func ParseCheckoutsGetResponse(rsp *http.Response) (*CheckoutsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Checkout
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCheckoutsUpdateResponse parses an HTTP response from a CheckoutsUpdateWithResponse call
+func ParseCheckoutsUpdateResponse(rsp *http.Response) (*CheckoutsUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CheckoutsUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Checkout
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest CheckoutForbiddenError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomFieldsListResponse parses an HTTP response from a CustomFieldsListWithResponse call
+func ParseCustomFieldsListResponse(rsp *http.Response) (*CustomFieldsListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomFieldsListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCustomField
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomFieldsCreateResponse parses an HTTP response from a CustomFieldsCreateWithResponse call
+func ParseCustomFieldsCreateResponse(rsp *http.Response) (*CustomFieldsCreateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomFieldsCreateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest CustomField
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomFieldsDeleteResponse parses an HTTP response from a CustomFieldsDeleteWithResponse call
+func ParseCustomFieldsDeleteResponse(rsp *http.Response) (*CustomFieldsDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomFieldsDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomFieldsGetResponse parses an HTTP response from a CustomFieldsGetWithResponse call
+func ParseCustomFieldsGetResponse(rsp *http.Response) (*CustomFieldsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomFieldsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomField
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomFieldsUpdateResponse parses an HTTP response from a CustomFieldsUpdateWithResponse call
+func ParseCustomFieldsUpdateResponse(rsp *http.Response) (*CustomFieldsUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomFieldsUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomField
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerMetersListResponse parses an HTTP response from a CustomerMetersListWithResponse call
+func ParseCustomerMetersListResponse(rsp *http.Response) (*CustomerMetersListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerMetersListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCustomerMeter
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerMetersCreditsResponse parses an HTTP response from a CustomerMetersCreditsWithResponse call
+func ParseCustomerMetersCreditsResponse(rsp *http.Response) (*CustomerMetersCreditsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerMetersCreditsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest MeterCreditEvent
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest CustomerMetersCredits409JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerMetersReverseCreditResponse parses an HTTP response from a CustomerMetersReverseCreditWithResponse call
+func ParseCustomerMetersReverseCreditResponse(rsp *http.Response) (*CustomerMetersReverseCreditResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerMetersReverseCreditResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest MeterCreditEvent
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest CustomerMeterCreditNotReversible
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerMetersGetResponse parses an HTTP response from a CustomerMetersGetWithResponse call
+func ParseCustomerMetersGetResponse(rsp *http.Response) (*CustomerMetersGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerMetersGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerMeter
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalBenefitGrantsListResponse parses an HTTP response from a CustomerPortalBenefitGrantsListWithResponse call
+func ParseCustomerPortalBenefitGrantsListResponse(rsp *http.Response) (*CustomerPortalBenefitGrantsListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalBenefitGrantsListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCustomerBenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalBenefitGrantsGetResponse parses an HTTP response from a CustomerPortalBenefitGrantsGetWithResponse call
+func ParseCustomerPortalBenefitGrantsGetResponse(rsp *http.Response) (*CustomerPortalBenefitGrantsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalBenefitGrantsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerBenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalBenefitGrantsUpdateResponse parses an HTTP response from a CustomerPortalBenefitGrantsUpdateWithResponse call
+func ParseCustomerPortalBenefitGrantsUpdateResponse(rsp *http.Response) (*CustomerPortalBenefitGrantsUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalBenefitGrantsUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerBenefitGrant
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomerSessionIntrospectResponse parses an HTTP response from a CustomerPortalCustomerSessionIntrospectWithResponse call
+func ParseCustomerPortalCustomerSessionIntrospectResponse(rsp *http.Response) (*CustomerPortalCustomerSessionIntrospectResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomerSessionIntrospectResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerCustomerSession
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomerSessionGetAuthenticatedUserResponse parses an HTTP response from a CustomerPortalCustomerSessionGetAuthenticatedUserWithResponse call
+func ParseCustomerPortalCustomerSessionGetAuthenticatedUserResponse(rsp *http.Response) (*CustomerPortalCustomerSessionGetAuthenticatedUserResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomerSessionGetAuthenticatedUserResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PortalAuthenticatedUser
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersGetResponse parses an HTTP response from a CustomerPortalCustomersGetWithResponse call
+func ParseCustomerPortalCustomersGetResponse(rsp *http.Response) (*CustomerPortalCustomersGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerPortalCustomer
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersUpdateResponse parses an HTTP response from a CustomerPortalCustomersUpdateWithResponse call
+func ParseCustomerPortalCustomersUpdateResponse(rsp *http.Response) (*CustomerPortalCustomersUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerPortalCustomer
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersCheckEmailUpdateResponse parses an HTTP response from a CustomerPortalCustomersCheckEmailUpdateWithResponse call
+func ParseCustomerPortalCustomersCheckEmailUpdateResponse(rsp *http.Response) (*CustomerPortalCustomersCheckEmailUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersCheckEmailUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersRequestEmailUpdateResponse parses an HTTP response from a CustomerPortalCustomersRequestEmailUpdateWithResponse call
+func ParseCustomerPortalCustomersRequestEmailUpdateResponse(rsp *http.Response) (*CustomerPortalCustomersRequestEmailUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersRequestEmailUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 202:
+		var dest json.RawMessage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON202 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersVerifyEmailUpdateResponse parses an HTTP response from a CustomerPortalCustomersVerifyEmailUpdateWithResponse call
+func ParseCustomerPortalCustomersVerifyEmailUpdateResponse(rsp *http.Response) (*CustomerPortalCustomersVerifyEmailUpdateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersVerifyEmailUpdateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerEmailUpdateVerifyResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case rsp.StatusCode == 422:
+		break // No content-type
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersListPaymentMethodsResponse parses an HTTP response from a CustomerPortalCustomersListPaymentMethodsWithResponse call
+func ParseCustomerPortalCustomersListPaymentMethodsResponse(rsp *http.Response) (*CustomerPortalCustomersListPaymentMethodsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersListPaymentMethodsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCustomerPaymentMethod
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersAddPaymentMethodResponse parses an HTTP response from a CustomerPortalCustomersAddPaymentMethodWithResponse call
+func ParseCustomerPortalCustomersAddPaymentMethodResponse(rsp *http.Response) (*CustomerPortalCustomersAddPaymentMethodResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersAddPaymentMethodResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest CustomerPaymentMethodCreateResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PaymentMethodSetupFailed
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersConfirmPaymentMethodResponse parses an HTTP response from a CustomerPortalCustomersConfirmPaymentMethodWithResponse call
+func ParseCustomerPortalCustomersConfirmPaymentMethodResponse(rsp *http.Response) (*CustomerPortalCustomersConfirmPaymentMethodResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersConfirmPaymentMethodResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest CustomerPaymentMethodCreateResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest CustomerNotReady
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomersDeletePaymentMethodResponse parses an HTTP response from a CustomerPortalCustomersDeletePaymentMethodWithResponse call
+func ParseCustomerPortalCustomersDeletePaymentMethodResponse(rsp *http.Response) (*CustomerPortalCustomersDeletePaymentMethodResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomersDeletePaymentMethodResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PaymentMethodInUseByActiveSubscription
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalDownloadablesListResponse parses an HTTP response from a CustomerPortalDownloadablesListWithResponse call
+func ParseCustomerPortalDownloadablesListResponse(rsp *http.Response) (*CustomerPortalDownloadablesListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalDownloadablesListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceDownloadableRead
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalLicenseKeysListResponse parses an HTTP response from a CustomerPortalLicenseKeysListWithResponse call
+func ParseCustomerPortalLicenseKeysListResponse(rsp *http.Response) (*CustomerPortalLicenseKeysListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalLicenseKeysListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceLicenseKeyRead
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest Unauthorized
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalLicenseKeysActivateResponse parses an HTTP response from a CustomerPortalLicenseKeysActivateWithResponse call
+func ParseCustomerPortalLicenseKeysActivateResponse(rsp *http.Response) (*CustomerPortalLicenseKeysActivateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalLicenseKeysActivateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest LicenseKeyActivationCreated
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalLicenseKeysDeactivateResponse parses an HTTP response from a CustomerPortalLicenseKeysDeactivateWithResponse call
+func ParseCustomerPortalLicenseKeysDeactivateResponse(rsp *http.Response) (*CustomerPortalLicenseKeysDeactivateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalLicenseKeysDeactivateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalLicenseKeysValidateResponse parses an HTTP response from a CustomerPortalLicenseKeysValidateWithResponse call
+func ParseCustomerPortalLicenseKeysValidateResponse(rsp *http.Response) (*CustomerPortalLicenseKeysValidateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalLicenseKeysValidateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ValidatedLicenseKey
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest BadRequest
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalLicenseKeysGetResponse parses an HTTP response from a CustomerPortalLicenseKeysGetWithResponse call
+func ParseCustomerPortalLicenseKeysGetResponse(rsp *http.Response) (*CustomerPortalLicenseKeysGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalLicenseKeysGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest LicenseKeyWithActivations
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalLicenseKeysRotateResponse parses an HTTP response from a CustomerPortalLicenseKeysRotateWithResponse call
+func ParseCustomerPortalLicenseKeysRotateResponse(rsp *http.Response) (*CustomerPortalLicenseKeysRotateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalLicenseKeysRotateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest RotatedLicenseKey
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest RotateNotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest Unauthorized
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalMembersListMembersResponse parses an HTTP response from a CustomerPortalMembersListMembersWithResponse call
+func ParseCustomerPortalMembersListMembersResponse(rsp *http.Response) (*CustomerPortalMembersListMembersResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalMembersListMembersResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCustomerPortalMember
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case rsp.StatusCode == 403:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalMembersAddMemberResponse parses an HTTP response from a CustomerPortalMembersAddMemberWithResponse call
+func ParseCustomerPortalMembersAddMemberResponse(rsp *http.Response) (*CustomerPortalMembersAddMemberResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalMembersAddMemberResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest CustomerPortalMember
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case rsp.StatusCode == 400:
+		break // No content-type
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case rsp.StatusCode == 403:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalMembersRemoveMemberResponse parses an HTTP response from a CustomerPortalMembersRemoveMemberWithResponse call
+func ParseCustomerPortalMembersRemoveMemberResponse(rsp *http.Response) (*CustomerPortalMembersRemoveMemberResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalMembersRemoveMemberResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case rsp.StatusCode == 400:
+		break // No content-type
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case rsp.StatusCode == 403:
+		break // No content-type
+
+	case rsp.StatusCode == 404:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalMembersUpdateMemberResponse parses an HTTP response from a CustomerPortalMembersUpdateMemberWithResponse call
+func ParseCustomerPortalMembersUpdateMemberResponse(rsp *http.Response) (*CustomerPortalMembersUpdateMemberResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalMembersUpdateMemberResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerPortalMember
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case rsp.StatusCode == 400:
+		break // No content-type
+
+	case rsp.StatusCode == 401:
+		break // No content-type
+
+	case rsp.StatusCode == 403:
+		break // No content-type
+
+	case rsp.StatusCode == 404:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomerMetersListResponse parses an HTTP response from a CustomerPortalCustomerMetersListWithResponse call
+func ParseCustomerPortalCustomerMetersListResponse(rsp *http.Response) (*CustomerPortalCustomerMetersListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomerMetersListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCustomerCustomerMeter
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalCustomerMetersGetResponse parses an HTTP response from a CustomerPortalCustomerMetersGetWithResponse call
+func ParseCustomerPortalCustomerMetersGetResponse(rsp *http.Response) (*CustomerPortalCustomerMetersGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalCustomerMetersGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerCustomerMeter
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrdersListResponse parses an HTTP response from a CustomerPortalOrdersListWithResponse call
+func ParseCustomerPortalOrdersListResponse(rsp *http.Response) (*CustomerPortalOrdersListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceCustomerOrder
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrdersCreateResponse parses an HTTP response from a CustomerPortalOrdersCreateWithResponse call
+func ParseCustomerPortalOrdersCreateResponse(rsp *http.Response) (*CustomerPortalOrdersCreateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersCreateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest CustomerOrder
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PaymentNotReady
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrdersGetResponse parses an HTTP response from a CustomerPortalOrdersGetWithResponse call
+func ParseCustomerPortalOrdersGetResponse(rsp *http.Response) (*CustomerPortalOrdersGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CustomerPortalOrdersGet200JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
 
 // ParseCustomerPortalOrdersUpdateResponse parses an HTTP response from a CustomerPortalOrdersUpdateWithResponse call
 func ParseCustomerPortalOrdersUpdateResponse(rsp *http.Response) (*CustomerPortalOrdersUpdateResponse, error) {
@@ -134,6 +11045,74 @@ func ParseCustomerPortalOrdersGenerateInvoiceResponse(rsp *http.Response) (*Cust
 			return nil, err
 		}
 		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCustomerPortalOrdersPayResponse parses an HTTP response from a CustomerPortalOrdersPayWithResponse call
+func ParseCustomerPortalOrdersPayResponse(rsp *http.Response) (*CustomerPortalOrdersPayResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CustomerPortalOrdersPayResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 202:
+		var dest CustomerPortalOrdersPay202JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON202 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 402:
+		var dest PaymentError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON402 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PaymentNotReady
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest CustomerPortalOrdersPay409JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ManualRetryLimitExceeded
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
 
 	}
 
@@ -889,6 +11868,13 @@ func ParseCustomerSessionsCreateResponse(rsp *http.Response) (*CustomerSessionsC
 			return nil, err
 		}
 		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest HostedPortalUnavailable
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
 		var dest AmbiguousExternalCustomerID
@@ -2233,6 +13219,13 @@ func ParseEventsIngestResponse2(rsp *http.Response) (*EventsIngestResponse2, err
 		}
 		response.JSON200 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
 		var dest HTTPValidationError
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -2773,6 +13766,13 @@ func ParseLicenseKeysUpdateResponse(rsp *http.Response) (*LicenseKeysUpdateRespo
 		}
 		response.JSON401 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
 		var dest ResourceNotFound
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -2946,6 +13946,53 @@ func ParseMetersCreateResponse(rsp *http.Response) (*MetersCreateResponse, error
 			return nil, err
 		}
 		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseMetersGetExternalResponse parses an HTTP response from a MetersGetExternalWithResponse call
+func ParseMetersGetExternalResponse(rsp *http.Response) (*MetersGetExternalResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &MetersGetExternalResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Meter
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest AmbiguousExternalMeterID
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
 		var dest HTTPValidationError
@@ -3450,6 +14497,13 @@ func ParseOrdersCreateResponse(rsp *http.Response) (*OrdersCreateResponse, error
 		}
 		response.JSON201 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest OffSessionChargesNotEnabled
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
 		var dest HTTPValidationError
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -3832,6 +14886,107 @@ func ParseOrganizationsCreateResponse(rsp *http.Response) (*OrganizationsCreateR
 	return response, nil
 }
 
+// ParseOrganizationsGetExternalResponse parses an HTTP response from a OrganizationsGetExternalWithResponse call
+func ParseOrganizationsGetExternalResponse(rsp *http.Response) (*OrganizationsGetExternalResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationsGetExternalResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Organization
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest AmbiguousExternalOrganizationID
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationsUpdateExternalResponse parses an HTTP response from a OrganizationsUpdateExternalWithResponse call
+func ParseOrganizationsUpdateExternalResponse(rsp *http.Response) (*OrganizationsUpdateExternalResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationsUpdateExternalResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Organization
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest OrganizationsUpdateExternal403JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest OrganizationsUpdateExternal409JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseOrganizationsGetResponse parses an HTTP response from a OrganizationsGetWithResponse call
 func ParseOrganizationsGetResponse(rsp *http.Response) (*OrganizationsGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -3908,11 +15063,343 @@ func ParseOrganizationsUpdateResponse(rsp *http.Response) (*OrganizationsUpdateR
 		response.JSON404 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
-		var dest SSOEnforcementRequiresConnection
+		var dest OrganizationsUpdate409JSONResponseBody
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
 		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationDomainsListResponse parses an HTTP response from a OrganizationDomainsListWithResponse call
+func ParseOrganizationDomainsListResponse(rsp *http.Response) (*OrganizationDomainsListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationDomainsListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceOrganizationDomain
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationDomainsCreateResponse parses an HTTP response from a OrganizationDomainsCreateWithResponse call
+func ParseOrganizationDomainsCreateResponse(rsp *http.Response) (*OrganizationDomainsCreateResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationDomainsCreateResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest OrganizationDomain
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest OrganizationDomainAlreadyExists
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationDomainsDeleteResponse parses an HTTP response from a OrganizationDomainsDeleteWithResponse call
+func ParseOrganizationDomainsDeleteResponse(rsp *http.Response) (*OrganizationDomainsDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationDomainsDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest OrganizationDomainRequiredBySSO
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationDomainsVerifyResponse parses an HTTP response from a OrganizationDomainsVerifyWithResponse call
+func ParseOrganizationDomainsVerifyResponse(rsp *http.Response) (*OrganizationDomainsVerifyResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationDomainsVerifyResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest OrganizationDomain
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest OrganizationDomainVerificationFailed
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest OrganizationDomainVerifiedElsewhere
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationsRemoveEmbedHostResponse parses an HTTP response from a OrganizationsRemoveEmbedHostWithResponse call
+func ParseOrganizationsRemoveEmbedHostResponse(rsp *http.Response) (*OrganizationsRemoveEmbedHostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationsRemoveEmbedHostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest OrganizationEmbedHosts
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationsListEmbedHostsResponse parses an HTTP response from a OrganizationsListEmbedHostsWithResponse call
+func ParseOrganizationsListEmbedHostsResponse(rsp *http.Response) (*OrganizationsListEmbedHostsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationsListEmbedHostsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest OrganizationEmbedHosts
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseOrganizationsAddEmbedHostsResponse parses an HTTP response from a OrganizationsAddEmbedHostsWithResponse call
+func ParseOrganizationsAddEmbedHostsResponse(rsp *http.Response) (*OrganizationsAddEmbedHostsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &OrganizationsAddEmbedHostsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest OrganizationEmbedHosts
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
 		var dest HTTPValidationError
@@ -3999,6 +15486,301 @@ func ParsePaymentsGetResponse(rsp *http.Response) (*PaymentsGetResponse, error) 
 	return response, nil
 }
 
+// ParsePlatformWebhooksListDeliveriesResponse parses an HTTP response from a PlatformWebhooksListDeliveriesWithResponse call
+func ParsePlatformWebhooksListDeliveriesResponse(rsp *http.Response) (*PlatformWebhooksListDeliveriesResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksListDeliveriesResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourceWebhookDelivery
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePlatformWebhooksListEndpointsResponse parses an HTTP response from a PlatformWebhooksListEndpointsWithResponse call
+func ParsePlatformWebhooksListEndpointsResponse(rsp *http.Response) (*PlatformWebhooksListEndpointsResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksListEndpointsResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ListResourcePlatformWebhookEndpoint
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePlatformWebhooksCreateEndpointResponse parses an HTTP response from a PlatformWebhooksCreateEndpointWithResponse call
+func ParsePlatformWebhooksCreateEndpointResponse(rsp *http.Response) (*PlatformWebhooksCreateEndpointResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksCreateEndpointResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest PlatformWebhookEndpointWithSecret
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePlatformWebhooksDeleteEndpointResponse parses an HTTP response from a PlatformWebhooksDeleteEndpointWithResponse call
+func ParsePlatformWebhooksDeleteEndpointResponse(rsp *http.Response) (*PlatformWebhooksDeleteEndpointResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksDeleteEndpointResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case rsp.StatusCode == 204:
+		break // No content-type
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePlatformWebhooksGetEndpointResponse parses an HTTP response from a PlatformWebhooksGetEndpointWithResponse call
+func ParsePlatformWebhooksGetEndpointResponse(rsp *http.Response) (*PlatformWebhooksGetEndpointResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksGetEndpointResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PlatformWebhookEndpoint
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePlatformWebhooksUpdateEndpointResponse parses an HTTP response from a PlatformWebhooksUpdateEndpointWithResponse call
+func ParsePlatformWebhooksUpdateEndpointResponse(rsp *http.Response) (*PlatformWebhooksUpdateEndpointResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksUpdateEndpointResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PlatformWebhookEndpoint
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePlatformWebhooksResetEndpointSecretResponse parses an HTTP response from a PlatformWebhooksResetEndpointSecretWithResponse call
+func ParsePlatformWebhooksResetEndpointSecretResponse(rsp *http.Response) (*PlatformWebhooksResetEndpointSecretResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksResetEndpointSecretResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PlatformWebhookEndpointWithSecret
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParsePlatformWebhooksRedeliverEventResponse parses an HTTP response from a PlatformWebhooksRedeliverEventWithResponse call
+func ParsePlatformWebhooksRedeliverEventResponse(rsp *http.Response) (*PlatformWebhooksRedeliverEventResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &PlatformWebhooksRedeliverEventResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 202:
+		var dest json.RawMessage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON202 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseProductsListResponse parses an HTTP response from a ProductsListWithResponse call
 func ParseProductsListResponse(rsp *http.Response) (*ProductsListResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -4052,6 +15834,60 @@ func ParseProductsCreateResponse(rsp *http.Response) (*ProductsCreateResponse, e
 			return nil, err
 		}
 		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest NotPermitted
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
+		var dest HTTPValidationError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON422 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseProductsGetExternalResponse parses an HTTP response from a ProductsGetExternalWithResponse call
+func ParseProductsGetExternalResponse(rsp *http.Response) (*ProductsGetExternalResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &ProductsGetExternalResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Product
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ResourceNotFound
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest AmbiguousExternalProductID
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
 		var dest HTTPValidationError
@@ -4383,6 +16219,13 @@ func ParseSubscriptionsCreateResponse(rsp *http.Response) (*SubscriptionsCreateR
 		}
 		response.JSON201 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest SubscriptionsCreate409JSONResponseBody
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 422:
 		var dest HTTPValidationError
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -4631,7 +16474,7 @@ func ParseWebhooksCreateWebhookEndpointResponse(rsp *http.Response) (*WebhooksCr
 
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
-		var dest WebhookEndpoint
+		var dest WebhookEndpointWithSecret
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -4780,7 +16623,7 @@ func ParseWebhooksResetWebhookEndpointSecretResponse(rsp *http.Response) (*Webho
 
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest WebhookEndpoint
+		var dest WebhookEndpointWithSecret
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}

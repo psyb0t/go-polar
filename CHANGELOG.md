@@ -2,6 +2,20 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.7.0, 2027-01-01
+
+- Breaking: the spec version is now 2027-01. `CheckoutLinkCreate` and its `CheckoutLinkCreateProduct`, `CheckoutLinkCreateProductPrice` and `CheckoutLinkCreateProducts` variants are removed, along with their `As`, `From`, `Merge` and `UnmarshalJSON` helpers.
+- Breaking: `CheckoutsCreateJSONRequestBody` is now `CheckoutCreate` instead of `CheckoutProductsCreate`, and `CheckoutsClientConfirmJSONRequestBody` is now `CheckoutConfirm` instead of `CheckoutConfirmStripe`. `CheckoutPriceCreate` and `CheckoutProductCreate` are removed.
+- Breaking: `LegacyRecurringProductPrice`, its variants and the `As`, `From` and `Merge` helpers on the `*_Prices_Item` types are removed. `LegacyOrganizationStatus` is removed.
+- Breaking: `ProductPriceId` is removed from `Checkout`, `CheckoutPublic`, `CheckoutPublicConfirmed`, `CheckoutConfirmStripe`, `CheckoutUpdate` and `CheckoutUpdatePublic`. `CustomerOrganizationFeatureSettings.MemberModelEnabled` is removed.
+- Breaking: `Amount` and `Currency` are removed from the fixed discount types and from `DiscountUpdate`. `DiscountFixedCreate.Amounts` is now `map[string]int`, not a pointer.
+- Breaking: `Name` and `Slug` on `AuthorizeOrganization`, `BenefitSubscriberOrganization`, `CheckoutOrganization` and `CustomerOrganization` are now `*string`. `CreditedUnits` on the customer meter types is now `float64`. `StartedAt` on `CustomerSubscription`, `CustomerStateSubscription` and `CustomerOrderSubscription` is now `time.Time`.
+- Breaking: `CustomerPortalOrdersGetResponse.JSON200` now has the type `*CustomerPortalOrdersGet200JSONResponse`, not `*CustomerOrder`.
+- Added client methods, with `WithResponse` variants, for benefit grants (`BenefitGrantsCreate`, `BenefitGrantsUpdate`, `BenefitGrantsRevoke`), `BenefitsGetExternal`, `MetersGetExternal`, `ProductsGetExternal`, `OrganizationsGetExternal` and `OrganizationsUpdateExternal`.
+- Added client methods for `CustomerMetersCredits`, `CustomerMetersReverseCredit`, `CustomerPortalOrdersCreate`, `CustomerPortalOrdersPay`, `OrganizationDomains*`, `OrganizationsAddEmbedHosts`, `OrganizationsListEmbedHosts`, `OrganizationsRemoveEmbedHost` and `PlatformWebhooks*` endpoints.
+- The generator fix in `scripts/patch-spec.sh` names the enum of a constant `error` property `<Schema>ErrorCode` when a schema `<Schema>Error` exists. This adds `AlreadyActiveSubscriptionErrorCode` and avoids a duplicate type name.
+- The spec patch drops the placeholder webhook example URL from schema examples, so the generated doc comments no longer contain it.
+
 ## v0.6.3, 2026-12-29
 
 - The doc comment on `WebhookSubscriptionCreatedPayload` now says the subscription `status` is `active`, or `trialing` if it starts with a trial. It no longer says the status might not be `active` yet.

@@ -5,6 +5,10 @@
 # and several elements produce repeated query keys. No operations are removed.
 # Normalize provider descriptions to plain punctuation and name Polar as the
 # speaker in generated comments. This changes documentation only.
+# An error-tag property named error generates an enum type called <Schema>Error.
+# Give it an explicit name when a schema of that name exists.
+# Drop the placeholder example URL from schema examples so it stays out of
+# generated comments. Only documentation changes.
 # Empty JSON response schemas become json.RawMessage. Their shape is unknown;
 # retaining JSON bytes avoids eagerly decoding arbitrary trees into interface{}.
 # The generated client already imports encoding/json; an import extension would
@@ -52,6 +56,17 @@ readonly PATCH_FILTER='
         ([.schema.anyOf[] | select(.type? == "array")][0]))
       else . end)
   else . end))
+| (.components.schemas // {}) as $schemas
+| .components.schemas |= with_entries(
+    .key as $name
+    | if (.value.properties? | type) == "object" and (.value.properties.error? | type) == "object"
+      and ($schemas | has($name + "Error"))
+    then .value.properties.error["x-go-type-name"] = (.key + "ErrorCode")
+    else . end)
+| walk(if type == "object" and (.examples? | type) == "array" then
+    .examples |= map(select((type == "string" and test("example\\.com/webhooks$")) | not))
+    | if .examples == [] then del(.examples) else . end
+  else . end)
 | walk(if type == "object" and has("responses") then
     .responses |= with_entries(.value |=
       if (.content? | type) == "object" then
